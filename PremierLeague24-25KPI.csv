@@ -1,0 +1,3041 @@
+﻿MatchID,Team,Venue,Outcome,KPI,KPI_Value
+1,Fulham,Away,Loss,Corners,8
+1,Fulham,Away,Loss,Fouls,10
+1,Fulham,Away,Loss,Shots,10
+1,Fulham,Away,Loss,ShotsOnTarget,2
+1,Man United,Home,Win,Corners,7
+1,Man United,Home,Win,Fouls,12
+1,Man United,Home,Win,Shots,14
+1,Man United,Home,Win,ShotsOnTarget,5
+2,Ipswich,Home,Loss,Corners,2
+2,Ipswich,Home,Loss,Fouls,9
+2,Ipswich,Home,Loss,Shots,7
+2,Ipswich,Home,Loss,ShotsOnTarget,2
+2,Liverpool,Away,Win,Corners,10
+2,Liverpool,Away,Win,Fouls,18
+2,Liverpool,Away,Win,Shots,18
+2,Liverpool,Away,Win,ShotsOnTarget,5
+3,Arsenal,Home,Win,Corners,8
+3,Arsenal,Home,Win,Fouls,17
+3,Arsenal,Home,Win,Shots,18
+3,Arsenal,Home,Win,ShotsOnTarget,6
+3,Wolves,Away,Loss,Corners,2
+3,Wolves,Away,Loss,Fouls,14
+3,Wolves,Away,Loss,Shots,9
+3,Wolves,Away,Loss,ShotsOnTarget,3
+4,Brighton,Away,Win,Corners,5
+4,Brighton,Away,Win,Fouls,8
+4,Brighton,Away,Win,Shots,10
+4,Brighton,Away,Win,ShotsOnTarget,5
+4,Everton,Home,Loss,Corners,1
+4,Everton,Home,Loss,Fouls,8
+4,Everton,Home,Loss,Shots,9
+4,Everton,Home,Loss,ShotsOnTarget,1
+5,Newcastle,Home,Win,Corners,3
+5,Newcastle,Home,Win,Fouls,15
+5,Newcastle,Home,Win,Shots,3
+5,Newcastle,Home,Win,ShotsOnTarget,1
+5,Southampton,Away,Loss,Corners,12
+5,Southampton,Away,Loss,Fouls,16
+5,Southampton,Away,Loss,Shots,19
+5,Southampton,Away,Loss,ShotsOnTarget,4
+6,Bournemouth,Away,Draw,Corners,6
+6,Bournemouth,Away,Draw,Fouls,8
+6,Bournemouth,Away,Draw,Shots,13
+6,Bournemouth,Away,Draw,ShotsOnTarget,4
+6,Nott'm Forest,Home,Draw,Corners,2
+6,Nott'm Forest,Home,Draw,Fouls,17
+6,Nott'm Forest,Home,Draw,Shots,14
+6,Nott'm Forest,Home,Draw,ShotsOnTarget,8
+7,Aston Villa,Away,Win,Corners,3
+7,Aston Villa,Away,Win,Fouls,11
+7,Aston Villa,Away,Win,Shots,15
+7,Aston Villa,Away,Win,ShotsOnTarget,3
+7,West Ham,Home,Loss,Corners,5
+7,West Ham,Home,Loss,Fouls,18
+7,West Ham,Home,Loss,Shots,14
+7,West Ham,Home,Loss,ShotsOnTarget,3
+8,Brentford,Home,Win,Corners,4
+8,Brentford,Home,Win,Fouls,6
+8,Brentford,Home,Win,Shots,9
+8,Brentford,Home,Win,ShotsOnTarget,5
+8,Crystal Palace,Away,Loss,Corners,7
+8,Crystal Palace,Away,Loss,Fouls,15
+8,Crystal Palace,Away,Loss,Shots,14
+8,Crystal Palace,Away,Loss,ShotsOnTarget,6
+9,Chelsea,Home,Loss,Corners,4
+9,Chelsea,Home,Loss,Fouls,12
+9,Chelsea,Home,Loss,Shots,10
+9,Chelsea,Home,Loss,ShotsOnTarget,3
+9,Man City,Away,Win,Corners,3
+9,Man City,Away,Win,Fouls,9
+9,Man City,Away,Win,Shots,11
+9,Man City,Away,Win,ShotsOnTarget,5
+10,Leicester,Home,Draw,Corners,2
+10,Leicester,Home,Draw,Fouls,11
+10,Leicester,Home,Draw,Shots,7
+10,Leicester,Home,Draw,ShotsOnTarget,3
+10,Tottenham,Away,Draw,Corners,13
+10,Tottenham,Away,Draw,Fouls,12
+10,Tottenham,Away,Draw,Shots,15
+10,Tottenham,Away,Draw,ShotsOnTarget,7
+11,Brighton,Home,Win,Corners,4
+11,Brighton,Home,Win,Fouls,9
+11,Brighton,Home,Win,Shots,14
+11,Brighton,Home,Win,ShotsOnTarget,5
+11,Man United,Away,Loss,Corners,4
+11,Man United,Away,Loss,Fouls,13
+11,Man United,Away,Loss,Shots,11
+11,Man United,Away,Loss,ShotsOnTarget,4
+12,Crystal Palace,Home,Loss,Corners,3
+12,Crystal Palace,Home,Loss,Fouls,9
+12,Crystal Palace,Home,Loss,Shots,14
+12,Crystal Palace,Home,Loss,ShotsOnTarget,2
+12,West Ham,Away,Win,Corners,3
+12,West Ham,Away,Win,Fouls,17
+12,West Ham,Away,Win,Shots,18
+12,West Ham,Away,Win,ShotsOnTarget,3
+13,Fulham,Home,Win,Corners,7
+13,Fulham,Home,Win,Fouls,14
+13,Fulham,Home,Win,Shots,18
+13,Fulham,Home,Win,ShotsOnTarget,6
+13,Leicester,Away,Loss,Corners,5
+13,Leicester,Away,Loss,Fouls,13
+13,Leicester,Away,Loss,Shots,10
+13,Leicester,Away,Loss,ShotsOnTarget,4
+14,Ipswich,Away,Loss,Corners,1
+14,Ipswich,Away,Loss,Fouls,15
+14,Ipswich,Away,Loss,Shots,1
+14,Ipswich,Away,Loss,ShotsOnTarget,1
+14,Man City,Home,Win,Corners,10
+14,Man City,Home,Win,Fouls,4
+14,Man City,Home,Win,Shots,14
+14,Man City,Home,Win,ShotsOnTarget,5
+15,Nott'm Forest,Away,Win,Corners,10
+15,Nott'm Forest,Away,Win,Fouls,14
+15,Nott'm Forest,Away,Win,Shots,23
+15,Nott'm Forest,Away,Win,ShotsOnTarget,8
+15,Southampton,Home,Loss,Corners,4
+15,Southampton,Home,Loss,Fouls,14
+15,Southampton,Home,Loss,Shots,5
+15,Southampton,Home,Loss,ShotsOnTarget,1
+16,Everton,Away,Loss,Corners,5
+16,Everton,Away,Loss,Fouls,15
+16,Everton,Away,Loss,Shots,10
+16,Everton,Away,Loss,ShotsOnTarget,1
+16,Tottenham,Home,Win,Corners,12
+16,Tottenham,Home,Win,Fouls,11
+16,Tottenham,Home,Win,Shots,13
+16,Tottenham,Home,Win,ShotsOnTarget,7
+17,Arsenal,Away,Win,Corners,1
+17,Arsenal,Away,Win,Fouls,15
+17,Arsenal,Away,Win,Shots,9
+17,Arsenal,Away,Win,ShotsOnTarget,4
+17,Aston Villa,Home,Loss,Corners,4
+17,Aston Villa,Home,Loss,Fouls,8
+17,Aston Villa,Home,Loss,Shots,11
+17,Aston Villa,Home,Loss,ShotsOnTarget,3
+18,Bournemouth,Home,Draw,Corners,8
+18,Bournemouth,Home,Draw,Fouls,19
+18,Bournemouth,Home,Draw,Shots,16
+18,Bournemouth,Home,Draw,ShotsOnTarget,4
+18,Newcastle,Away,Draw,Corners,9
+18,Newcastle,Away,Draw,Fouls,8
+18,Newcastle,Away,Draw,Shots,14
+18,Newcastle,Away,Draw,ShotsOnTarget,5
+19,Chelsea,Away,Win,Corners,5
+19,Chelsea,Away,Win,Fouls,13
+19,Chelsea,Away,Win,Shots,14
+19,Chelsea,Away,Win,ShotsOnTarget,8
+19,Wolves,Home,Loss,Corners,5
+19,Wolves,Home,Loss,Fouls,13
+19,Wolves,Home,Loss,Shots,12
+19,Wolves,Home,Loss,ShotsOnTarget,4
+20,Brentford,Away,Loss,Corners,4
+20,Brentford,Away,Loss,Fouls,7
+20,Brentford,Away,Loss,Shots,8
+20,Brentford,Away,Loss,ShotsOnTarget,2
+20,Liverpool,Home,Win,Corners,9
+20,Liverpool,Home,Win,Fouls,10
+20,Liverpool,Home,Win,Shots,19
+20,Liverpool,Home,Win,ShotsOnTarget,8
+21,Arsenal,Home,Draw,Corners,3
+21,Arsenal,Home,Draw,Fouls,12
+21,Arsenal,Home,Draw,Shots,11
+21,Arsenal,Home,Draw,ShotsOnTarget,7
+21,Brighton,Away,Draw,Corners,7
+21,Brighton,Away,Draw,Fouls,7
+21,Brighton,Away,Draw,Shots,22
+21,Brighton,Away,Draw,ShotsOnTarget,4
+22,Brentford,Home,Win,Corners,2
+22,Brentford,Home,Win,Fouls,10
+22,Brentford,Home,Win,Shots,20
+22,Brentford,Home,Win,ShotsOnTarget,7
+22,Southampton,Away,Loss,Corners,8
+22,Southampton,Away,Loss,Fouls,7
+22,Southampton,Away,Loss,Shots,18
+22,Southampton,Away,Loss,ShotsOnTarget,6
+23,Bournemouth,Away,Win,Corners,4
+23,Bournemouth,Away,Win,Fouls,1
+23,Bournemouth,Away,Win,Shots,17
+23,Bournemouth,Away,Win,ShotsOnTarget,7
+23,Everton,Home,Loss,Corners,8
+23,Everton,Home,Loss,Fouls,6
+23,Everton,Home,Loss,Shots,18
+23,Everton,Home,Loss,ShotsOnTarget,8
+24,Fulham,Away,Draw,Corners,6
+24,Fulham,Away,Draw,Fouls,15
+24,Fulham,Away,Draw,Shots,9
+24,Fulham,Away,Draw,ShotsOnTarget,4
+24,Ipswich,Home,Draw,Corners,8
+24,Ipswich,Home,Draw,Fouls,15
+24,Ipswich,Home,Draw,Shots,11
+24,Ipswich,Home,Draw,ShotsOnTarget,4
+25,Aston Villa,Away,Win,Corners,4
+25,Aston Villa,Away,Win,Fouls,21
+25,Aston Villa,Away,Win,Shots,10
+25,Aston Villa,Away,Win,ShotsOnTarget,5
+25,Leicester,Home,Loss,Corners,1
+25,Leicester,Home,Loss,Fouls,13
+25,Leicester,Home,Loss,Shots,9
+25,Leicester,Home,Loss,ShotsOnTarget,3
+26,Nott'm Forest,Home,Draw,Corners,7
+26,Nott'm Forest,Home,Draw,Fouls,15
+26,Nott'm Forest,Home,Draw,Shots,16
+26,Nott'm Forest,Home,Draw,ShotsOnTarget,5
+26,Wolves,Away,Draw,Corners,3
+26,Wolves,Away,Draw,Fouls,18
+26,Wolves,Away,Draw,Shots,11
+26,Wolves,Away,Draw,ShotsOnTarget,3
+27,Man City,Away,Win,Corners,11
+27,Man City,Away,Win,Fouls,3
+27,Man City,Away,Win,Shots,23
+27,Man City,Away,Win,ShotsOnTarget,8
+27,West Ham,Home,Loss,Corners,3
+27,West Ham,Home,Loss,Fouls,10
+27,West Ham,Home,Loss,Shots,10
+27,West Ham,Home,Loss,ShotsOnTarget,2
+28,Chelsea,Home,Draw,Corners,4
+28,Chelsea,Home,Draw,Fouls,9
+28,Chelsea,Home,Draw,Shots,13
+28,Chelsea,Home,Draw,ShotsOnTarget,7
+28,Crystal Palace,Away,Draw,Corners,5
+28,Crystal Palace,Away,Draw,Fouls,13
+28,Crystal Palace,Away,Draw,Shots,9
+28,Crystal Palace,Away,Draw,ShotsOnTarget,3
+29,Newcastle,Home,Win,Corners,7
+29,Newcastle,Home,Win,Fouls,16
+29,Newcastle,Home,Win,Shots,9
+29,Newcastle,Home,Win,ShotsOnTarget,3
+29,Tottenham,Away,Loss,Corners,12
+29,Tottenham,Away,Loss,Fouls,13
+29,Tottenham,Away,Loss,Shots,20
+29,Tottenham,Away,Loss,ShotsOnTarget,6
+30,Liverpool,Away,Win,Corners,2
+30,Liverpool,Away,Win,Fouls,7
+30,Liverpool,Away,Win,Shots,11
+30,Liverpool,Away,Win,ShotsOnTarget,3
+30,Man United,Home,Loss,Corners,5
+30,Man United,Home,Loss,Fouls,7
+30,Man United,Home,Loss,Shots,8
+30,Man United,Home,Loss,ShotsOnTarget,3
+31,Man United,Away,Win,Corners,7
+31,Man United,Away,Win,Fouls,14
+31,Man United,Away,Win,Shots,20
+31,Man United,Away,Win,ShotsOnTarget,10
+31,Southampton,Home,Loss,Corners,0
+31,Southampton,Home,Loss,Fouls,11
+31,Southampton,Home,Loss,Shots,6
+31,Southampton,Home,Loss,ShotsOnTarget,4
+32,Brighton,Home,Draw,Corners,9
+32,Brighton,Home,Draw,Fouls,14
+32,Brighton,Home,Draw,Shots,21
+32,Brighton,Home,Draw,ShotsOnTarget,6
+32,Ipswich,Away,Draw,Corners,2
+32,Ipswich,Away,Draw,Fouls,16
+32,Ipswich,Away,Draw,Shots,6
+32,Ipswich,Away,Draw,ShotsOnTarget,1
+33,Crystal Palace,Home,Draw,Corners,5
+33,Crystal Palace,Home,Draw,Fouls,11
+33,Crystal Palace,Home,Draw,Shots,20
+33,Crystal Palace,Home,Draw,ShotsOnTarget,4
+33,Leicester,Away,Draw,Corners,2
+33,Leicester,Away,Draw,Fouls,15
+33,Leicester,Away,Draw,Shots,9
+33,Leicester,Away,Draw,ShotsOnTarget,4
+34,Fulham,Home,Draw,Corners,3
+34,Fulham,Home,Draw,Fouls,15
+34,Fulham,Home,Draw,Shots,21
+34,Fulham,Home,Draw,ShotsOnTarget,5
+34,West Ham,Away,Draw,Corners,2
+34,West Ham,Away,Draw,Fouls,18
+34,West Ham,Away,Draw,Shots,11
+34,West Ham,Away,Draw,ShotsOnTarget,3
+35,Liverpool,Home,Loss,Corners,7
+35,Liverpool,Home,Loss,Fouls,15
+35,Liverpool,Home,Loss,Shots,14
+35,Liverpool,Home,Loss,ShotsOnTarget,5
+35,Nott'm Forest,Away,Win,Corners,2
+35,Nott'm Forest,Away,Win,Fouls,6
+35,Nott'm Forest,Away,Win,Shots,5
+35,Nott'm Forest,Away,Win,ShotsOnTarget,3
+36,Brentford,Away,Loss,Corners,3
+36,Brentford,Away,Loss,Fouls,3
+36,Brentford,Away,Loss,Shots,8
+36,Brentford,Away,Loss,ShotsOnTarget,5
+36,Man City,Home,Win,Corners,12
+36,Man City,Home,Win,Fouls,9
+36,Man City,Home,Win,Shots,18
+36,Man City,Home,Win,ShotsOnTarget,7
+37,Aston Villa,Home,Win,Corners,6
+37,Aston Villa,Home,Win,Fouls,10
+37,Aston Villa,Home,Win,Shots,17
+37,Aston Villa,Home,Win,ShotsOnTarget,8
+37,Everton,Away,Loss,Corners,2
+37,Everton,Away,Loss,Fouls,12
+37,Everton,Away,Loss,Shots,6
+37,Everton,Away,Loss,ShotsOnTarget,2
+38,Bournemouth,Home,Loss,Corners,6
+38,Bournemouth,Home,Loss,Fouls,16
+38,Bournemouth,Home,Loss,Shots,19
+38,Bournemouth,Home,Loss,ShotsOnTarget,7
+38,Chelsea,Away,Win,Corners,3
+38,Chelsea,Away,Win,Fouls,9
+38,Chelsea,Away,Win,Shots,10
+38,Chelsea,Away,Win,ShotsOnTarget,3
+39,Arsenal,Away,Win,Corners,6
+39,Arsenal,Away,Win,Fouls,10
+39,Arsenal,Away,Win,Shots,7
+39,Arsenal,Away,Win,ShotsOnTarget,4
+39,Tottenham,Home,Loss,Corners,7
+39,Tottenham,Home,Loss,Fouls,13
+39,Tottenham,Home,Loss,Shots,15
+39,Tottenham,Home,Loss,ShotsOnTarget,5
+40,Newcastle,Away,Win,Corners,7
+40,Newcastle,Away,Win,Fouls,6
+40,Newcastle,Away,Win,Shots,14
+40,Newcastle,Away,Win,ShotsOnTarget,6
+40,Wolves,Home,Loss,Corners,4
+40,Wolves,Home,Loss,Fouls,17
+40,Wolves,Home,Loss,Shots,12
+40,Wolves,Home,Loss,ShotsOnTarget,5
+41,Chelsea,Away,Win,Corners,5
+41,Chelsea,Away,Win,Fouls,9
+41,Chelsea,Away,Win,Shots,12
+41,Chelsea,Away,Win,ShotsOnTarget,5
+41,West Ham,Home,Loss,Corners,6
+41,West Ham,Home,Loss,Fouls,17
+41,West Ham,Home,Loss,Shots,15
+41,West Ham,Home,Loss,ShotsOnTarget,7
+42,Aston Villa,Home,Win,Corners,6
+42,Aston Villa,Home,Win,Fouls,11
+42,Aston Villa,Home,Win,Shots,9
+42,Aston Villa,Home,Win,ShotsOnTarget,4
+42,Wolves,Away,Loss,Corners,5
+42,Wolves,Away,Loss,Fouls,16
+42,Wolves,Away,Loss,Shots,10
+42,Wolves,Away,Loss,ShotsOnTarget,4
+43,Fulham,Home,Win,Corners,6
+43,Fulham,Home,Win,Fouls,16
+43,Fulham,Home,Win,Shots,22
+43,Fulham,Home,Win,ShotsOnTarget,11
+43,Newcastle,Away,Loss,Corners,0
+43,Newcastle,Away,Loss,Fouls,8
+43,Newcastle,Away,Loss,Shots,15
+43,Newcastle,Away,Loss,ShotsOnTarget,4
+44,Everton,Away,Draw,Corners,1
+44,Everton,Away,Draw,Fouls,12
+44,Everton,Away,Draw,Shots,16
+44,Everton,Away,Draw,ShotsOnTarget,5
+44,Leicester,Home,Draw,Corners,6
+44,Leicester,Home,Draw,Fouls,11
+44,Leicester,Home,Draw,Shots,12
+44,Leicester,Home,Draw,ShotsOnTarget,2
+45,Bournemouth,Away,Loss,Corners,9
+45,Bournemouth,Away,Loss,Fouls,12
+45,Bournemouth,Away,Loss,Shots,19
+45,Bournemouth,Away,Loss,ShotsOnTarget,6
+45,Liverpool,Home,Win,Corners,3
+45,Liverpool,Home,Win,Fouls,10
+45,Liverpool,Home,Win,Shots,19
+45,Liverpool,Home,Win,ShotsOnTarget,13
+46,Ipswich,Away,Draw,Corners,10
+46,Ipswich,Away,Draw,Fouls,16
+46,Ipswich,Away,Draw,Shots,13
+46,Ipswich,Away,Draw,ShotsOnTarget,6
+46,Southampton,Home,Draw,Corners,2
+46,Southampton,Home,Draw,Fouls,16
+46,Southampton,Home,Draw,Shots,11
+46,Southampton,Home,Draw,ShotsOnTarget,3
+47,Brentford,Away,Loss,Corners,4
+47,Brentford,Away,Loss,Fouls,9
+47,Brentford,Away,Loss,Shots,6
+47,Brentford,Away,Loss,ShotsOnTarget,6
+47,Tottenham,Home,Win,Corners,9
+47,Tottenham,Home,Win,Fouls,11
+47,Tottenham,Home,Win,Shots,23
+47,Tottenham,Home,Win,ShotsOnTarget,10
+48,Crystal Palace,Home,Draw,Corners,4
+48,Crystal Palace,Home,Draw,Fouls,7
+48,Crystal Palace,Home,Draw,Shots,9
+48,Crystal Palace,Home,Draw,ShotsOnTarget,4
+48,Man United,Away,Draw,Corners,11
+48,Man United,Away,Draw,Fouls,12
+48,Man United,Away,Draw,Shots,15
+48,Man United,Away,Draw,ShotsOnTarget,6
+49,Brighton,Home,Draw,Corners,9
+49,Brighton,Home,Draw,Fouls,12
+49,Brighton,Home,Draw,Shots,14
+49,Brighton,Home,Draw,ShotsOnTarget,3
+49,Nott'm Forest,Away,Draw,Corners,1
+49,Nott'm Forest,Away,Draw,Fouls,11
+49,Nott'm Forest,Away,Draw,Shots,4
+49,Nott'm Forest,Away,Draw,ShotsOnTarget,3
+50,Arsenal,Away,Draw,Corners,2
+50,Arsenal,Away,Draw,Fouls,10
+50,Arsenal,Away,Draw,Shots,5
+50,Arsenal,Away,Draw,ShotsOnTarget,3
+50,Man City,Home,Draw,Corners,8
+50,Man City,Home,Draw,Fouls,7
+50,Man City,Home,Draw,Shots,33
+50,Man City,Home,Draw,ShotsOnTarget,11
+51,Man City,Away,Draw,Corners,6
+51,Man City,Away,Draw,Fouls,10
+51,Man City,Away,Draw,Shots,16
+51,Man City,Away,Draw,ShotsOnTarget,6
+51,Newcastle,Home,Draw,Corners,5
+51,Newcastle,Home,Draw,Fouls,14
+51,Newcastle,Home,Draw,Shots,11
+51,Newcastle,Home,Draw,ShotsOnTarget,4
+52,Arsenal,Home,Win,Corners,17
+52,Arsenal,Home,Win,Fouls,11
+52,Arsenal,Home,Win,Shots,36
+52,Arsenal,Home,Win,ShotsOnTarget,16
+52,Leicester,Away,Loss,Corners,0
+52,Leicester,Away,Loss,Fouls,6
+52,Leicester,Away,Loss,Shots,5
+52,Leicester,Away,Loss,ShotsOnTarget,3
+53,Brentford,Home,Draw,Corners,7
+53,Brentford,Home,Draw,Fouls,2
+53,Brentford,Home,Draw,Shots,8
+53,Brentford,Home,Draw,ShotsOnTarget,3
+53,West Ham,Away,Draw,Corners,7
+53,West Ham,Away,Draw,Fouls,11
+53,West Ham,Away,Draw,Shots,19
+53,West Ham,Away,Draw,ShotsOnTarget,3
+54,Brighton,Away,Loss,Corners,2
+54,Brighton,Away,Loss,Fouls,8
+54,Brighton,Away,Loss,Shots,15
+54,Brighton,Away,Loss,ShotsOnTarget,5
+54,Chelsea,Home,Win,Corners,8
+54,Chelsea,Home,Win,Fouls,11
+54,Chelsea,Home,Win,Shots,15
+54,Chelsea,Home,Win,ShotsOnTarget,7
+55,Crystal Palace,Away,Loss,Corners,8
+55,Crystal Palace,Away,Loss,Fouls,11
+55,Crystal Palace,Away,Loss,Shots,17
+55,Crystal Palace,Away,Loss,ShotsOnTarget,5
+55,Everton,Home,Win,Corners,5
+55,Everton,Home,Win,Fouls,13
+55,Everton,Home,Win,Shots,8
+55,Everton,Home,Win,ShotsOnTarget,2
+56,Fulham,Away,Win,Corners,5
+56,Fulham,Away,Win,Fouls,15
+56,Fulham,Away,Win,Shots,14
+56,Fulham,Away,Win,ShotsOnTarget,2
+56,Nott'm Forest,Home,Loss,Corners,6
+56,Nott'm Forest,Home,Loss,Fouls,11
+56,Nott'm Forest,Home,Loss,Shots,11
+56,Nott'm Forest,Home,Loss,ShotsOnTarget,1
+57,Liverpool,Away,Win,Corners,10
+57,Liverpool,Away,Win,Fouls,8
+57,Liverpool,Away,Win,Shots,10
+57,Liverpool,Away,Win,ShotsOnTarget,6
+57,Wolves,Home,Loss,Corners,2
+57,Wolves,Home,Loss,Fouls,16
+57,Wolves,Home,Loss,Shots,8
+57,Wolves,Home,Loss,ShotsOnTarget,3
+58,Aston Villa,Away,Draw,Corners,0
+58,Aston Villa,Away,Draw,Fouls,14
+58,Aston Villa,Away,Draw,Shots,7
+58,Aston Villa,Away,Draw,ShotsOnTarget,3
+58,Ipswich,Home,Draw,Corners,10
+58,Ipswich,Home,Draw,Fouls,10
+58,Ipswich,Home,Draw,Shots,15
+58,Ipswich,Home,Draw,ShotsOnTarget,5
+59,Man United,Home,Loss,Corners,5
+59,Man United,Home,Loss,Fouls,16
+59,Man United,Home,Loss,Shots,11
+59,Man United,Home,Loss,ShotsOnTarget,2
+59,Tottenham,Away,Win,Corners,3
+59,Tottenham,Away,Win,Fouls,14
+59,Tottenham,Away,Win,Shots,24
+59,Tottenham,Away,Win,ShotsOnTarget,10
+60,Bournemouth,Home,Win,Corners,7
+60,Bournemouth,Home,Win,Fouls,19
+60,Bournemouth,Home,Win,Shots,14
+60,Bournemouth,Home,Win,ShotsOnTarget,6
+60,Southampton,Away,Loss,Corners,4
+60,Southampton,Away,Loss,Fouls,12
+60,Southampton,Away,Loss,Shots,9
+60,Southampton,Away,Loss,ShotsOnTarget,3
+61,Crystal Palace,Home,Loss,Corners,3
+61,Crystal Palace,Home,Loss,Fouls,7
+61,Crystal Palace,Home,Loss,Shots,9
+61,Crystal Palace,Home,Loss,ShotsOnTarget,5
+61,Liverpool,Away,Win,Corners,8
+61,Liverpool,Away,Win,Fouls,15
+61,Liverpool,Away,Win,Shots,16
+61,Liverpool,Away,Win,ShotsOnTarget,4
+62,Arsenal,Home,Win,Corners,13
+62,Arsenal,Home,Win,Fouls,10
+62,Arsenal,Home,Win,Shots,29
+62,Arsenal,Home,Win,ShotsOnTarget,6
+62,Southampton,Away,Loss,Corners,1
+62,Southampton,Away,Loss,Fouls,9
+62,Southampton,Away,Loss,Shots,8
+62,Southampton,Away,Loss,ShotsOnTarget,2
+63,Brentford,Home,Win,Corners,10
+63,Brentford,Home,Win,Fouls,9
+63,Brentford,Home,Win,Shots,19
+63,Brentford,Home,Win,ShotsOnTarget,12
+63,Wolves,Away,Loss,Corners,3
+63,Wolves,Away,Loss,Fouls,10
+63,Wolves,Away,Loss,Shots,17
+63,Wolves,Away,Loss,ShotsOnTarget,6
+64,Bournemouth,Away,Loss,Corners,9
+64,Bournemouth,Away,Loss,Fouls,14
+64,Bournemouth,Away,Loss,Shots,17
+64,Bournemouth,Away,Loss,ShotsOnTarget,2
+64,Leicester,Home,Win,Corners,0
+64,Leicester,Home,Win,Fouls,12
+64,Leicester,Home,Win,Shots,6
+64,Leicester,Home,Win,ShotsOnTarget,2
+65,Fulham,Away,Loss,Corners,3
+65,Fulham,Away,Loss,Fouls,10
+65,Fulham,Away,Loss,Shots,11
+65,Fulham,Away,Loss,ShotsOnTarget,4
+65,Man City,Home,Win,Corners,8
+65,Man City,Home,Win,Fouls,4
+65,Man City,Home,Win,Shots,20
+65,Man City,Home,Win,ShotsOnTarget,7
+66,Ipswich,Away,Loss,Corners,5
+66,Ipswich,Away,Loss,Fouls,6
+66,Ipswich,Away,Loss,Shots,9
+66,Ipswich,Away,Loss,ShotsOnTarget,2
+66,West Ham,Home,Win,Corners,5
+66,West Ham,Home,Win,Fouls,12
+66,West Ham,Home,Win,Shots,23
+66,West Ham,Home,Win,ShotsOnTarget,13
+67,Everton,Home,Draw,Corners,0
+67,Everton,Home,Draw,Fouls,12
+67,Everton,Home,Draw,Shots,8
+67,Everton,Home,Draw,ShotsOnTarget,2
+67,Newcastle,Away,Draw,Corners,10
+67,Newcastle,Away,Draw,Fouls,8
+67,Newcastle,Away,Draw,Shots,14
+67,Newcastle,Away,Draw,ShotsOnTarget,3
+68,Aston Villa,Home,Draw,Corners,6
+68,Aston Villa,Home,Draw,Fouls,12
+68,Aston Villa,Home,Draw,Shots,11
+68,Aston Villa,Home,Draw,ShotsOnTarget,1
+68,Man United,Away,Draw,Corners,3
+68,Man United,Away,Draw,Fouls,11
+68,Man United,Away,Draw,Shots,10
+68,Man United,Away,Draw,ShotsOnTarget,4
+69,Chelsea,Home,Draw,Corners,11
+69,Chelsea,Home,Draw,Fouls,12
+69,Chelsea,Home,Draw,Shots,22
+69,Chelsea,Home,Draw,ShotsOnTarget,8
+69,Nott'm Forest,Away,Draw,Corners,3
+69,Nott'm Forest,Away,Draw,Fouls,11
+69,Nott'm Forest,Away,Draw,Shots,16
+69,Nott'm Forest,Away,Draw,ShotsOnTarget,9
+70,Brighton,Home,Win,Corners,4
+70,Brighton,Home,Win,Fouls,14
+70,Brighton,Home,Win,Shots,11
+70,Brighton,Home,Win,ShotsOnTarget,4
+70,Tottenham,Away,Loss,Corners,7
+70,Tottenham,Away,Loss,Fouls,10
+70,Tottenham,Away,Loss,Shots,13
+70,Tottenham,Away,Loss,ShotsOnTarget,3
+71,Tottenham,Home,Win,Corners,13
+71,Tottenham,Home,Win,Fouls,10
+71,Tottenham,Home,Win,Shots,22
+71,Tottenham,Home,Win,ShotsOnTarget,7
+71,West Ham,Away,Loss,Corners,5
+71,West Ham,Away,Loss,Fouls,15
+71,West Ham,Away,Loss,Shots,11
+71,West Ham,Away,Loss,ShotsOnTarget,4
+72,Aston Villa,Away,Win,Corners,11
+72,Aston Villa,Away,Win,Fouls,11
+72,Aston Villa,Away,Win,Shots,14
+72,Aston Villa,Away,Win,ShotsOnTarget,5
+72,Fulham,Home,Loss,Corners,6
+72,Fulham,Home,Loss,Fouls,8
+72,Fulham,Home,Loss,Shots,10
+72,Fulham,Home,Loss,ShotsOnTarget,4
+73,Everton,Away,Win,Corners,8
+73,Everton,Away,Win,Fouls,10
+73,Everton,Away,Win,Shots,11
+73,Everton,Away,Win,ShotsOnTarget,8
+73,Ipswich,Home,Loss,Corners,5
+73,Ipswich,Home,Loss,Fouls,12
+73,Ipswich,Home,Loss,Shots,13
+73,Ipswich,Home,Loss,ShotsOnTarget,2
+74,Brentford,Away,Loss,Corners,2
+74,Brentford,Away,Loss,Fouls,5
+74,Brentford,Away,Loss,Shots,8
+74,Brentford,Away,Loss,ShotsOnTarget,2
+74,Man United,Home,Win,Corners,9
+74,Man United,Home,Win,Fouls,14
+74,Man United,Home,Win,Shots,23
+74,Man United,Home,Win,ShotsOnTarget,11
+75,Brighton,Away,Win,Corners,4
+75,Brighton,Away,Win,Fouls,9
+75,Brighton,Away,Win,Shots,10
+75,Brighton,Away,Win,ShotsOnTarget,5
+75,Newcastle,Home,Loss,Corners,9
+75,Newcastle,Home,Loss,Fouls,11
+75,Newcastle,Home,Loss,Shots,21
+75,Newcastle,Home,Loss,ShotsOnTarget,6
+76,Leicester,Away,Win,Corners,6
+76,Leicester,Away,Win,Fouls,10
+76,Leicester,Away,Win,Shots,18
+76,Leicester,Away,Win,ShotsOnTarget,4
+76,Southampton,Home,Loss,Corners,10
+76,Southampton,Home,Loss,Fouls,10
+76,Southampton,Home,Loss,Shots,14
+76,Southampton,Home,Loss,ShotsOnTarget,7
+77,Arsenal,Away,Loss,Corners,4
+77,Arsenal,Away,Loss,Fouls,11
+77,Arsenal,Away,Loss,Shots,6
+77,Arsenal,Away,Loss,ShotsOnTarget,1
+77,Bournemouth,Home,Win,Corners,7
+77,Bournemouth,Home,Win,Fouls,12
+77,Bournemouth,Home,Win,Shots,13
+77,Bournemouth,Home,Win,ShotsOnTarget,4
+78,Man City,Away,Win,Corners,18
+78,Man City,Away,Win,Fouls,5
+78,Man City,Away,Win,Shots,22
+78,Man City,Away,Win,ShotsOnTarget,7
+78,Wolves,Home,Loss,Corners,1
+78,Wolves,Home,Loss,Fouls,8
+78,Wolves,Home,Loss,Shots,3
+78,Wolves,Home,Loss,ShotsOnTarget,2
+79,Chelsea,Away,Loss,Corners,6
+79,Chelsea,Away,Loss,Fouls,13
+79,Chelsea,Away,Loss,Shots,12
+79,Chelsea,Away,Loss,ShotsOnTarget,2
+79,Liverpool,Home,Win,Corners,1
+79,Liverpool,Home,Win,Fouls,12
+79,Liverpool,Home,Win,Shots,9
+79,Liverpool,Home,Win,ShotsOnTarget,5
+80,Crystal Palace,Away,Loss,Corners,6
+80,Crystal Palace,Away,Loss,Fouls,12
+80,Crystal Palace,Away,Loss,Shots,20
+80,Crystal Palace,Away,Loss,ShotsOnTarget,7
+80,Nott'm Forest,Home,Win,Corners,6
+80,Nott'm Forest,Home,Win,Fouls,9
+80,Nott'm Forest,Home,Win,Shots,20
+80,Nott'm Forest,Home,Win,ShotsOnTarget,6
+81,Leicester,Home,Loss,Corners,6
+81,Leicester,Home,Loss,Fouls,16
+81,Leicester,Home,Loss,Shots,11
+81,Leicester,Home,Loss,ShotsOnTarget,1
+81,Nott'm Forest,Away,Win,Corners,7
+81,Nott'm Forest,Away,Win,Fouls,9
+81,Nott'm Forest,Away,Win,Shots,20
+81,Nott'm Forest,Away,Win,ShotsOnTarget,5
+82,Aston Villa,Home,Draw,Corners,9
+82,Aston Villa,Home,Draw,Fouls,12
+82,Aston Villa,Home,Draw,Shots,18
+82,Aston Villa,Home,Draw,ShotsOnTarget,8
+82,Bournemouth,Away,Draw,Corners,7
+82,Bournemouth,Away,Draw,Fouls,14
+82,Bournemouth,Away,Draw,Shots,11
+82,Bournemouth,Away,Draw,ShotsOnTarget,3
+83,Brentford,Home,Win,Corners,5
+83,Brentford,Home,Win,Fouls,7
+83,Brentford,Home,Win,Shots,20
+83,Brentford,Home,Win,ShotsOnTarget,9
+83,Ipswich,Away,Loss,Corners,5
+83,Ipswich,Away,Loss,Fouls,10
+83,Ipswich,Away,Loss,Shots,11
+83,Ipswich,Away,Loss,ShotsOnTarget,5
+84,Brighton,Home,Draw,Corners,9
+84,Brighton,Home,Draw,Fouls,12
+84,Brighton,Home,Draw,Shots,19
+84,Brighton,Home,Draw,ShotsOnTarget,6
+84,Wolves,Away,Draw,Corners,6
+84,Wolves,Away,Draw,Fouls,10
+84,Wolves,Away,Draw,Shots,14
+84,Wolves,Away,Draw,ShotsOnTarget,7
+85,Man City,Home,Win,Corners,12
+85,Man City,Home,Win,Fouls,9
+85,Man City,Home,Win,Shots,22
+85,Man City,Home,Win,ShotsOnTarget,8
+85,Southampton,Away,Loss,Corners,1
+85,Southampton,Away,Loss,Fouls,9
+85,Southampton,Away,Loss,Shots,5
+85,Southampton,Away,Loss,ShotsOnTarget,2
+86,Everton,Home,Draw,Corners,4
+86,Everton,Home,Draw,Fouls,8
+86,Everton,Home,Draw,Shots,10
+86,Everton,Home,Draw,ShotsOnTarget,5
+86,Fulham,Away,Draw,Corners,2
+86,Fulham,Away,Draw,Fouls,8
+86,Fulham,Away,Draw,Shots,14
+86,Fulham,Away,Draw,ShotsOnTarget,3
+87,Chelsea,Home,Win,Corners,7
+87,Chelsea,Home,Win,Fouls,13
+87,Chelsea,Home,Win,Shots,17
+87,Chelsea,Home,Win,ShotsOnTarget,7
+87,Newcastle,Away,Loss,Corners,4
+87,Newcastle,Away,Loss,Fouls,16
+87,Newcastle,Away,Loss,Shots,11
+87,Newcastle,Away,Loss,ShotsOnTarget,3
+88,Crystal Palace,Home,Win,Corners,8
+88,Crystal Palace,Home,Win,Fouls,16
+88,Crystal Palace,Home,Win,Shots,14
+88,Crystal Palace,Home,Win,ShotsOnTarget,6
+88,Tottenham,Away,Loss,Corners,8
+88,Tottenham,Away,Loss,Fouls,12
+88,Tottenham,Away,Loss,Shots,11
+88,Tottenham,Away,Loss,ShotsOnTarget,3
+89,Man United,Away,Loss,Corners,5
+89,Man United,Away,Loss,Fouls,7
+89,Man United,Away,Loss,Shots,18
+89,Man United,Away,Loss,ShotsOnTarget,5
+89,West Ham,Home,Win,Corners,6
+89,West Ham,Home,Win,Fouls,6
+89,West Ham,Home,Win,Shots,12
+89,West Ham,Home,Win,ShotsOnTarget,3
+90,Arsenal,Home,Draw,Corners,1
+90,Arsenal,Home,Draw,Fouls,14
+90,Arsenal,Home,Draw,Shots,9
+90,Arsenal,Home,Draw,ShotsOnTarget,3
+90,Liverpool,Away,Draw,Corners,3
+90,Liverpool,Away,Draw,Fouls,14
+90,Liverpool,Away,Draw,Shots,9
+90,Liverpool,Away,Draw,ShotsOnTarget,4
+91,Arsenal,Away,Loss,Corners,6
+91,Arsenal,Away,Loss,Fouls,18
+91,Arsenal,Away,Loss,Shots,10
+91,Arsenal,Away,Loss,ShotsOnTarget,1
+91,Newcastle,Home,Win,Corners,4
+91,Newcastle,Home,Win,Fouls,16
+91,Newcastle,Home,Win,Shots,9
+91,Newcastle,Home,Win,ShotsOnTarget,4
+92,Bournemouth,Home,Win,Corners,3
+92,Bournemouth,Home,Win,Fouls,11
+92,Bournemouth,Home,Win,Shots,12
+92,Bournemouth,Home,Win,ShotsOnTarget,6
+92,Man City,Away,Loss,Corners,10
+92,Man City,Away,Loss,Fouls,6
+92,Man City,Away,Loss,Shots,18
+92,Man City,Away,Loss,ShotsOnTarget,4
+93,Ipswich,Home,Draw,Corners,4
+93,Ipswich,Home,Draw,Fouls,11
+93,Ipswich,Home,Draw,Shots,14
+93,Ipswich,Home,Draw,ShotsOnTarget,2
+93,Leicester,Away,Draw,Corners,6
+93,Leicester,Away,Draw,Fouls,10
+93,Leicester,Away,Draw,Shots,20
+93,Leicester,Away,Draw,ShotsOnTarget,6
+94,Brighton,Away,Loss,Corners,7
+94,Brighton,Away,Loss,Fouls,18
+94,Brighton,Away,Loss,Shots,13
+94,Brighton,Away,Loss,ShotsOnTarget,5
+94,Liverpool,Home,Win,Corners,10
+94,Liverpool,Home,Win,Fouls,10
+94,Liverpool,Home,Win,Shots,16
+94,Liverpool,Home,Win,ShotsOnTarget,8
+95,Nott'm Forest,Home,Win,Corners,11
+95,Nott'm Forest,Home,Win,Fouls,7
+95,Nott'm Forest,Home,Win,Shots,19
+95,Nott'm Forest,Home,Win,ShotsOnTarget,6
+95,West Ham,Away,Loss,Corners,6
+95,West Ham,Away,Loss,Fouls,9
+95,West Ham,Away,Loss,Shots,4
+95,West Ham,Away,Loss,ShotsOnTarget,2
+96,Everton,Away,Loss,Corners,6
+96,Everton,Away,Loss,Fouls,18
+96,Everton,Away,Loss,Shots,16
+96,Everton,Away,Loss,ShotsOnTarget,5
+96,Southampton,Home,Win,Corners,3
+96,Southampton,Home,Win,Fouls,14
+96,Southampton,Home,Win,Shots,9
+96,Southampton,Home,Win,ShotsOnTarget,2
+97,Crystal Palace,Away,Draw,Corners,6
+97,Crystal Palace,Away,Draw,Fouls,9
+97,Crystal Palace,Away,Draw,Shots,19
+97,Crystal Palace,Away,Draw,ShotsOnTarget,7
+97,Wolves,Home,Draw,Corners,3
+97,Wolves,Home,Draw,Fouls,7
+97,Wolves,Home,Draw,Shots,11
+97,Wolves,Home,Draw,ShotsOnTarget,6
+98,Aston Villa,Away,Loss,Corners,4
+98,Aston Villa,Away,Loss,Fouls,14
+98,Aston Villa,Away,Loss,Shots,12
+98,Aston Villa,Away,Loss,ShotsOnTarget,1
+98,Tottenham,Home,Win,Corners,6
+98,Tottenham,Home,Win,Fouls,14
+98,Tottenham,Home,Win,Shots,16
+98,Tottenham,Home,Win,ShotsOnTarget,6
+99,Chelsea,Away,Draw,Corners,8
+99,Chelsea,Away,Draw,Fouls,14
+99,Chelsea,Away,Draw,Shots,12
+99,Chelsea,Away,Draw,ShotsOnTarget,3
+99,Man United,Home,Draw,Corners,4
+99,Man United,Home,Draw,Fouls,19
+99,Man United,Home,Draw,Shots,11
+99,Man United,Home,Draw,ShotsOnTarget,4
+100,Brentford,Away,Loss,Corners,3
+100,Brentford,Away,Loss,Fouls,10
+100,Brentford,Away,Loss,Shots,5
+100,Brentford,Away,Loss,ShotsOnTarget,2
+100,Fulham,Home,Win,Corners,11
+100,Fulham,Home,Win,Fouls,3
+100,Fulham,Home,Win,Shots,26
+100,Fulham,Home,Win,ShotsOnTarget,12
+101,Bournemouth,Away,Loss,Corners,4
+101,Bournemouth,Away,Loss,Fouls,16
+101,Bournemouth,Away,Loss,Shots,15
+101,Bournemouth,Away,Loss,ShotsOnTarget,3
+101,Brentford,Home,Win,Corners,6
+101,Brentford,Home,Win,Fouls,8
+101,Brentford,Home,Win,Shots,12
+101,Brentford,Home,Win,ShotsOnTarget,6
+102,Crystal Palace,Home,Loss,Corners,1
+102,Crystal Palace,Home,Loss,Fouls,10
+102,Crystal Palace,Home,Loss,Shots,13
+102,Crystal Palace,Home,Loss,ShotsOnTarget,5
+102,Fulham,Away,Win,Corners,8
+102,Fulham,Away,Win,Fouls,11
+102,Fulham,Away,Win,Shots,17
+102,Fulham,Away,Win,ShotsOnTarget,7
+103,Everton,Away,Draw,Corners,6
+103,Everton,Away,Draw,Fouls,9
+103,Everton,Away,Draw,Shots,18
+103,Everton,Away,Draw,ShotsOnTarget,4
+103,West Ham,Home,Draw,Corners,7
+103,West Ham,Home,Draw,Fouls,10
+103,West Ham,Home,Draw,Shots,11
+103,West Ham,Home,Draw,ShotsOnTarget,6
+104,Southampton,Away,Loss,Corners,9
+104,Southampton,Away,Loss,Fouls,12
+104,Southampton,Away,Loss,Shots,9
+104,Southampton,Away,Loss,ShotsOnTarget,0
+104,Wolves,Home,Win,Corners,1
+104,Wolves,Home,Win,Fouls,14
+104,Wolves,Home,Win,Shots,8
+104,Wolves,Home,Win,ShotsOnTarget,4
+105,Brighton,Home,Win,Corners,0
+105,Brighton,Home,Win,Fouls,12
+105,Brighton,Home,Win,Shots,10
+105,Brighton,Home,Win,ShotsOnTarget,4
+105,Man City,Away,Loss,Corners,4
+105,Man City,Away,Loss,Fouls,10
+105,Man City,Away,Loss,Shots,15
+105,Man City,Away,Loss,ShotsOnTarget,6
+106,Aston Villa,Away,Loss,Corners,9
+106,Aston Villa,Away,Loss,Fouls,15
+106,Aston Villa,Away,Loss,Shots,12
+106,Aston Villa,Away,Loss,ShotsOnTarget,2
+106,Liverpool,Home,Win,Corners,2
+106,Liverpool,Home,Win,Fouls,11
+106,Liverpool,Home,Win,Shots,14
+106,Liverpool,Home,Win,ShotsOnTarget,5
+107,Leicester,Away,Loss,Corners,5
+107,Leicester,Away,Loss,Fouls,5
+107,Leicester,Away,Loss,Shots,6
+107,Leicester,Away,Loss,ShotsOnTarget,5
+107,Man United,Home,Win,Corners,1
+107,Man United,Home,Win,Fouls,9
+107,Man United,Home,Win,Shots,13
+107,Man United,Home,Win,ShotsOnTarget,3
+108,Newcastle,Away,Win,Corners,5
+108,Newcastle,Away,Win,Fouls,6
+108,Newcastle,Away,Win,Shots,17
+108,Newcastle,Away,Win,ShotsOnTarget,6
+108,Nott'm Forest,Home,Loss,Corners,4
+108,Nott'm Forest,Home,Loss,Fouls,13
+108,Nott'm Forest,Home,Loss,Shots,9
+108,Nott'm Forest,Home,Loss,ShotsOnTarget,3
+109,Ipswich,Away,Win,Corners,2
+109,Ipswich,Away,Win,Fouls,19
+109,Ipswich,Away,Win,Shots,8
+109,Ipswich,Away,Win,ShotsOnTarget,3
+109,Tottenham,Home,Loss,Corners,12
+109,Tottenham,Home,Loss,Fouls,10
+109,Tottenham,Home,Loss,Shots,17
+109,Tottenham,Home,Loss,ShotsOnTarget,5
+110,Arsenal,Away,Draw,Corners,3
+110,Arsenal,Away,Draw,Fouls,12
+110,Arsenal,Away,Draw,Shots,13
+110,Arsenal,Away,Draw,ShotsOnTarget,3
+110,Chelsea,Home,Draw,Corners,4
+110,Chelsea,Home,Draw,Fouls,12
+110,Chelsea,Home,Draw,Shots,17
+110,Chelsea,Home,Draw,ShotsOnTarget,3
+111,Chelsea,Away,Win,Corners,9
+111,Chelsea,Away,Win,Fouls,12
+111,Chelsea,Away,Win,Shots,16
+111,Chelsea,Away,Win,ShotsOnTarget,7
+111,Leicester,Home,Loss,Corners,2
+111,Leicester,Home,Loss,Fouls,15
+111,Leicester,Home,Loss,Shots,4
+111,Leicester,Home,Loss,ShotsOnTarget,1
+112,Arsenal,Home,Win,Corners,8
+112,Arsenal,Home,Win,Fouls,10
+112,Arsenal,Home,Win,Shots,19
+112,Arsenal,Home,Win,ShotsOnTarget,7
+112,Nott'm Forest,Away,Loss,Corners,1
+112,Nott'm Forest,Away,Loss,Fouls,1
+112,Nott'm Forest,Away,Loss,Shots,7
+112,Nott'm Forest,Away,Loss,ShotsOnTarget,0
+113,Aston Villa,Home,Draw,Corners,10
+113,Aston Villa,Home,Draw,Fouls,10
+113,Aston Villa,Home,Draw,Shots,17
+113,Aston Villa,Home,Draw,ShotsOnTarget,5
+113,Crystal Palace,Away,Draw,Corners,1
+113,Crystal Palace,Away,Draw,Fouls,11
+113,Crystal Palace,Away,Draw,Shots,13
+113,Crystal Palace,Away,Draw,ShotsOnTarget,6
+114,Bournemouth,Home,Loss,Corners,7
+114,Bournemouth,Home,Loss,Fouls,13
+114,Bournemouth,Home,Loss,Shots,19
+114,Bournemouth,Home,Loss,ShotsOnTarget,5
+114,Brighton,Away,Win,Corners,0
+114,Brighton,Away,Win,Fouls,10
+114,Brighton,Away,Win,Shots,6
+114,Brighton,Away,Win,ShotsOnTarget,4
+115,Brentford,Away,Draw,Corners,4
+115,Brentford,Away,Draw,Fouls,10
+115,Brentford,Away,Draw,Shots,9
+115,Brentford,Away,Draw,ShotsOnTarget,2
+115,Everton,Home,Draw,Corners,10
+115,Everton,Home,Draw,Fouls,8
+115,Everton,Home,Draw,Shots,27
+115,Everton,Home,Draw,ShotsOnTarget,5
+116,Fulham,Home,Loss,Corners,7
+116,Fulham,Home,Loss,Fouls,14
+116,Fulham,Home,Loss,Shots,10
+116,Fulham,Home,Loss,ShotsOnTarget,3
+116,Wolves,Away,Win,Corners,2
+116,Wolves,Away,Win,Fouls,14
+116,Wolves,Away,Win,Shots,10
+116,Wolves,Away,Win,ShotsOnTarget,5
+117,Man City,Home,Loss,Corners,9
+117,Man City,Home,Loss,Fouls,19
+117,Man City,Home,Loss,Shots,23
+117,Man City,Home,Loss,ShotsOnTarget,5
+117,Tottenham,Away,Win,Corners,3
+117,Tottenham,Away,Win,Fouls,9
+117,Tottenham,Away,Win,Shots,9
+117,Tottenham,Away,Win,ShotsOnTarget,7
+118,Liverpool,Away,Win,Corners,10
+118,Liverpool,Away,Win,Fouls,9
+118,Liverpool,Away,Win,Shots,27
+118,Liverpool,Away,Win,ShotsOnTarget,11
+118,Southampton,Home,Loss,Corners,3
+118,Southampton,Home,Loss,Fouls,11
+118,Southampton,Home,Loss,Shots,7
+118,Southampton,Home,Loss,ShotsOnTarget,5
+119,Ipswich,Home,Draw,Corners,4
+119,Ipswich,Home,Draw,Fouls,11
+119,Ipswich,Home,Draw,Shots,11
+119,Ipswich,Home,Draw,ShotsOnTarget,6
+119,Man United,Away,Draw,Corners,3
+119,Man United,Away,Draw,Fouls,10
+119,Man United,Away,Draw,Shots,11
+119,Man United,Away,Draw,ShotsOnTarget,4
+120,Newcastle,Home,Loss,Corners,8
+120,Newcastle,Home,Loss,Fouls,11
+120,Newcastle,Home,Loss,Shots,18
+120,Newcastle,Home,Loss,ShotsOnTarget,2
+120,West Ham,Away,Win,Corners,3
+120,West Ham,Away,Win,Fouls,8
+120,West Ham,Away,Win,Shots,15
+120,West Ham,Away,Win,ShotsOnTarget,6
+121,Brighton,Home,Draw,Corners,7
+121,Brighton,Home,Draw,Fouls,20
+121,Brighton,Home,Draw,Shots,22
+121,Brighton,Home,Draw,ShotsOnTarget,5
+121,Southampton,Away,Draw,Corners,6
+121,Southampton,Away,Draw,Fouls,16
+121,Southampton,Away,Draw,Shots,10
+121,Southampton,Away,Draw,ShotsOnTarget,2
+122,Brentford,Home,Win,Corners,5
+122,Brentford,Home,Win,Fouls,9
+122,Brentford,Home,Win,Shots,13
+122,Brentford,Home,Win,ShotsOnTarget,6
+122,Leicester,Away,Loss,Corners,4
+122,Leicester,Away,Loss,Fouls,10
+122,Leicester,Away,Loss,Shots,7
+122,Leicester,Away,Loss,ShotsOnTarget,3
+123,Crystal Palace,Home,Draw,Corners,8
+123,Crystal Palace,Home,Draw,Fouls,12
+123,Crystal Palace,Home,Draw,Shots,16
+123,Crystal Palace,Home,Draw,ShotsOnTarget,4
+123,Newcastle,Away,Draw,Corners,9
+123,Newcastle,Away,Draw,Fouls,11
+123,Newcastle,Away,Draw,Shots,1
+123,Newcastle,Away,Draw,ShotsOnTarget,0
+124,Ipswich,Away,Loss,Corners,7
+124,Ipswich,Away,Loss,Fouls,16
+124,Ipswich,Away,Loss,Shots,7
+124,Ipswich,Away,Loss,ShotsOnTarget,3
+124,Nott'm Forest,Home,Win,Corners,8
+124,Nott'm Forest,Home,Win,Fouls,5
+124,Nott'm Forest,Home,Win,Shots,12
+124,Nott'm Forest,Home,Win,ShotsOnTarget,5
+125,Bournemouth,Away,Win,Corners,4
+125,Bournemouth,Away,Win,Fouls,11
+125,Bournemouth,Away,Win,Shots,12
+125,Bournemouth,Away,Win,ShotsOnTarget,8
+125,Wolves,Home,Loss,Corners,3
+125,Wolves,Home,Loss,Fouls,13
+125,Wolves,Home,Loss,Shots,10
+125,Wolves,Home,Loss,ShotsOnTarget,3
+126,Arsenal,Away,Win,Corners,10
+126,Arsenal,Away,Win,Fouls,13
+126,Arsenal,Away,Win,Shots,16
+126,Arsenal,Away,Win,ShotsOnTarget,7
+126,West Ham,Home,Loss,Corners,2
+126,West Ham,Home,Loss,Fouls,10
+126,West Ham,Home,Loss,Shots,12
+126,West Ham,Home,Loss,ShotsOnTarget,5
+127,Aston Villa,Away,Loss,Corners,4
+127,Aston Villa,Away,Loss,Fouls,6
+127,Aston Villa,Away,Loss,Shots,10
+127,Aston Villa,Away,Loss,ShotsOnTarget,4
+127,Chelsea,Home,Win,Corners,3
+127,Chelsea,Home,Win,Fouls,21
+127,Chelsea,Home,Win,Shots,17
+127,Chelsea,Home,Win,ShotsOnTarget,8
+128,Everton,Away,Loss,Corners,2
+128,Everton,Away,Loss,Fouls,12
+128,Everton,Away,Loss,Shots,8
+128,Everton,Away,Loss,ShotsOnTarget,2
+128,Man United,Home,Win,Corners,2
+128,Man United,Home,Win,Fouls,12
+128,Man United,Home,Win,Shots,11
+128,Man United,Home,Win,ShotsOnTarget,5
+129,Fulham,Away,Draw,Corners,11
+129,Fulham,Away,Draw,Fouls,14
+129,Fulham,Away,Draw,Shots,14
+129,Fulham,Away,Draw,ShotsOnTarget,6
+129,Tottenham,Home,Draw,Corners,7
+129,Tottenham,Home,Draw,Fouls,4
+129,Tottenham,Home,Draw,Shots,8
+129,Tottenham,Home,Draw,ShotsOnTarget,3
+130,Liverpool,Home,Win,Corners,7
+130,Liverpool,Home,Win,Fouls,9
+130,Liverpool,Home,Win,Shots,18
+130,Liverpool,Home,Win,ShotsOnTarget,7
+130,Man City,Away,Loss,Corners,4
+130,Man City,Away,Loss,Fouls,8
+130,Man City,Away,Loss,Shots,8
+130,Man City,Away,Loss,ShotsOnTarget,2
+131,Crystal Palace,Away,Win,Corners,7
+131,Crystal Palace,Away,Win,Fouls,13
+131,Crystal Palace,Away,Win,Shots,13
+131,Crystal Palace,Away,Win,ShotsOnTarget,3
+131,Ipswich,Home,Loss,Corners,4
+131,Ipswich,Home,Loss,Fouls,14
+131,Ipswich,Home,Loss,Shots,9
+131,Ipswich,Home,Loss,ShotsOnTarget,2
+132,Leicester,Home,Win,Corners,3
+132,Leicester,Home,Win,Fouls,9
+132,Leicester,Home,Win,Shots,8
+132,Leicester,Home,Win,ShotsOnTarget,6
+132,West Ham,Away,Loss,Corners,9
+132,West Ham,Away,Loss,Fouls,7
+132,West Ham,Away,Loss,Shots,31
+132,West Ham,Away,Loss,ShotsOnTarget,10
+133,Everton,Home,Win,Corners,3
+133,Everton,Home,Win,Fouls,10
+133,Everton,Home,Win,Shots,13
+133,Everton,Home,Win,ShotsOnTarget,4
+133,Wolves,Away,Loss,Corners,4
+133,Wolves,Away,Loss,Fouls,8
+133,Wolves,Away,Loss,Shots,6
+133,Wolves,Away,Loss,ShotsOnTarget,2
+134,Man City,Home,Win,Corners,8
+134,Man City,Home,Win,Fouls,7
+134,Man City,Home,Win,Shots,17
+134,Man City,Home,Win,ShotsOnTarget,7
+134,Nott'm Forest,Away,Loss,Corners,2
+134,Nott'm Forest,Away,Loss,Fouls,15
+134,Nott'm Forest,Away,Loss,Shots,12
+134,Nott'm Forest,Away,Loss,ShotsOnTarget,3
+135,Liverpool,Away,Draw,Corners,6
+135,Liverpool,Away,Draw,Fouls,17
+135,Liverpool,Away,Draw,Shots,16
+135,Liverpool,Away,Draw,ShotsOnTarget,5
+135,Newcastle,Home,Draw,Corners,5
+135,Newcastle,Home,Draw,Fouls,9
+135,Newcastle,Home,Draw,Shots,17
+135,Newcastle,Home,Draw,ShotsOnTarget,6
+136,Chelsea,Away,Win,Corners,7
+136,Chelsea,Away,Win,Fouls,14
+136,Chelsea,Away,Win,Shots,26
+136,Chelsea,Away,Win,ShotsOnTarget,13
+136,Southampton,Home,Loss,Corners,5
+136,Southampton,Home,Loss,Fouls,7
+136,Southampton,Home,Loss,Shots,6
+136,Southampton,Home,Loss,ShotsOnTarget,4
+137,Arsenal,Home,Win,Corners,13
+137,Arsenal,Home,Win,Fouls,12
+137,Arsenal,Home,Win,Shots,14
+137,Arsenal,Home,Win,ShotsOnTarget,6
+137,Man United,Away,Loss,Corners,0
+137,Man United,Away,Loss,Fouls,8
+137,Man United,Away,Loss,Shots,5
+137,Man United,Away,Loss,ShotsOnTarget,2
+138,Aston Villa,Home,Win,Corners,10
+138,Aston Villa,Home,Win,Fouls,11
+138,Aston Villa,Home,Win,Shots,20
+138,Aston Villa,Home,Win,ShotsOnTarget,10
+138,Brentford,Away,Loss,Corners,5
+138,Brentford,Away,Loss,Fouls,15
+138,Brentford,Away,Loss,Shots,9
+138,Brentford,Away,Loss,ShotsOnTarget,1
+139,Brighton,Away,Loss,Corners,6
+139,Brighton,Away,Loss,Fouls,8
+139,Brighton,Away,Loss,Shots,13
+139,Brighton,Away,Loss,ShotsOnTarget,3
+139,Fulham,Home,Win,Corners,5
+139,Fulham,Home,Win,Fouls,7
+139,Fulham,Home,Win,Shots,6
+139,Fulham,Home,Win,ShotsOnTarget,2
+140,Bournemouth,Home,Win,Corners,5
+140,Bournemouth,Home,Win,Fouls,15
+140,Bournemouth,Home,Win,Shots,21
+140,Bournemouth,Home,Win,ShotsOnTarget,8
+140,Tottenham,Away,Loss,Corners,9
+140,Tottenham,Away,Loss,Fouls,8
+140,Tottenham,Away,Loss,Shots,12
+140,Tottenham,Away,Loss,ShotsOnTarget,4
+141,Aston Villa,Home,Win,Corners,14
+141,Aston Villa,Home,Win,Fouls,18
+141,Aston Villa,Home,Win,Shots,18
+141,Aston Villa,Home,Win,ShotsOnTarget,5
+141,Southampton,Away,Loss,Corners,1
+141,Southampton,Away,Loss,Fouls,15
+141,Southampton,Away,Loss,Shots,4
+141,Southampton,Away,Loss,ShotsOnTarget,0
+142,Brentford,Home,Win,Corners,3
+142,Brentford,Home,Win,Fouls,10
+142,Brentford,Home,Win,Shots,11
+142,Brentford,Home,Win,ShotsOnTarget,8
+142,Newcastle,Away,Loss,Corners,4
+142,Newcastle,Away,Loss,Fouls,7
+142,Newcastle,Away,Loss,Shots,16
+142,Newcastle,Away,Loss,ShotsOnTarget,3
+143,Crystal Palace,Home,Draw,Corners,6
+143,Crystal Palace,Home,Draw,Fouls,4
+143,Crystal Palace,Home,Draw,Shots,12
+143,Crystal Palace,Home,Draw,ShotsOnTarget,3
+143,Man City,Away,Draw,Corners,8
+143,Man City,Away,Draw,Fouls,10
+143,Man City,Away,Draw,Shots,12
+143,Man City,Away,Draw,ShotsOnTarget,4
+144,Man United,Home,Loss,Corners,5
+144,Man United,Home,Loss,Fouls,10
+144,Man United,Home,Loss,Shots,17
+144,Man United,Home,Loss,ShotsOnTarget,7
+144,Nott'm Forest,Away,Win,Corners,3
+144,Nott'm Forest,Away,Win,Fouls,13
+144,Nott'm Forest,Away,Win,Shots,11
+144,Nott'm Forest,Away,Win,ShotsOnTarget,3
+145,Arsenal,Away,Draw,Corners,6
+145,Arsenal,Away,Draw,Fouls,9
+145,Arsenal,Away,Draw,Shots,12
+145,Arsenal,Away,Draw,ShotsOnTarget,4
+145,Fulham,Home,Draw,Corners,0
+145,Fulham,Home,Draw,Fouls,10
+145,Fulham,Home,Draw,Shots,2
+145,Fulham,Home,Draw,ShotsOnTarget,2
+146,Bournemouth,Away,Win,Corners,13
+146,Bournemouth,Away,Win,Fouls,13
+146,Bournemouth,Away,Win,Shots,22
+146,Bournemouth,Away,Win,ShotsOnTarget,6
+146,Ipswich,Home,Loss,Corners,6
+146,Ipswich,Home,Loss,Fouls,9
+146,Ipswich,Home,Loss,Shots,18
+146,Ipswich,Home,Loss,ShotsOnTarget,5
+147,Brighton,Away,Draw,Corners,5
+147,Brighton,Away,Draw,Fouls,10
+147,Brighton,Away,Draw,Shots,16
+147,Brighton,Away,Draw,ShotsOnTarget,7
+147,Leicester,Home,Draw,Corners,5
+147,Leicester,Home,Draw,Fouls,9
+147,Leicester,Home,Draw,Shots,10
+147,Leicester,Home,Draw,ShotsOnTarget,3
+148,Chelsea,Away,Win,Corners,10
+148,Chelsea,Away,Win,Fouls,11
+148,Chelsea,Away,Win,Shots,17
+148,Chelsea,Away,Win,ShotsOnTarget,8
+148,Tottenham,Home,Loss,Corners,5
+148,Tottenham,Home,Loss,Fouls,17
+148,Tottenham,Home,Loss,Shots,13
+148,Tottenham,Home,Loss,ShotsOnTarget,5
+149,West Ham,Home,Win,Corners,11
+149,West Ham,Home,Win,Fouls,12
+149,West Ham,Home,Win,Shots,19
+149,West Ham,Home,Win,ShotsOnTarget,4
+149,Wolves,Away,Loss,Corners,0
+149,Wolves,Away,Loss,Fouls,17
+149,Wolves,Away,Loss,Shots,19
+149,Wolves,Away,Loss,ShotsOnTarget,5
+150,Arsenal,Home,Draw,Corners,8
+150,Arsenal,Home,Draw,Fouls,6
+150,Arsenal,Home,Draw,Shots,13
+150,Arsenal,Home,Draw,ShotsOnTarget,5
+150,Everton,Away,Draw,Corners,2
+150,Everton,Away,Draw,Fouls,9
+150,Everton,Away,Draw,Shots,2
+150,Everton,Away,Draw,ShotsOnTarget,0
+151,Fulham,Away,Draw,Corners,4
+151,Fulham,Away,Draw,Fouls,7
+151,Fulham,Away,Draw,Shots,12
+151,Fulham,Away,Draw,ShotsOnTarget,3
+151,Liverpool,Home,Draw,Corners,5
+151,Liverpool,Home,Draw,Fouls,10
+151,Liverpool,Home,Draw,Shots,16
+151,Liverpool,Home,Draw,ShotsOnTarget,4
+152,Leicester,Away,Loss,Corners,2
+152,Leicester,Away,Loss,Fouls,16
+152,Leicester,Away,Loss,Shots,4
+152,Leicester,Away,Loss,ShotsOnTarget,1
+152,Newcastle,Home,Win,Corners,5
+152,Newcastle,Home,Win,Fouls,7
+152,Newcastle,Home,Win,Shots,27
+152,Newcastle,Home,Win,ShotsOnTarget,11
+153,Ipswich,Away,Win,Corners,3
+153,Ipswich,Away,Win,Fouls,9
+153,Ipswich,Away,Win,Shots,10
+153,Ipswich,Away,Win,ShotsOnTarget,5
+153,Wolves,Home,Loss,Corners,7
+153,Wolves,Home,Loss,Fouls,13
+153,Wolves,Home,Loss,Shots,16
+153,Wolves,Home,Loss,ShotsOnTarget,6
+154,Aston Villa,Away,Loss,Corners,3
+154,Aston Villa,Away,Loss,Fouls,6
+154,Aston Villa,Away,Loss,Shots,8
+154,Aston Villa,Away,Loss,ShotsOnTarget,2
+154,Nott'm Forest,Home,Win,Corners,4
+154,Nott'm Forest,Home,Win,Fouls,12
+154,Nott'm Forest,Home,Win,Shots,17
+154,Nott'm Forest,Home,Win,ShotsOnTarget,6
+155,Brighton,Home,Loss,Corners,8
+155,Brighton,Home,Loss,Fouls,11
+155,Brighton,Home,Loss,Shots,17
+155,Brighton,Home,Loss,ShotsOnTarget,5
+155,Crystal Palace,Away,Win,Corners,5
+155,Crystal Palace,Away,Win,Fouls,15
+155,Crystal Palace,Away,Win,Shots,13
+155,Crystal Palace,Away,Win,ShotsOnTarget,5
+156,Man City,Home,Loss,Corners,8
+156,Man City,Home,Loss,Fouls,5
+156,Man City,Home,Loss,Shots,10
+156,Man City,Home,Loss,ShotsOnTarget,3
+156,Man United,Away,Win,Corners,2
+156,Man United,Away,Win,Fouls,14
+156,Man United,Away,Win,Shots,10
+156,Man United,Away,Win,ShotsOnTarget,3
+157,Brentford,Away,Loss,Corners,5
+157,Brentford,Away,Loss,Fouls,7
+157,Brentford,Away,Loss,Shots,9
+157,Brentford,Away,Loss,ShotsOnTarget,4
+157,Chelsea,Home,Win,Corners,8
+157,Chelsea,Home,Win,Fouls,11
+157,Chelsea,Home,Win,Shots,26
+157,Chelsea,Home,Win,ShotsOnTarget,8
+158,Southampton,Home,Loss,Corners,2
+158,Southampton,Home,Loss,Fouls,8
+158,Southampton,Home,Loss,Shots,9
+158,Southampton,Home,Loss,ShotsOnTarget,3
+158,Tottenham,Away,Win,Corners,5
+158,Tottenham,Away,Win,Fouls,15
+158,Tottenham,Away,Win,Shots,18
+158,Tottenham,Away,Win,ShotsOnTarget,9
+159,Bournemouth,Home,Draw,Corners,12
+159,Bournemouth,Home,Draw,Fouls,6
+159,Bournemouth,Home,Draw,Shots,29
+159,Bournemouth,Home,Draw,ShotsOnTarget,9
+159,West Ham,Away,Draw,Corners,6
+159,West Ham,Away,Draw,Fouls,11
+159,West Ham,Away,Draw,Shots,16
+159,West Ham,Away,Draw,ShotsOnTarget,3
+160,Aston Villa,Home,Win,Corners,5
+160,Aston Villa,Home,Win,Fouls,14
+160,Aston Villa,Home,Win,Shots,11
+160,Aston Villa,Home,Win,ShotsOnTarget,6
+160,Man City,Away,Loss,Corners,4
+160,Man City,Away,Loss,Fouls,7
+160,Man City,Away,Loss,Shots,12
+160,Man City,Away,Loss,ShotsOnTarget,6
+161,Brentford,Home,Loss,Corners,9
+161,Brentford,Home,Loss,Fouls,9
+161,Brentford,Home,Loss,Shots,7
+161,Brentford,Home,Loss,ShotsOnTarget,3
+161,Nott'm Forest,Away,Win,Corners,5
+161,Nott'm Forest,Away,Win,Fouls,14
+161,Nott'm Forest,Away,Win,Shots,10
+161,Nott'm Forest,Away,Win,ShotsOnTarget,6
+162,Ipswich,Home,Loss,Corners,2
+162,Ipswich,Home,Loss,Fouls,9
+162,Ipswich,Home,Loss,Shots,10
+162,Ipswich,Home,Loss,ShotsOnTarget,2
+162,Newcastle,Away,Win,Corners,1
+162,Newcastle,Away,Win,Fouls,7
+162,Newcastle,Away,Win,Shots,15
+162,Newcastle,Away,Win,ShotsOnTarget,7
+163,Brighton,Away,Draw,Corners,4
+163,Brighton,Away,Draw,Fouls,20
+163,Brighton,Away,Draw,Shots,12
+163,Brighton,Away,Draw,ShotsOnTarget,6
+163,West Ham,Home,Draw,Corners,8
+163,West Ham,Home,Draw,Fouls,14
+163,West Ham,Home,Draw,Shots,11
+163,West Ham,Home,Draw,ShotsOnTarget,4
+164,Arsenal,Away,Win,Corners,3
+164,Arsenal,Away,Win,Fouls,8
+164,Arsenal,Away,Win,Shots,14
+164,Arsenal,Away,Win,ShotsOnTarget,6
+164,Crystal Palace,Home,Loss,Corners,3
+164,Crystal Palace,Home,Loss,Fouls,9
+164,Crystal Palace,Home,Loss,Shots,15
+164,Crystal Palace,Home,Loss,ShotsOnTarget,6
+165,Chelsea,Away,Draw,Corners,5
+165,Chelsea,Away,Draw,Fouls,12
+165,Chelsea,Away,Draw,Shots,12
+165,Chelsea,Away,Draw,ShotsOnTarget,5
+165,Everton,Home,Draw,Corners,2
+165,Everton,Home,Draw,Fouls,20
+165,Everton,Home,Draw,Shots,5
+165,Everton,Home,Draw,ShotsOnTarget,4
+166,Fulham,Home,Draw,Corners,6
+166,Fulham,Home,Draw,Fouls,8
+166,Fulham,Home,Draw,Shots,16
+166,Fulham,Home,Draw,ShotsOnTarget,5
+166,Southampton,Away,Draw,Corners,5
+166,Southampton,Away,Draw,Fouls,15
+166,Southampton,Away,Draw,Shots,5
+166,Southampton,Away,Draw,ShotsOnTarget,1
+167,Leicester,Home,Loss,Corners,6
+167,Leicester,Home,Loss,Fouls,15
+167,Leicester,Home,Loss,Shots,9
+167,Leicester,Home,Loss,ShotsOnTarget,5
+167,Wolves,Away,Win,Corners,1
+167,Wolves,Away,Win,Fouls,16
+167,Wolves,Away,Win,Shots,8
+167,Wolves,Away,Win,ShotsOnTarget,4
+168,Bournemouth,Away,Win,Corners,1
+168,Bournemouth,Away,Win,Fouls,11
+168,Bournemouth,Away,Win,Shots,10
+168,Bournemouth,Away,Win,ShotsOnTarget,5
+168,Man United,Home,Loss,Corners,13
+168,Man United,Home,Loss,Fouls,11
+168,Man United,Home,Loss,Shots,23
+168,Man United,Home,Loss,ShotsOnTarget,7
+169,Liverpool,Away,Win,Corners,5
+169,Liverpool,Away,Win,Fouls,9
+169,Liverpool,Away,Win,Shots,24
+169,Liverpool,Away,Win,ShotsOnTarget,12
+169,Tottenham,Home,Loss,Corners,7
+169,Tottenham,Home,Loss,Fouls,7
+169,Tottenham,Home,Loss,Shots,9
+169,Tottenham,Home,Loss,ShotsOnTarget,5
+170,Everton,Away,Draw,Corners,5
+170,Everton,Away,Draw,Fouls,10
+170,Everton,Away,Draw,Shots,8
+170,Everton,Away,Draw,ShotsOnTarget,3
+170,Man City,Home,Draw,Corners,8
+170,Man City,Home,Draw,Fouls,5
+170,Man City,Home,Draw,Shots,24
+170,Man City,Home,Draw,ShotsOnTarget,5
+171,Bournemouth,Home,Draw,Corners,5
+171,Bournemouth,Home,Draw,Fouls,13
+171,Bournemouth,Home,Draw,Shots,18
+171,Bournemouth,Home,Draw,ShotsOnTarget,4
+171,Crystal Palace,Away,Draw,Corners,2
+171,Crystal Palace,Away,Draw,Fouls,12
+171,Crystal Palace,Away,Draw,Shots,10
+171,Crystal Palace,Away,Draw,ShotsOnTarget,4
+172,Chelsea,Home,Loss,Corners,3
+172,Chelsea,Home,Loss,Fouls,13
+172,Chelsea,Home,Loss,Shots,12
+172,Chelsea,Home,Loss,ShotsOnTarget,8
+172,Fulham,Away,Win,Corners,1
+172,Fulham,Away,Win,Fouls,13
+172,Fulham,Away,Win,Shots,14
+172,Fulham,Away,Win,ShotsOnTarget,7
+173,Aston Villa,Away,Loss,Corners,6
+173,Aston Villa,Away,Loss,Fouls,10
+173,Aston Villa,Away,Loss,Shots,4
+173,Aston Villa,Away,Loss,ShotsOnTarget,1
+173,Newcastle,Home,Win,Corners,9
+173,Newcastle,Home,Win,Fouls,15
+173,Newcastle,Home,Win,Shots,22
+173,Newcastle,Home,Win,ShotsOnTarget,8
+174,Nott'm Forest,Home,Win,Corners,2
+174,Nott'm Forest,Home,Win,Fouls,12
+174,Nott'm Forest,Home,Win,Shots,10
+174,Nott'm Forest,Home,Win,ShotsOnTarget,3
+174,Tottenham,Away,Loss,Corners,7
+174,Tottenham,Away,Loss,Fouls,13
+174,Tottenham,Away,Loss,Shots,13
+174,Tottenham,Away,Loss,ShotsOnTarget,4
+175,Southampton,Home,Loss,Corners,2
+175,Southampton,Home,Loss,Fouls,15
+175,Southampton,Home,Loss,Shots,18
+175,Southampton,Home,Loss,ShotsOnTarget,5
+175,West Ham,Away,Win,Corners,2
+175,West Ham,Away,Win,Fouls,8
+175,West Ham,Away,Win,Shots,16
+175,West Ham,Away,Win,ShotsOnTarget,2
+176,Man United,Away,Loss,Corners,4
+176,Man United,Away,Loss,Fouls,12
+176,Man United,Away,Loss,Shots,11
+176,Man United,Away,Loss,ShotsOnTarget,4
+176,Wolves,Home,Win,Corners,4
+176,Wolves,Home,Win,Fouls,12
+176,Wolves,Home,Win,Shots,7
+176,Wolves,Home,Win,ShotsOnTarget,4
+177,Leicester,Away,Loss,Corners,1
+177,Leicester,Away,Loss,Fouls,5
+177,Leicester,Away,Loss,Shots,4
+177,Leicester,Away,Loss,ShotsOnTarget,1
+177,Liverpool,Home,Win,Corners,14
+177,Liverpool,Home,Win,Fouls,17
+177,Liverpool,Home,Win,Shots,19
+177,Liverpool,Home,Win,ShotsOnTarget,7
+178,Brentford,Away,Draw,Corners,3
+178,Brentford,Away,Draw,Fouls,12
+178,Brentford,Away,Draw,Shots,8
+178,Brentford,Away,Draw,ShotsOnTarget,3
+178,Brighton,Home,Draw,Corners,5
+178,Brighton,Home,Draw,Fouls,6
+178,Brighton,Home,Draw,Shots,24
+178,Brighton,Home,Draw,ShotsOnTarget,7
+179,Arsenal,Home,Win,Corners,5
+179,Arsenal,Home,Win,Fouls,7
+179,Arsenal,Home,Win,Shots,13
+179,Arsenal,Home,Win,ShotsOnTarget,5
+179,Ipswich,Away,Loss,Corners,1
+179,Ipswich,Away,Loss,Fouls,12
+179,Ipswich,Away,Loss,Shots,3
+179,Ipswich,Away,Loss,ShotsOnTarget,0
+180,Leicester,Home,Loss,Corners,4
+180,Leicester,Home,Loss,Fouls,11
+180,Leicester,Home,Loss,Shots,11
+180,Leicester,Home,Loss,ShotsOnTarget,4
+180,Man City,Away,Win,Corners,4
+180,Man City,Away,Win,Fouls,6
+180,Man City,Away,Win,Shots,14
+180,Man City,Away,Win,ShotsOnTarget,5
+181,Crystal Palace,Home,Win,Corners,8
+181,Crystal Palace,Home,Win,Fouls,18
+181,Crystal Palace,Home,Win,Shots,19
+181,Crystal Palace,Home,Win,ShotsOnTarget,10
+181,Southampton,Away,Loss,Corners,7
+181,Southampton,Away,Loss,Fouls,19
+181,Southampton,Away,Loss,Shots,7
+181,Southampton,Away,Loss,ShotsOnTarget,3
+182,Everton,Home,Loss,Corners,5
+182,Everton,Home,Loss,Fouls,13
+182,Everton,Home,Loss,Shots,13
+182,Everton,Home,Loss,ShotsOnTarget,2
+182,Nott'm Forest,Away,Win,Corners,4
+182,Nott'm Forest,Away,Win,Fouls,10
+182,Nott'm Forest,Away,Win,Shots,11
+182,Nott'm Forest,Away,Win,ShotsOnTarget,7
+183,Bournemouth,Away,Draw,Corners,7
+183,Bournemouth,Away,Draw,Fouls,16
+183,Bournemouth,Away,Draw,Shots,16
+183,Bournemouth,Away,Draw,ShotsOnTarget,9
+183,Fulham,Home,Draw,Corners,1
+183,Fulham,Home,Draw,Fouls,7
+183,Fulham,Home,Draw,Shots,11
+183,Fulham,Home,Draw,ShotsOnTarget,6
+184,Tottenham,Home,Draw,Corners,5
+184,Tottenham,Home,Draw,Fouls,9
+184,Tottenham,Home,Draw,Shots,13
+184,Tottenham,Home,Draw,ShotsOnTarget,3
+184,Wolves,Away,Draw,Corners,5
+184,Wolves,Away,Draw,Fouls,10
+184,Wolves,Away,Draw,Shots,11
+184,Wolves,Away,Draw,ShotsOnTarget,3
+185,Liverpool,Away,Win,Corners,6
+185,Liverpool,Away,Win,Fouls,10
+185,Liverpool,Away,Win,Shots,22
+185,Liverpool,Away,Win,ShotsOnTarget,13
+185,West Ham,Home,Loss,Corners,3
+185,West Ham,Home,Loss,Fouls,7
+185,West Ham,Home,Loss,Shots,7
+185,West Ham,Home,Loss,ShotsOnTarget,0
+186,Aston Villa,Home,Draw,Corners,12
+186,Aston Villa,Home,Draw,Fouls,9
+186,Aston Villa,Home,Draw,Shots,20
+186,Aston Villa,Home,Draw,ShotsOnTarget,4
+186,Brighton,Away,Draw,Corners,3
+186,Brighton,Away,Draw,Fouls,14
+186,Brighton,Away,Draw,Shots,13
+186,Brighton,Away,Draw,ShotsOnTarget,4
+187,Chelsea,Away,Loss,Corners,7
+187,Chelsea,Away,Loss,Fouls,5
+187,Chelsea,Away,Loss,Shots,20
+187,Chelsea,Away,Loss,ShotsOnTarget,5
+187,Ipswich,Home,Win,Corners,4
+187,Ipswich,Home,Win,Fouls,9
+187,Ipswich,Home,Win,Shots,9
+187,Ipswich,Home,Win,ShotsOnTarget,6
+188,Man United,Home,Loss,Corners,2
+188,Man United,Home,Loss,Fouls,13
+188,Man United,Home,Loss,Shots,10
+188,Man United,Home,Loss,ShotsOnTarget,0
+188,Newcastle,Away,Win,Corners,3
+188,Newcastle,Away,Win,Fouls,8
+188,Newcastle,Away,Win,Shots,12
+188,Newcastle,Away,Win,ShotsOnTarget,4
+189,Arsenal,Away,Win,Corners,3
+189,Arsenal,Away,Win,Fouls,8
+189,Arsenal,Away,Win,Shots,14
+189,Arsenal,Away,Win,ShotsOnTarget,5
+189,Brentford,Home,Loss,Corners,4
+189,Brentford,Home,Loss,Fouls,6
+189,Brentford,Home,Loss,Shots,5
+189,Brentford,Home,Loss,ShotsOnTarget,2
+190,Newcastle,Away,Win,Corners,10
+190,Newcastle,Away,Win,Fouls,15
+190,Newcastle,Away,Win,Shots,14
+190,Newcastle,Away,Win,ShotsOnTarget,4
+190,Tottenham,Home,Loss,Corners,9
+190,Tottenham,Home,Loss,Fouls,11
+190,Tottenham,Home,Loss,Shots,13
+190,Tottenham,Home,Loss,ShotsOnTarget,4
+191,Aston Villa,Home,Win,Corners,7
+191,Aston Villa,Home,Win,Fouls,10
+191,Aston Villa,Home,Win,Shots,13
+191,Aston Villa,Home,Win,ShotsOnTarget,5
+191,Leicester,Away,Loss,Corners,2
+191,Leicester,Away,Loss,Fouls,11
+191,Leicester,Away,Loss,Shots,4
+191,Leicester,Away,Loss,ShotsOnTarget,2
+192,Bournemouth,Home,Win,Corners,9
+192,Bournemouth,Home,Win,Fouls,15
+192,Bournemouth,Home,Win,Shots,19
+192,Bournemouth,Home,Win,ShotsOnTarget,8
+192,Everton,Away,Loss,Corners,3
+192,Everton,Away,Loss,Fouls,14
+192,Everton,Away,Loss,Shots,9
+192,Everton,Away,Loss,ShotsOnTarget,0
+193,Chelsea,Away,Draw,Corners,6
+193,Chelsea,Away,Draw,Fouls,12
+193,Chelsea,Away,Draw,Shots,15
+193,Chelsea,Away,Draw,ShotsOnTarget,1
+193,Crystal Palace,Home,Draw,Corners,6
+193,Crystal Palace,Home,Draw,Fouls,9
+193,Crystal Palace,Home,Draw,Shots,13
+193,Crystal Palace,Home,Draw,ShotsOnTarget,6
+194,Man City,Home,Win,Corners,7
+194,Man City,Home,Win,Fouls,8
+194,Man City,Home,Win,Shots,10
+194,Man City,Home,Win,ShotsOnTarget,7
+194,West Ham,Away,Loss,Corners,1
+194,West Ham,Away,Loss,Fouls,13
+194,West Ham,Away,Loss,Shots,17
+194,West Ham,Away,Loss,ShotsOnTarget,4
+195,Brentford,Away,Win,Corners,2
+195,Brentford,Away,Win,Fouls,4
+195,Brentford,Away,Win,Shots,20
+195,Brentford,Away,Win,ShotsOnTarget,11
+195,Southampton,Home,Loss,Corners,2
+195,Southampton,Home,Loss,Fouls,10
+195,Southampton,Home,Loss,Shots,8
+195,Southampton,Home,Loss,ShotsOnTarget,1
+196,Arsenal,Away,Draw,Corners,5
+196,Arsenal,Away,Draw,Fouls,14
+196,Arsenal,Away,Draw,Shots,9
+196,Arsenal,Away,Draw,ShotsOnTarget,3
+196,Brighton,Home,Draw,Corners,2
+196,Brighton,Home,Draw,Fouls,17
+196,Brighton,Home,Draw,Shots,11
+196,Brighton,Home,Draw,ShotsOnTarget,4
+197,Fulham,Home,Draw,Corners,9
+197,Fulham,Home,Draw,Fouls,10
+197,Fulham,Home,Draw,Shots,15
+197,Fulham,Home,Draw,ShotsOnTarget,4
+197,Ipswich,Away,Draw,Corners,2
+197,Ipswich,Away,Draw,Fouls,14
+197,Ipswich,Away,Draw,Shots,7
+197,Ipswich,Away,Draw,ShotsOnTarget,3
+198,Liverpool,Home,Draw,Corners,6
+198,Liverpool,Home,Draw,Fouls,10
+198,Liverpool,Home,Draw,Shots,19
+198,Liverpool,Home,Draw,ShotsOnTarget,6
+198,Man United,Away,Draw,Corners,9
+198,Man United,Away,Draw,Fouls,13
+198,Man United,Away,Draw,Shots,13
+198,Man United,Away,Draw,ShotsOnTarget,4
+199,Nott'm Forest,Away,Win,Corners,3
+199,Nott'm Forest,Away,Win,Fouls,8
+199,Nott'm Forest,Away,Win,Shots,11
+199,Nott'm Forest,Away,Win,ShotsOnTarget,3
+199,Wolves,Home,Loss,Corners,5
+199,Wolves,Home,Loss,Fouls,10
+199,Wolves,Home,Loss,Shots,13
+199,Wolves,Home,Loss,ShotsOnTarget,6
+200,Brentford,Home,Draw,Corners,4
+200,Brentford,Home,Draw,Fouls,4
+200,Brentford,Home,Draw,Shots,18
+200,Brentford,Home,Draw,ShotsOnTarget,6
+200,Man City,Away,Draw,Corners,5
+200,Man City,Away,Draw,Fouls,4
+200,Man City,Away,Draw,Shots,21
+200,Man City,Away,Draw,ShotsOnTarget,8
+201,Bournemouth,Away,Draw,Corners,3
+201,Bournemouth,Away,Draw,Fouls,16
+201,Bournemouth,Away,Draw,Shots,7
+201,Bournemouth,Away,Draw,ShotsOnTarget,3
+201,Chelsea,Home,Draw,Corners,9
+201,Chelsea,Home,Draw,Fouls,15
+201,Chelsea,Home,Draw,Shots,26
+201,Chelsea,Home,Draw,ShotsOnTarget,10
+202,Fulham,Away,Loss,Corners,3
+202,Fulham,Away,Loss,Fouls,18
+202,Fulham,Away,Loss,Shots,21
+202,Fulham,Away,Loss,ShotsOnTarget,5
+202,West Ham,Home,Win,Corners,0
+202,West Ham,Home,Win,Fouls,9
+202,West Ham,Home,Win,Shots,4
+202,West Ham,Home,Win,ShotsOnTarget,3
+203,Liverpool,Away,Draw,Corners,9
+203,Liverpool,Away,Draw,Fouls,10
+203,Liverpool,Away,Draw,Shots,23
+203,Liverpool,Away,Draw,ShotsOnTarget,7
+203,Nott'm Forest,Home,Draw,Corners,0
+203,Nott'm Forest,Home,Draw,Fouls,7
+203,Nott'm Forest,Home,Draw,Shots,6
+203,Nott'm Forest,Home,Draw,ShotsOnTarget,3
+204,Aston Villa,Away,Win,Corners,5
+204,Aston Villa,Away,Win,Fouls,10
+204,Aston Villa,Away,Win,Shots,11
+204,Aston Villa,Away,Win,ShotsOnTarget,3
+204,Everton,Home,Loss,Corners,8
+204,Everton,Home,Loss,Fouls,17
+204,Everton,Home,Loss,Shots,10
+204,Everton,Home,Loss,ShotsOnTarget,3
+205,Crystal Palace,Away,Win,Corners,3
+205,Crystal Palace,Away,Win,Fouls,6
+205,Crystal Palace,Away,Win,Shots,9
+205,Crystal Palace,Away,Win,ShotsOnTarget,4
+205,Leicester,Home,Loss,Corners,4
+205,Leicester,Home,Loss,Fouls,7
+205,Leicester,Home,Loss,Shots,21
+205,Leicester,Home,Loss,ShotsOnTarget,4
+206,Newcastle,Home,Win,Corners,4
+206,Newcastle,Home,Win,Fouls,10
+206,Newcastle,Home,Win,Shots,17
+206,Newcastle,Home,Win,ShotsOnTarget,5
+206,Wolves,Away,Loss,Corners,2
+206,Wolves,Away,Loss,Fouls,13
+206,Wolves,Away,Loss,Shots,13
+206,Wolves,Away,Loss,ShotsOnTarget,7
+207,Arsenal,Home,Win,Corners,10
+207,Arsenal,Home,Win,Fouls,16
+207,Arsenal,Home,Win,Shots,14
+207,Arsenal,Home,Win,ShotsOnTarget,4
+207,Tottenham,Away,Loss,Corners,4
+207,Tottenham,Away,Loss,Fouls,9
+207,Tottenham,Away,Loss,Shots,10
+207,Tottenham,Away,Loss,ShotsOnTarget,2
+208,Brighton,Away,Win,Corners,9
+208,Brighton,Away,Win,Fouls,14
+208,Brighton,Away,Win,Shots,11
+208,Brighton,Away,Win,ShotsOnTarget,5
+208,Ipswich,Home,Loss,Corners,1
+208,Ipswich,Home,Loss,Fouls,13
+208,Ipswich,Home,Loss,Shots,5
+208,Ipswich,Home,Loss,ShotsOnTarget,3
+209,Man United,Home,Win,Corners,5
+209,Man United,Home,Win,Fouls,7
+209,Man United,Home,Win,Shots,23
+209,Man United,Home,Win,ShotsOnTarget,9
+209,Southampton,Away,Loss,Corners,4
+209,Southampton,Away,Loss,Fouls,10
+209,Southampton,Away,Loss,Shots,13
+209,Southampton,Away,Loss,ShotsOnTarget,5
+210,Bournemouth,Away,Win,Corners,6
+210,Bournemouth,Away,Win,Fouls,18
+210,Bournemouth,Away,Win,Shots,19
+210,Bournemouth,Away,Win,ShotsOnTarget,10
+210,Newcastle,Home,Loss,Corners,7
+210,Newcastle,Home,Loss,Fouls,7
+210,Newcastle,Home,Loss,Shots,13
+210,Newcastle,Home,Loss,ShotsOnTarget,5
+211,Brentford,Home,Loss,Corners,2
+211,Brentford,Home,Loss,Fouls,6
+211,Brentford,Home,Loss,Shots,11
+211,Brentford,Home,Loss,ShotsOnTarget,6
+211,Liverpool,Away,Win,Corners,15
+211,Liverpool,Away,Win,Fouls,14
+211,Liverpool,Away,Win,Shots,37
+211,Liverpool,Away,Win,ShotsOnTarget,8
+212,Fulham,Away,Win,Corners,2
+212,Fulham,Away,Win,Fouls,8
+212,Fulham,Away,Win,Shots,17
+212,Fulham,Away,Win,ShotsOnTarget,2
+212,Leicester,Home,Loss,Corners,5
+212,Leicester,Home,Loss,Fouls,8
+212,Leicester,Home,Loss,Shots,8
+212,Leicester,Home,Loss,ShotsOnTarget,4
+213,Crystal Palace,Away,Win,Corners,4
+213,Crystal Palace,Away,Win,Fouls,10
+213,Crystal Palace,Away,Win,Shots,12
+213,Crystal Palace,Away,Win,ShotsOnTarget,7
+213,West Ham,Home,Loss,Corners,2
+213,West Ham,Home,Loss,Fouls,13
+213,West Ham,Home,Loss,Shots,7
+213,West Ham,Home,Loss,ShotsOnTarget,0
+214,Arsenal,Home,Draw,Corners,10
+214,Arsenal,Home,Draw,Fouls,10
+214,Arsenal,Home,Draw,Shots,18
+214,Arsenal,Home,Draw,ShotsOnTarget,6
+214,Aston Villa,Away,Draw,Corners,1
+214,Aston Villa,Away,Draw,Fouls,18
+214,Aston Villa,Away,Draw,Shots,8
+214,Aston Villa,Away,Draw,ShotsOnTarget,4
+215,Everton,Home,Win,Corners,3
+215,Everton,Home,Win,Fouls,14
+215,Everton,Home,Win,Shots,12
+215,Everton,Home,Win,ShotsOnTarget,6
+215,Tottenham,Away,Loss,Corners,8
+215,Tottenham,Away,Loss,Fouls,14
+215,Tottenham,Away,Loss,Shots,11
+215,Tottenham,Away,Loss,ShotsOnTarget,6
+216,Brighton,Away,Win,Corners,2
+216,Brighton,Away,Win,Fouls,12
+216,Brighton,Away,Win,Shots,6
+216,Brighton,Away,Win,ShotsOnTarget,3
+216,Man United,Home,Loss,Corners,4
+216,Man United,Home,Loss,Fouls,13
+216,Man United,Home,Loss,Shots,10
+216,Man United,Home,Loss,ShotsOnTarget,1
+217,Nott'm Forest,Home,Win,Corners,2
+217,Nott'm Forest,Home,Win,Fouls,4
+217,Nott'm Forest,Home,Win,Shots,14
+217,Nott'm Forest,Home,Win,ShotsOnTarget,5
+217,Southampton,Away,Loss,Corners,8
+217,Southampton,Away,Loss,Fouls,18
+217,Southampton,Away,Loss,Shots,10
+217,Southampton,Away,Loss,ShotsOnTarget,4
+218,Ipswich,Home,Loss,Corners,4
+218,Ipswich,Home,Loss,Fouls,4
+218,Ipswich,Home,Loss,Shots,8
+218,Ipswich,Home,Loss,ShotsOnTarget,4
+218,Man City,Away,Win,Corners,7
+218,Man City,Away,Win,Fouls,7
+218,Man City,Away,Win,Shots,17
+218,Man City,Away,Win,ShotsOnTarget,9
+219,Chelsea,Home,Win,Corners,3
+219,Chelsea,Home,Win,Fouls,8
+219,Chelsea,Home,Win,Shots,19
+219,Chelsea,Home,Win,ShotsOnTarget,7
+219,Wolves,Away,Loss,Corners,6
+219,Wolves,Away,Loss,Fouls,14
+219,Wolves,Away,Loss,Shots,9
+219,Wolves,Away,Loss,ShotsOnTarget,4
+220,Bournemouth,Home,Win,Corners,3
+220,Bournemouth,Home,Win,Fouls,9
+220,Bournemouth,Home,Win,Shots,16
+220,Bournemouth,Home,Win,ShotsOnTarget,10
+220,Nott'm Forest,Away,Loss,Corners,9
+220,Nott'm Forest,Away,Loss,Fouls,12
+220,Nott'm Forest,Away,Loss,Shots,18
+220,Nott'm Forest,Away,Loss,ShotsOnTarget,4
+221,Brighton,Home,Loss,Corners,9
+221,Brighton,Home,Loss,Fouls,8
+221,Brighton,Home,Loss,Shots,16
+221,Brighton,Home,Loss,ShotsOnTarget,1
+221,Everton,Away,Win,Corners,1
+221,Everton,Away,Win,Fouls,11
+221,Everton,Away,Win,Shots,3
+221,Everton,Away,Win,ShotsOnTarget,1
+222,Ipswich,Away,Loss,Corners,4
+222,Ipswich,Away,Loss,Fouls,11
+222,Ipswich,Away,Loss,Shots,3
+222,Ipswich,Away,Loss,ShotsOnTarget,3
+222,Liverpool,Home,Win,Corners,3
+222,Liverpool,Home,Win,Fouls,10
+222,Liverpool,Home,Win,Shots,16
+222,Liverpool,Home,Win,ShotsOnTarget,6
+223,Newcastle,Away,Win,Corners,8
+223,Newcastle,Away,Win,Fouls,5
+223,Newcastle,Away,Win,Shots,17
+223,Newcastle,Away,Win,ShotsOnTarget,9
+223,Southampton,Home,Loss,Corners,3
+223,Southampton,Home,Loss,Fouls,10
+223,Southampton,Home,Loss,Shots,12
+223,Southampton,Home,Loss,ShotsOnTarget,5
+224,Arsenal,Away,Win,Corners,5
+224,Arsenal,Away,Win,Fouls,10
+224,Arsenal,Away,Win,Shots,9
+224,Arsenal,Away,Win,ShotsOnTarget,3
+224,Wolves,Home,Loss,Corners,1
+224,Wolves,Home,Loss,Fouls,20
+224,Wolves,Home,Loss,Shots,9
+224,Wolves,Home,Loss,ShotsOnTarget,4
+225,Chelsea,Away,Loss,Corners,4
+225,Chelsea,Away,Loss,Fouls,8
+225,Chelsea,Away,Loss,Shots,10
+225,Chelsea,Away,Loss,ShotsOnTarget,4
+225,Man City,Home,Win,Corners,2
+225,Man City,Home,Win,Fouls,6
+225,Man City,Home,Win,Shots,15
+225,Man City,Home,Win,ShotsOnTarget,6
+226,Brentford,Away,Win,Corners,7
+226,Brentford,Away,Win,Fouls,11
+226,Brentford,Away,Win,Shots,13
+226,Brentford,Away,Win,ShotsOnTarget,6
+226,Crystal Palace,Home,Loss,Corners,4
+226,Crystal Palace,Home,Loss,Fouls,8
+226,Crystal Palace,Home,Loss,Shots,16
+226,Crystal Palace,Home,Loss,ShotsOnTarget,5
+227,Leicester,Away,Win,Corners,4
+227,Leicester,Away,Win,Fouls,16
+227,Leicester,Away,Win,Shots,12
+227,Leicester,Away,Win,ShotsOnTarget,3
+227,Tottenham,Home,Loss,Corners,6
+227,Tottenham,Home,Loss,Fouls,6
+227,Tottenham,Home,Loss,Shots,15
+227,Tottenham,Home,Loss,ShotsOnTarget,6
+228,Aston Villa,Home,Draw,Corners,4
+228,Aston Villa,Home,Draw,Fouls,13
+228,Aston Villa,Home,Draw,Shots,14
+228,Aston Villa,Home,Draw,ShotsOnTarget,4
+228,West Ham,Away,Draw,Corners,3
+228,West Ham,Away,Draw,Fouls,16
+228,West Ham,Away,Draw,Shots,14
+228,West Ham,Away,Draw,ShotsOnTarget,4
+229,Fulham,Home,Loss,Corners,3
+229,Fulham,Home,Loss,Fouls,7
+229,Fulham,Home,Loss,Shots,9
+229,Fulham,Home,Loss,ShotsOnTarget,3
+229,Man United,Away,Win,Corners,0
+229,Man United,Away,Win,Fouls,9
+229,Man United,Away,Win,Shots,4
+229,Man United,Away,Win,ShotsOnTarget,1
+230,Brighton,Away,Loss,Corners,6
+230,Brighton,Away,Loss,Fouls,13
+230,Brighton,Away,Loss,Shots,10
+230,Brighton,Away,Loss,ShotsOnTarget,5
+230,Nott'm Forest,Home,Win,Corners,4
+230,Nott'm Forest,Home,Win,Fouls,8
+230,Nott'm Forest,Home,Win,Shots,14
+230,Nott'm Forest,Home,Win,ShotsOnTarget,9
+231,Bournemouth,Home,Loss,Corners,3
+231,Bournemouth,Home,Loss,Fouls,15
+231,Bournemouth,Home,Loss,Shots,14
+231,Bournemouth,Home,Loss,ShotsOnTarget,3
+231,Liverpool,Away,Win,Corners,3
+231,Liverpool,Away,Win,Fouls,9
+231,Liverpool,Away,Win,Shots,19
+231,Liverpool,Away,Win,ShotsOnTarget,7
+232,Everton,Home,Win,Corners,5
+232,Everton,Home,Win,Fouls,7
+232,Everton,Home,Win,Shots,13
+232,Everton,Home,Win,ShotsOnTarget,7
+232,Leicester,Away,Loss,Corners,6
+232,Leicester,Away,Loss,Fouls,13
+232,Leicester,Away,Loss,Shots,9
+232,Leicester,Away,Loss,ShotsOnTarget,1
+233,Ipswich,Home,Loss,Corners,1
+233,Ipswich,Home,Loss,Fouls,11
+233,Ipswich,Home,Loss,Shots,15
+233,Ipswich,Home,Loss,ShotsOnTarget,6
+233,Southampton,Away,Win,Corners,2
+233,Southampton,Away,Win,Fouls,14
+233,Southampton,Away,Win,Shots,9
+233,Southampton,Away,Win,ShotsOnTarget,4
+234,Fulham,Away,Win,Corners,7
+234,Fulham,Away,Win,Fouls,15
+234,Fulham,Away,Win,Shots,15
+234,Fulham,Away,Win,ShotsOnTarget,4
+234,Newcastle,Home,Loss,Corners,4
+234,Newcastle,Home,Loss,Fouls,10
+234,Newcastle,Home,Loss,Shots,11
+234,Newcastle,Home,Loss,ShotsOnTarget,4
+235,Aston Villa,Away,Loss,Corners,8
+235,Aston Villa,Away,Loss,Fouls,13
+235,Aston Villa,Away,Loss,Shots,10
+235,Aston Villa,Away,Loss,ShotsOnTarget,3
+235,Wolves,Home,Win,Corners,5
+235,Wolves,Home,Win,Fouls,20
+235,Wolves,Home,Win,Shots,8
+235,Wolves,Home,Win,ShotsOnTarget,5
+236,Brentford,Home,Loss,Corners,10
+236,Brentford,Home,Loss,Fouls,4
+236,Brentford,Home,Loss,Shots,20
+236,Brentford,Home,Loss,ShotsOnTarget,4
+236,Tottenham,Away,Win,Corners,3
+236,Tottenham,Away,Win,Fouls,11
+236,Tottenham,Away,Win,Shots,13
+236,Tottenham,Away,Win,ShotsOnTarget,2
+237,Crystal Palace,Away,Win,Corners,0
+237,Crystal Palace,Away,Win,Fouls,13
+237,Crystal Palace,Away,Win,Shots,11
+237,Crystal Palace,Away,Win,ShotsOnTarget,3
+237,Man United,Home,Loss,Corners,11
+237,Man United,Home,Loss,Fouls,12
+237,Man United,Home,Loss,Shots,17
+237,Man United,Home,Loss,ShotsOnTarget,2
+238,Arsenal,Home,Win,Corners,5
+238,Arsenal,Home,Win,Fouls,6
+238,Arsenal,Home,Win,Shots,12
+238,Arsenal,Home,Win,ShotsOnTarget,7
+238,Man City,Away,Loss,Corners,2
+238,Man City,Away,Loss,Fouls,7
+238,Man City,Away,Loss,Shots,7
+238,Man City,Away,Loss,ShotsOnTarget,4
+239,Chelsea,Home,Win,Corners,4
+239,Chelsea,Home,Win,Fouls,11
+239,Chelsea,Home,Win,Shots,22
+239,Chelsea,Home,Win,ShotsOnTarget,3
+239,West Ham,Away,Loss,Corners,3
+239,West Ham,Away,Loss,Fouls,10
+239,West Ham,Away,Loss,Shots,14
+239,West Ham,Away,Loss,ShotsOnTarget,5
+240,Everton,Home,Draw,Corners,2
+240,Everton,Home,Draw,Fouls,9
+240,Everton,Home,Draw,Shots,10
+240,Everton,Home,Draw,ShotsOnTarget,3
+240,Liverpool,Away,Draw,Corners,3
+240,Liverpool,Away,Draw,Fouls,20
+240,Liverpool,Away,Draw,Shots,6
+240,Liverpool,Away,Draw,ShotsOnTarget,4
+241,Brighton,Home,Win,Corners,2
+241,Brighton,Home,Win,Fouls,12
+241,Brighton,Home,Win,Shots,13
+241,Brighton,Home,Win,ShotsOnTarget,5
+241,Chelsea,Away,Loss,Corners,9
+241,Chelsea,Away,Loss,Fouls,15
+241,Chelsea,Away,Loss,Shots,8
+241,Chelsea,Away,Loss,ShotsOnTarget,0
+242,Arsenal,Away,Win,Corners,7
+242,Arsenal,Away,Win,Fouls,10
+242,Arsenal,Away,Win,Shots,11
+242,Arsenal,Away,Win,ShotsOnTarget,5
+242,Leicester,Home,Loss,Corners,3
+242,Leicester,Home,Loss,Fouls,9
+242,Leicester,Home,Loss,Shots,6
+242,Leicester,Home,Loss,ShotsOnTarget,2
+243,Aston Villa,Home,Draw,Corners,16
+243,Aston Villa,Home,Draw,Fouls,7
+243,Aston Villa,Home,Draw,Shots,25
+243,Aston Villa,Home,Draw,ShotsOnTarget,6
+243,Ipswich,Away,Draw,Corners,1
+243,Ipswich,Away,Draw,Fouls,11
+243,Ipswich,Away,Draw,Shots,4
+243,Ipswich,Away,Draw,ShotsOnTarget,3
+244,Fulham,Home,Win,Corners,8
+244,Fulham,Home,Win,Fouls,13
+244,Fulham,Home,Win,Shots,24
+244,Fulham,Home,Win,ShotsOnTarget,10
+244,Nott'm Forest,Away,Loss,Corners,4
+244,Nott'm Forest,Away,Loss,Fouls,8
+244,Nott'm Forest,Away,Loss,Shots,8
+244,Nott'm Forest,Away,Loss,ShotsOnTarget,2
+245,Man City,Home,Win,Corners,7
+245,Man City,Home,Win,Fouls,5
+245,Man City,Home,Win,Shots,11
+245,Man City,Home,Win,ShotsOnTarget,7
+245,Newcastle,Away,Loss,Corners,4
+245,Newcastle,Away,Loss,Fouls,13
+245,Newcastle,Away,Loss,Shots,3
+245,Newcastle,Away,Loss,ShotsOnTarget,1
+246,Bournemouth,Away,Win,Corners,6
+246,Bournemouth,Away,Win,Fouls,15
+246,Bournemouth,Away,Win,Shots,14
+246,Bournemouth,Away,Win,ShotsOnTarget,7
+246,Southampton,Home,Loss,Corners,4
+246,Southampton,Home,Loss,Fouls,13
+246,Southampton,Home,Loss,Shots,11
+246,Southampton,Home,Loss,ShotsOnTarget,4
+247,Brentford,Away,Win,Corners,2
+247,Brentford,Away,Win,Fouls,13
+247,Brentford,Away,Win,Shots,14
+247,Brentford,Away,Win,ShotsOnTarget,5
+247,West Ham,Home,Loss,Corners,9
+247,West Ham,Home,Loss,Fouls,10
+247,West Ham,Home,Loss,Shots,13
+247,West Ham,Home,Loss,ShotsOnTarget,3
+248,Crystal Palace,Home,Loss,Corners,6
+248,Crystal Palace,Home,Loss,Fouls,9
+248,Crystal Palace,Home,Loss,Shots,17
+248,Crystal Palace,Home,Loss,ShotsOnTarget,6
+248,Everton,Away,Win,Corners,2
+248,Everton,Away,Win,Fouls,12
+248,Everton,Away,Win,Shots,11
+248,Everton,Away,Win,ShotsOnTarget,6
+249,Liverpool,Home,Win,Corners,4
+249,Liverpool,Home,Win,Fouls,15
+249,Liverpool,Home,Win,Shots,10
+249,Liverpool,Home,Win,ShotsOnTarget,3
+249,Wolves,Away,Loss,Corners,3
+249,Wolves,Away,Loss,Fouls,13
+249,Wolves,Away,Loss,Shots,16
+249,Wolves,Away,Loss,ShotsOnTarget,4
+250,Man United,Away,Loss,Corners,5
+250,Man United,Away,Loss,Fouls,9
+250,Man United,Away,Loss,Shots,16
+250,Man United,Away,Loss,ShotsOnTarget,6
+250,Tottenham,Home,Win,Corners,10
+250,Tottenham,Home,Win,Fouls,13
+250,Tottenham,Home,Win,Shots,22
+250,Tottenham,Home,Win,ShotsOnTarget,7
+251,Aston Villa,Home,Draw,Corners,6
+251,Aston Villa,Home,Draw,Fouls,8
+251,Aston Villa,Home,Draw,Shots,9
+251,Aston Villa,Home,Draw,ShotsOnTarget,4
+251,Liverpool,Away,Draw,Corners,8
+251,Liverpool,Away,Draw,Fouls,6
+251,Liverpool,Away,Draw,Shots,17
+251,Liverpool,Away,Draw,ShotsOnTarget,3
+252,Brentford,Away,Win,Corners,6
+252,Brentford,Away,Win,Fouls,10
+252,Brentford,Away,Win,Shots,14
+252,Brentford,Away,Win,ShotsOnTarget,6
+252,Leicester,Home,Loss,Corners,5
+252,Leicester,Home,Loss,Fouls,10
+252,Leicester,Home,Loss,Shots,8
+252,Leicester,Home,Loss,ShotsOnTarget,3
+253,Everton,Home,Draw,Corners,7
+253,Everton,Home,Draw,Fouls,12
+253,Everton,Home,Draw,Shots,9
+253,Everton,Home,Draw,ShotsOnTarget,8
+253,Man United,Away,Draw,Corners,9
+253,Man United,Away,Draw,Fouls,9
+253,Man United,Away,Draw,Shots,9
+253,Man United,Away,Draw,ShotsOnTarget,3
+254,Arsenal,Home,Loss,Corners,2
+254,Arsenal,Home,Loss,Fouls,16
+254,Arsenal,Home,Loss,Shots,20
+254,Arsenal,Home,Loss,ShotsOnTarget,2
+254,West Ham,Away,Win,Corners,0
+254,West Ham,Away,Win,Fouls,15
+254,West Ham,Away,Win,Shots,5
+254,West Ham,Away,Win,ShotsOnTarget,2
+255,Bournemouth,Home,Loss,Corners,6
+255,Bournemouth,Home,Loss,Fouls,17
+255,Bournemouth,Home,Loss,Shots,8
+255,Bournemouth,Home,Loss,ShotsOnTarget,3
+255,Wolves,Away,Win,Corners,7
+255,Wolves,Away,Win,Fouls,9
+255,Wolves,Away,Win,Shots,13
+255,Wolves,Away,Win,ShotsOnTarget,5
+256,Crystal Palace,Away,Win,Corners,7
+256,Crystal Palace,Away,Win,Fouls,7
+256,Crystal Palace,Away,Win,Shots,10
+256,Crystal Palace,Away,Win,ShotsOnTarget,5
+256,Fulham,Home,Loss,Corners,7
+256,Fulham,Home,Loss,Fouls,10
+256,Fulham,Home,Loss,Shots,10
+256,Fulham,Home,Loss,ShotsOnTarget,0
+257,Ipswich,Home,Loss,Corners,4
+257,Ipswich,Home,Loss,Fouls,15
+257,Ipswich,Home,Loss,Shots,17
+257,Ipswich,Home,Loss,ShotsOnTarget,5
+257,Tottenham,Away,Win,Corners,4
+257,Tottenham,Away,Win,Fouls,14
+257,Tottenham,Away,Win,Shots,10
+257,Tottenham,Away,Win,ShotsOnTarget,6
+258,Brighton,Away,Win,Corners,6
+258,Brighton,Away,Win,Fouls,12
+258,Brighton,Away,Win,Shots,18
+258,Brighton,Away,Win,ShotsOnTarget,12
+258,Southampton,Home,Loss,Corners,5
+258,Southampton,Home,Loss,Fouls,11
+258,Southampton,Home,Loss,Shots,6
+258,Southampton,Home,Loss,ShotsOnTarget,1
+259,Aston Villa,Home,Win,Corners,2
+259,Aston Villa,Home,Win,Fouls,15
+259,Aston Villa,Home,Win,Shots,12
+259,Aston Villa,Home,Win,ShotsOnTarget,6
+259,Chelsea,Away,Loss,Corners,3
+259,Chelsea,Away,Loss,Fouls,16
+259,Chelsea,Away,Loss,Shots,15
+259,Chelsea,Away,Loss,ShotsOnTarget,7
+260,Newcastle,Home,Win,Corners,7
+260,Newcastle,Home,Win,Fouls,11
+260,Newcastle,Home,Win,Shots,13
+260,Newcastle,Home,Win,ShotsOnTarget,5
+260,Nott'm Forest,Away,Loss,Corners,6
+260,Nott'm Forest,Away,Loss,Fouls,13
+260,Nott'm Forest,Away,Loss,Shots,17
+260,Nott'm Forest,Away,Loss,ShotsOnTarget,5
+261,Liverpool,Away,Win,Corners,5
+261,Liverpool,Away,Win,Fouls,10
+261,Liverpool,Away,Win,Shots,8
+261,Liverpool,Away,Win,ShotsOnTarget,4
+261,Man City,Home,Loss,Corners,7
+261,Man City,Home,Loss,Fouls,3
+261,Man City,Home,Loss,Shots,16
+261,Man City,Home,Loss,ShotsOnTarget,5
+262,Bournemouth,Away,Loss,Corners,9
+262,Bournemouth,Away,Loss,Fouls,14
+262,Bournemouth,Away,Loss,Shots,19
+262,Bournemouth,Away,Loss,ShotsOnTarget,5
+262,Brighton,Home,Win,Corners,1
+262,Brighton,Home,Win,Fouls,12
+262,Brighton,Home,Win,Shots,11
+262,Brighton,Home,Win,ShotsOnTarget,4
+263,Aston Villa,Away,Loss,Corners,8
+263,Aston Villa,Away,Loss,Fouls,10
+263,Aston Villa,Away,Loss,Shots,6
+263,Aston Villa,Away,Loss,ShotsOnTarget,2
+263,Crystal Palace,Home,Win,Corners,3
+263,Crystal Palace,Home,Win,Fouls,19
+263,Crystal Palace,Home,Win,Shots,19
+263,Crystal Palace,Home,Win,ShotsOnTarget,6
+264,Fulham,Away,Win,Corners,5
+264,Fulham,Away,Win,Fouls,15
+264,Fulham,Away,Win,Shots,11
+264,Fulham,Away,Win,ShotsOnTarget,5
+264,Wolves,Home,Loss,Corners,7
+264,Wolves,Home,Loss,Fouls,8
+264,Wolves,Home,Loss,Shots,18
+264,Wolves,Home,Loss,ShotsOnTarget,5
+265,Chelsea,Home,Win,Corners,4
+265,Chelsea,Home,Win,Fouls,6
+265,Chelsea,Home,Win,Shots,19
+265,Chelsea,Home,Win,ShotsOnTarget,10
+265,Southampton,Away,Loss,Corners,2
+265,Southampton,Away,Loss,Fouls,9
+265,Southampton,Away,Loss,Shots,7
+265,Southampton,Away,Loss,ShotsOnTarget,2
+266,Brentford,Home,Draw,Corners,2
+266,Brentford,Home,Draw,Fouls,3
+266,Brentford,Home,Draw,Shots,12
+266,Brentford,Home,Draw,ShotsOnTarget,3
+266,Everton,Away,Draw,Corners,5
+266,Everton,Away,Draw,Fouls,6
+266,Everton,Away,Draw,Shots,14
+266,Everton,Away,Draw,ShotsOnTarget,4
+267,Ipswich,Away,Loss,Corners,6
+267,Ipswich,Away,Loss,Fouls,16
+267,Ipswich,Away,Loss,Shots,12
+267,Ipswich,Away,Loss,ShotsOnTarget,3
+267,Man United,Home,Win,Corners,5
+267,Man United,Home,Win,Fouls,9
+267,Man United,Home,Win,Shots,10
+267,Man United,Home,Win,ShotsOnTarget,6
+268,Arsenal,Away,Draw,Corners,11
+268,Arsenal,Away,Draw,Fouls,17
+268,Arsenal,Away,Draw,Shots,13
+268,Arsenal,Away,Draw,ShotsOnTarget,1
+268,Nott'm Forest,Home,Draw,Corners,3
+268,Nott'm Forest,Home,Draw,Fouls,10
+268,Nott'm Forest,Home,Draw,Shots,6
+268,Nott'm Forest,Home,Draw,ShotsOnTarget,2
+269,Man City,Away,Win,Corners,3
+269,Man City,Away,Win,Fouls,15
+269,Man City,Away,Win,Shots,12
+269,Man City,Away,Win,ShotsOnTarget,5
+269,Tottenham,Home,Loss,Corners,8
+269,Tottenham,Home,Loss,Fouls,12
+269,Tottenham,Home,Loss,Shots,11
+269,Tottenham,Home,Loss,ShotsOnTarget,6
+270,Liverpool,Home,Win,Corners,4
+270,Liverpool,Home,Win,Fouls,12
+270,Liverpool,Home,Win,Shots,12
+270,Liverpool,Home,Win,ShotsOnTarget,3
+270,Newcastle,Away,Loss,Corners,2
+270,Newcastle,Away,Loss,Fouls,11
+270,Newcastle,Away,Loss,Shots,3
+270,Newcastle,Away,Loss,ShotsOnTarget,0
+271,Leicester,Away,Loss,Corners,3
+271,Leicester,Away,Loss,Fouls,6
+271,Leicester,Away,Loss,Shots,10
+271,Leicester,Away,Loss,ShotsOnTarget,2
+271,West Ham,Home,Win,Corners,3
+271,West Ham,Home,Win,Fouls,12
+271,West Ham,Home,Win,Shots,8
+271,West Ham,Home,Win,ShotsOnTarget,2
+272,Man City,Away,Loss,Corners,2
+272,Man City,Away,Loss,Fouls,7
+272,Man City,Away,Loss,Shots,14
+272,Man City,Away,Loss,ShotsOnTarget,3
+272,Nott'm Forest,Home,Win,Corners,3
+272,Nott'm Forest,Home,Win,Fouls,9
+272,Nott'm Forest,Home,Win,Shots,9
+272,Nott'm Forest,Home,Win,ShotsOnTarget,4
+273,Brighton,Home,Win,Corners,3
+273,Brighton,Home,Win,Fouls,6
+273,Brighton,Home,Win,Shots,9
+273,Brighton,Home,Win,ShotsOnTarget,4
+273,Fulham,Away,Loss,Corners,7
+273,Fulham,Away,Loss,Fouls,12
+273,Fulham,Away,Loss,Shots,6
+273,Fulham,Away,Loss,ShotsOnTarget,1
+274,Crystal Palace,Home,Win,Corners,5
+274,Crystal Palace,Home,Win,Fouls,8
+274,Crystal Palace,Home,Win,Shots,19
+274,Crystal Palace,Home,Win,ShotsOnTarget,4
+274,Ipswich,Away,Loss,Corners,4
+274,Ipswich,Away,Loss,Fouls,7
+274,Ipswich,Away,Loss,Shots,15
+274,Ipswich,Away,Loss,ShotsOnTarget,8
+275,Liverpool,Home,Win,Corners,6
+275,Liverpool,Home,Win,Fouls,10
+275,Liverpool,Home,Win,Shots,28
+275,Liverpool,Home,Win,ShotsOnTarget,7
+275,Southampton,Away,Loss,Corners,4
+275,Southampton,Away,Loss,Fouls,9
+275,Southampton,Away,Loss,Shots,6
+275,Southampton,Away,Loss,ShotsOnTarget,4
+276,Aston Villa,Away,Win,Corners,5
+276,Aston Villa,Away,Win,Fouls,5
+276,Aston Villa,Away,Win,Shots,12
+276,Aston Villa,Away,Win,ShotsOnTarget,4
+276,Brentford,Home,Loss,Corners,6
+276,Brentford,Home,Loss,Fouls,10
+276,Brentford,Home,Loss,Shots,13
+276,Brentford,Home,Loss,ShotsOnTarget,3
+277,Everton,Away,Draw,Corners,5
+277,Everton,Away,Draw,Fouls,16
+277,Everton,Away,Draw,Shots,12
+277,Everton,Away,Draw,ShotsOnTarget,4
+277,Wolves,Home,Draw,Corners,5
+277,Wolves,Home,Draw,Fouls,11
+277,Wolves,Home,Draw,Shots,11
+277,Wolves,Home,Draw,ShotsOnTarget,3
+278,Chelsea,Home,Win,Corners,12
+278,Chelsea,Home,Win,Fouls,12
+278,Chelsea,Home,Win,Shots,20
+278,Chelsea,Home,Win,ShotsOnTarget,7
+278,Leicester,Away,Loss,Corners,2
+278,Leicester,Away,Loss,Fouls,13
+278,Leicester,Away,Loss,Shots,3
+278,Leicester,Away,Loss,ShotsOnTarget,3
+279,Bournemouth,Away,Draw,Corners,6
+279,Bournemouth,Away,Draw,Fouls,16
+279,Bournemouth,Away,Draw,Shots,17
+279,Bournemouth,Away,Draw,ShotsOnTarget,8
+279,Tottenham,Home,Draw,Corners,3
+279,Tottenham,Home,Draw,Fouls,15
+279,Tottenham,Home,Draw,Shots,12
+279,Tottenham,Home,Draw,ShotsOnTarget,4
+280,Arsenal,Away,Draw,Corners,9
+280,Arsenal,Away,Draw,Fouls,11
+280,Arsenal,Away,Draw,Shots,17
+280,Arsenal,Away,Draw,ShotsOnTarget,6
+280,Man United,Home,Draw,Corners,2
+280,Man United,Home,Draw,Fouls,8
+280,Man United,Home,Draw,Shots,10
+280,Man United,Home,Draw,ShotsOnTarget,6
+281,Newcastle,Away,Win,Corners,4
+281,Newcastle,Away,Win,Fouls,15
+281,Newcastle,Away,Win,Shots,9
+281,Newcastle,Away,Win,ShotsOnTarget,3
+281,West Ham,Home,Loss,Corners,3
+281,West Ham,Home,Loss,Fouls,7
+281,West Ham,Home,Loss,Shots,9
+281,West Ham,Home,Loss,ShotsOnTarget,2
+282,Everton,Home,Draw,Corners,6
+282,Everton,Home,Draw,Fouls,12
+282,Everton,Home,Draw,Shots,13
+282,Everton,Home,Draw,ShotsOnTarget,5
+282,West Ham,Away,Draw,Corners,5
+282,West Ham,Away,Draw,Fouls,8
+282,West Ham,Away,Draw,Shots,10
+282,West Ham,Away,Draw,ShotsOnTarget,5
+283,Ipswich,Home,Loss,Corners,6
+283,Ipswich,Home,Loss,Fouls,4
+283,Ipswich,Home,Loss,Shots,11
+283,Ipswich,Home,Loss,ShotsOnTarget,4
+283,Nott'm Forest,Away,Win,Corners,3
+283,Nott'm Forest,Away,Win,Fouls,13
+283,Nott'm Forest,Away,Win,Shots,11
+283,Nott'm Forest,Away,Win,ShotsOnTarget,6
+284,Brighton,Away,Draw,Corners,5
+284,Brighton,Away,Draw,Fouls,10
+284,Brighton,Away,Draw,Shots,15
+284,Brighton,Away,Draw,ShotsOnTarget,3
+284,Man City,Home,Draw,Corners,4
+284,Man City,Home,Draw,Fouls,10
+284,Man City,Home,Draw,Shots,11
+284,Man City,Home,Draw,ShotsOnTarget,3
+285,Southampton,Home,Loss,Corners,5
+285,Southampton,Home,Loss,Fouls,12
+285,Southampton,Home,Loss,Shots,10
+285,Southampton,Home,Loss,ShotsOnTarget,3
+285,Wolves,Away,Win,Corners,1
+285,Wolves,Away,Win,Fouls,13
+285,Wolves,Away,Win,Shots,5
+285,Wolves,Away,Win,ShotsOnTarget,3
+286,Bournemouth,Home,Loss,Corners,4
+286,Bournemouth,Home,Loss,Fouls,13
+286,Bournemouth,Home,Loss,Shots,17
+286,Bournemouth,Home,Loss,ShotsOnTarget,5
+286,Brentford,Away,Win,Corners,3
+286,Brentford,Away,Win,Fouls,7
+286,Brentford,Away,Win,Shots,10
+286,Brentford,Away,Win,ShotsOnTarget,4
+287,Arsenal,Home,Win,Corners,5
+287,Arsenal,Home,Win,Fouls,10
+287,Arsenal,Home,Win,Shots,12
+287,Arsenal,Home,Win,ShotsOnTarget,4
+287,Chelsea,Away,Loss,Corners,4
+287,Chelsea,Away,Loss,Fouls,13
+287,Chelsea,Away,Loss,Shots,8
+287,Chelsea,Away,Loss,ShotsOnTarget,2
+288,Fulham,Home,Win,Corners,6
+288,Fulham,Home,Win,Fouls,13
+288,Fulham,Home,Win,Shots,13
+288,Fulham,Home,Win,ShotsOnTarget,4
+288,Tottenham,Away,Loss,Corners,5
+288,Tottenham,Away,Loss,Fouls,10
+288,Tottenham,Away,Loss,Shots,12
+288,Tottenham,Away,Loss,ShotsOnTarget,4
+289,Leicester,Home,Loss,Corners,6
+289,Leicester,Home,Loss,Fouls,6
+289,Leicester,Home,Loss,Shots,11
+289,Leicester,Home,Loss,ShotsOnTarget,3
+289,Man United,Away,Win,Corners,4
+289,Man United,Away,Win,Fouls,6
+289,Man United,Away,Win,Shots,18
+289,Man United,Away,Win,ShotsOnTarget,5
+290,Arsenal,Home,Win,Corners,5
+290,Arsenal,Home,Win,Fouls,2
+290,Arsenal,Home,Win,Shots,17
+290,Arsenal,Home,Win,ShotsOnTarget,4
+290,Fulham,Away,Loss,Corners,4
+290,Fulham,Away,Loss,Fouls,10
+290,Fulham,Away,Loss,Shots,9
+290,Fulham,Away,Loss,ShotsOnTarget,3
+291,West Ham,Away,Loss,Corners,2
+291,West Ham,Away,Loss,Fouls,12
+291,West Ham,Away,Loss,Shots,10
+291,West Ham,Away,Loss,ShotsOnTarget,1
+291,Wolves,Home,Win,Corners,1
+291,Wolves,Home,Win,Fouls,16
+291,Wolves,Home,Win,Shots,9
+291,Wolves,Home,Win,ShotsOnTarget,2
+292,Man United,Away,Loss,Corners,10
+292,Man United,Away,Loss,Fouls,12
+292,Man United,Away,Loss,Shots,23
+292,Man United,Away,Loss,ShotsOnTarget,6
+292,Nott'm Forest,Home,Win,Corners,3
+292,Nott'm Forest,Home,Win,Fouls,5
+292,Nott'm Forest,Home,Win,Shots,8
+292,Nott'm Forest,Home,Win,ShotsOnTarget,2
+293,Bournemouth,Home,Loss,Corners,8
+293,Bournemouth,Home,Loss,Fouls,14
+293,Bournemouth,Home,Loss,Shots,24
+293,Bournemouth,Home,Loss,ShotsOnTarget,7
+293,Ipswich,Away,Win,Corners,3
+293,Ipswich,Away,Win,Fouls,15
+293,Ipswich,Away,Win,Shots,10
+293,Ipswich,Away,Win,ShotsOnTarget,2
+294,Aston Villa,Away,Win,Corners,0
+294,Aston Villa,Away,Win,Fouls,11
+294,Aston Villa,Away,Win,Shots,8
+294,Aston Villa,Away,Win,ShotsOnTarget,5
+294,Brighton,Home,Loss,Corners,4
+294,Brighton,Home,Loss,Fouls,16
+294,Brighton,Home,Loss,Shots,11
+294,Brighton,Home,Loss,ShotsOnTarget,4
+295,Leicester,Away,Loss,Corners,0
+295,Leicester,Away,Loss,Fouls,8
+295,Leicester,Away,Loss,Shots,2
+295,Leicester,Away,Loss,ShotsOnTarget,0
+295,Man City,Home,Win,Corners,5
+295,Man City,Home,Win,Fouls,11
+295,Man City,Home,Win,Shots,18
+295,Man City,Home,Win,ShotsOnTarget,5
+296,Brentford,Away,Loss,Corners,5
+296,Brentford,Away,Loss,Fouls,12
+296,Brentford,Away,Loss,Shots,12
+296,Brentford,Away,Loss,ShotsOnTarget,3
+296,Newcastle,Home,Win,Corners,4
+296,Newcastle,Home,Win,Fouls,12
+296,Newcastle,Home,Win,Shots,21
+296,Newcastle,Home,Win,ShotsOnTarget,4
+297,Crystal Palace,Away,Draw,Corners,2
+297,Crystal Palace,Away,Draw,Fouls,9
+297,Crystal Palace,Away,Draw,Shots,9
+297,Crystal Palace,Away,Draw,ShotsOnTarget,3
+297,Southampton,Home,Draw,Corners,2
+297,Southampton,Home,Draw,Fouls,14
+297,Southampton,Home,Draw,Shots,8
+297,Southampton,Home,Draw,ShotsOnTarget,2
+298,Everton,Away,Loss,Corners,5
+298,Everton,Away,Loss,Fouls,11
+298,Everton,Away,Loss,Shots,5
+298,Everton,Away,Loss,ShotsOnTarget,0
+298,Liverpool,Home,Win,Corners,11
+298,Liverpool,Home,Win,Fouls,7
+298,Liverpool,Home,Win,Shots,17
+298,Liverpool,Home,Win,ShotsOnTarget,3
+299,Chelsea,Home,Win,Corners,4
+299,Chelsea,Home,Win,Fouls,7
+299,Chelsea,Home,Win,Shots,11
+299,Chelsea,Home,Win,ShotsOnTarget,5
+299,Tottenham,Away,Loss,Corners,6
+299,Tottenham,Away,Loss,Fouls,16
+299,Tottenham,Away,Loss,Shots,8
+299,Tottenham,Away,Loss,ShotsOnTarget,2
+300,Arsenal,Away,Draw,Corners,8
+300,Arsenal,Away,Draw,Fouls,13
+300,Arsenal,Away,Draw,Shots,14
+300,Arsenal,Away,Draw,ShotsOnTarget,5
+300,Everton,Home,Draw,Corners,3
+300,Everton,Home,Draw,Fouls,17
+300,Everton,Home,Draw,Shots,5
+300,Everton,Home,Draw,ShotsOnTarget,2
+301,Brighton,Away,Loss,Corners,4
+301,Brighton,Away,Loss,Fouls,13
+301,Brighton,Away,Loss,Shots,11
+301,Brighton,Away,Loss,ShotsOnTarget,5
+301,Crystal Palace,Home,Win,Corners,2
+301,Crystal Palace,Home,Win,Fouls,12
+301,Crystal Palace,Home,Win,Shots,8
+301,Crystal Palace,Home,Win,ShotsOnTarget,3
+302,Ipswich,Home,Loss,Corners,4
+302,Ipswich,Home,Loss,Fouls,12
+302,Ipswich,Home,Loss,Shots,6
+302,Ipswich,Home,Loss,ShotsOnTarget,2
+302,Wolves,Away,Win,Corners,8
+302,Wolves,Away,Win,Fouls,16
+302,Wolves,Away,Win,Shots,22
+302,Wolves,Away,Win,ShotsOnTarget,7
+303,Bournemouth,Away,Draw,Corners,7
+303,Bournemouth,Away,Draw,Fouls,13
+303,Bournemouth,Away,Draw,Shots,11
+303,Bournemouth,Away,Draw,ShotsOnTarget,4
+303,West Ham,Home,Draw,Corners,4
+303,West Ham,Home,Draw,Fouls,13
+303,West Ham,Home,Draw,Shots,9
+303,West Ham,Home,Draw,ShotsOnTarget,3
+304,Aston Villa,Home,Win,Corners,4
+304,Aston Villa,Home,Win,Fouls,7
+304,Aston Villa,Home,Win,Shots,17
+304,Aston Villa,Home,Win,ShotsOnTarget,8
+304,Nott'm Forest,Away,Loss,Corners,4
+304,Nott'm Forest,Away,Loss,Fouls,15
+304,Nott'm Forest,Away,Loss,Shots,19
+304,Nott'm Forest,Away,Loss,ShotsOnTarget,3
+305,Brentford,Home,Draw,Corners,3
+305,Brentford,Home,Draw,Fouls,12
+305,Brentford,Home,Draw,Shots,9
+305,Brentford,Home,Draw,ShotsOnTarget,2
+305,Chelsea,Away,Draw,Corners,6
+305,Chelsea,Away,Draw,Fouls,12
+305,Chelsea,Away,Draw,Shots,21
+305,Chelsea,Away,Draw,ShotsOnTarget,5
+306,Fulham,Home,Win,Corners,4
+306,Fulham,Home,Win,Fouls,10
+306,Fulham,Home,Win,Shots,12
+306,Fulham,Home,Win,ShotsOnTarget,6
+306,Liverpool,Away,Loss,Corners,4
+306,Liverpool,Away,Loss,Fouls,9
+306,Liverpool,Away,Loss,Shots,14
+306,Liverpool,Away,Loss,ShotsOnTarget,6
+307,Southampton,Away,Loss,Corners,1
+307,Southampton,Away,Loss,Fouls,20
+307,Southampton,Away,Loss,Shots,12
+307,Southampton,Away,Loss,ShotsOnTarget,4
+307,Tottenham,Home,Win,Corners,4
+307,Tottenham,Home,Win,Fouls,16
+307,Tottenham,Home,Win,Shots,13
+307,Tottenham,Home,Win,ShotsOnTarget,8
+308,Man City,Away,Draw,Corners,3
+308,Man City,Away,Draw,Fouls,9
+308,Man City,Away,Draw,Shots,9
+308,Man City,Away,Draw,ShotsOnTarget,5
+308,Man United,Home,Draw,Corners,5
+308,Man United,Home,Draw,Fouls,13
+308,Man United,Home,Draw,Shots,13
+308,Man United,Home,Draw,ShotsOnTarget,2
+309,Leicester,Home,Loss,Corners,12
+309,Leicester,Home,Loss,Fouls,8
+309,Leicester,Home,Loss,Shots,7
+309,Leicester,Home,Loss,ShotsOnTarget,2
+309,Newcastle,Away,Win,Corners,2
+309,Newcastle,Away,Win,Fouls,9
+309,Newcastle,Away,Win,Shots,16
+309,Newcastle,Away,Win,ShotsOnTarget,5
+310,Crystal Palace,Away,Loss,Corners,4
+310,Crystal Palace,Away,Loss,Fouls,16
+310,Crystal Palace,Away,Loss,Shots,8
+310,Crystal Palace,Away,Loss,ShotsOnTarget,3
+310,Man City,Home,Win,Corners,1
+310,Man City,Home,Win,Fouls,10
+310,Man City,Home,Win,Shots,21
+310,Man City,Home,Win,ShotsOnTarget,9
+311,Brighton,Home,Draw,Corners,3
+311,Brighton,Home,Draw,Fouls,9
+311,Brighton,Home,Draw,Shots,21
+311,Brighton,Home,Draw,ShotsOnTarget,7
+311,Leicester,Away,Draw,Corners,6
+311,Leicester,Away,Draw,Fouls,11
+311,Leicester,Away,Draw,Shots,15
+311,Leicester,Away,Draw,ShotsOnTarget,6
+312,Everton,Away,Win,Corners,7
+312,Everton,Away,Win,Fouls,13
+312,Everton,Away,Win,Shots,13
+312,Everton,Away,Win,ShotsOnTarget,5
+312,Nott'm Forest,Home,Loss,Corners,1
+312,Nott'm Forest,Home,Loss,Fouls,9
+312,Nott'm Forest,Home,Loss,Shots,10
+312,Nott'm Forest,Home,Loss,ShotsOnTarget,5
+313,Aston Villa,Away,Win,Corners,14
+313,Aston Villa,Away,Win,Fouls,4
+313,Aston Villa,Away,Win,Shots,25
+313,Aston Villa,Away,Win,ShotsOnTarget,10
+313,Southampton,Home,Loss,Corners,2
+313,Southampton,Home,Loss,Fouls,11
+313,Southampton,Home,Loss,Shots,7
+313,Southampton,Home,Loss,ShotsOnTarget,2
+314,Arsenal,Home,Draw,Corners,13
+314,Arsenal,Home,Draw,Fouls,7
+314,Arsenal,Home,Draw,Shots,14
+314,Arsenal,Home,Draw,ShotsOnTarget,3
+314,Brentford,Away,Draw,Corners,5
+314,Brentford,Away,Draw,Fouls,9
+314,Brentford,Away,Draw,Shots,3
+314,Brentford,Away,Draw,ShotsOnTarget,2
+315,Chelsea,Home,Draw,Corners,15
+315,Chelsea,Home,Draw,Fouls,11
+315,Chelsea,Home,Draw,Shots,34
+315,Chelsea,Home,Draw,ShotsOnTarget,9
+315,Ipswich,Away,Draw,Corners,4
+315,Ipswich,Away,Draw,Fouls,7
+315,Ipswich,Away,Draw,Shots,13
+315,Ipswich,Away,Draw,ShotsOnTarget,4
+316,Liverpool,Home,Win,Corners,10
+316,Liverpool,Home,Win,Fouls,15
+316,Liverpool,Home,Win,Shots,15
+316,Liverpool,Home,Win,ShotsOnTarget,6
+316,West Ham,Away,Loss,Corners,3
+316,West Ham,Away,Loss,Fouls,8
+316,West Ham,Away,Loss,Shots,11
+316,West Ham,Away,Loss,ShotsOnTarget,4
+317,Tottenham,Away,Loss,Corners,4
+317,Tottenham,Away,Loss,Fouls,15
+317,Tottenham,Away,Loss,Shots,11
+317,Tottenham,Away,Loss,ShotsOnTarget,4
+317,Wolves,Home,Win,Corners,1
+317,Wolves,Home,Win,Fouls,12
+317,Wolves,Home,Win,Shots,13
+317,Wolves,Home,Win,ShotsOnTarget,5
+318,Man United,Away,Loss,Corners,2
+318,Man United,Away,Loss,Fouls,9
+318,Man United,Away,Loss,Shots,9
+318,Man United,Away,Loss,ShotsOnTarget,5
+318,Newcastle,Home,Win,Corners,7
+318,Newcastle,Home,Win,Fouls,7
+318,Newcastle,Home,Win,Shots,13
+318,Newcastle,Home,Win,ShotsOnTarget,6
+319,Bournemouth,Home,Win,Corners,6
+319,Bournemouth,Home,Win,Fouls,11
+319,Bournemouth,Home,Win,Shots,12
+319,Bournemouth,Home,Win,ShotsOnTarget,3
+319,Fulham,Away,Loss,Corners,9
+319,Fulham,Away,Loss,Fouls,10
+319,Fulham,Away,Loss,Shots,12
+319,Fulham,Away,Loss,ShotsOnTarget,7
+320,Crystal Palace,Away,Loss,Corners,4
+320,Crystal Palace,Away,Loss,Fouls,15
+320,Crystal Palace,Away,Loss,Shots,11
+320,Crystal Palace,Away,Loss,ShotsOnTarget,4
+320,Newcastle,Home,Win,Corners,5
+320,Newcastle,Home,Win,Fouls,9
+320,Newcastle,Home,Win,Shots,14
+320,Newcastle,Home,Win,ShotsOnTarget,7
+321,Brentford,Home,Win,Corners,4
+321,Brentford,Home,Win,Fouls,7
+321,Brentford,Home,Win,Shots,16
+321,Brentford,Home,Win,ShotsOnTarget,8
+321,Brighton,Away,Loss,Corners,8
+321,Brighton,Away,Loss,Fouls,11
+321,Brighton,Away,Loss,Shots,12
+321,Brighton,Away,Loss,ShotsOnTarget,3
+322,Bournemouth,Away,Draw,Corners,4
+322,Bournemouth,Away,Draw,Fouls,10
+322,Bournemouth,Away,Draw,Shots,15
+322,Bournemouth,Away,Draw,ShotsOnTarget,4
+322,Crystal Palace,Home,Draw,Corners,5
+322,Crystal Palace,Home,Draw,Fouls,13
+322,Crystal Palace,Home,Draw,Shots,5
+322,Crystal Palace,Home,Draw,ShotsOnTarget,0
+323,Everton,Home,Loss,Corners,2
+323,Everton,Home,Loss,Fouls,7
+323,Everton,Home,Loss,Shots,8
+323,Everton,Home,Loss,ShotsOnTarget,3
+323,Man City,Away,Win,Corners,5
+323,Man City,Away,Win,Fouls,6
+323,Man City,Away,Win,Shots,12
+323,Man City,Away,Win,ShotsOnTarget,7
+324,Southampton,Away,Draw,Corners,5
+324,Southampton,Away,Draw,Fouls,13
+324,Southampton,Away,Draw,Shots,15
+324,Southampton,Away,Draw,ShotsOnTarget,4
+324,West Ham,Home,Draw,Corners,2
+324,West Ham,Home,Draw,Fouls,14
+324,West Ham,Home,Draw,Shots,12
+324,West Ham,Home,Draw,ShotsOnTarget,4
+325,Aston Villa,Home,Win,Corners,7
+325,Aston Villa,Home,Win,Fouls,9
+325,Aston Villa,Home,Win,Shots,23
+325,Aston Villa,Home,Win,ShotsOnTarget,9
+325,Newcastle,Away,Loss,Corners,7
+325,Newcastle,Away,Loss,Fouls,12
+325,Newcastle,Away,Loss,Shots,10
+325,Newcastle,Away,Loss,ShotsOnTarget,3
+326,Chelsea,Away,Win,Corners,4
+326,Chelsea,Away,Win,Fouls,9
+326,Chelsea,Away,Win,Shots,13
+326,Chelsea,Away,Win,ShotsOnTarget,8
+326,Fulham,Home,Loss,Corners,6
+326,Fulham,Home,Loss,Fouls,13
+326,Fulham,Home,Loss,Shots,6
+326,Fulham,Home,Loss,ShotsOnTarget,1
+327,Arsenal,Away,Win,Corners,12
+327,Arsenal,Away,Win,Fouls,7
+327,Arsenal,Away,Win,Shots,24
+327,Arsenal,Away,Win,ShotsOnTarget,7
+327,Ipswich,Home,Loss,Corners,0
+327,Ipswich,Home,Loss,Fouls,10
+327,Ipswich,Home,Loss,Shots,4
+327,Ipswich,Home,Loss,ShotsOnTarget,0
+328,Man United,Home,Loss,Corners,9
+328,Man United,Home,Loss,Fouls,11
+328,Man United,Home,Loss,Shots,12
+328,Man United,Home,Loss,ShotsOnTarget,2
+328,Wolves,Away,Win,Corners,2
+328,Wolves,Away,Win,Fouls,18
+328,Wolves,Away,Win,Shots,4
+328,Wolves,Away,Win,ShotsOnTarget,2
+329,Leicester,Home,Loss,Corners,1
+329,Leicester,Home,Loss,Fouls,11
+329,Leicester,Home,Loss,Shots,5
+329,Leicester,Home,Loss,ShotsOnTarget,0
+329,Liverpool,Away,Win,Corners,13
+329,Liverpool,Away,Win,Fouls,7
+329,Liverpool,Away,Win,Shots,28
+329,Liverpool,Away,Win,ShotsOnTarget,10
+330,Nott'm Forest,Away,Win,Corners,1
+330,Nott'm Forest,Away,Win,Fouls,12
+330,Nott'm Forest,Away,Win,Shots,4
+330,Nott'm Forest,Away,Win,ShotsOnTarget,3
+330,Tottenham,Home,Loss,Corners,7
+330,Tottenham,Home,Loss,Fouls,11
+330,Tottenham,Home,Loss,Shots,22
+330,Tottenham,Home,Loss,ShotsOnTarget,6
+331,Aston Villa,Away,Loss,Corners,2
+331,Aston Villa,Away,Loss,Fouls,10
+331,Aston Villa,Away,Loss,Shots,7
+331,Aston Villa,Away,Loss,ShotsOnTarget,3
+331,Man City,Home,Win,Corners,10
+331,Man City,Home,Win,Fouls,9
+331,Man City,Home,Win,Shots,14
+331,Man City,Home,Win,ShotsOnTarget,6
+332,Arsenal,Home,Draw,Corners,3
+332,Arsenal,Home,Draw,Fouls,4
+332,Arsenal,Home,Draw,Shots,12
+332,Arsenal,Home,Draw,ShotsOnTarget,6
+332,Crystal Palace,Away,Draw,Corners,6
+332,Crystal Palace,Away,Draw,Fouls,6
+332,Crystal Palace,Away,Draw,Shots,15
+332,Crystal Palace,Away,Draw,ShotsOnTarget,4
+333,Chelsea,Home,Win,Corners,10
+333,Chelsea,Home,Win,Fouls,11
+333,Chelsea,Home,Win,Shots,10
+333,Chelsea,Home,Win,ShotsOnTarget,7
+333,Everton,Away,Loss,Corners,2
+333,Everton,Away,Loss,Fouls,11
+333,Everton,Away,Loss,Shots,6
+333,Everton,Away,Loss,ShotsOnTarget,3
+334,Brighton,Home,Win,Corners,8
+334,Brighton,Home,Win,Fouls,7
+334,Brighton,Home,Win,Shots,16
+334,Brighton,Home,Win,ShotsOnTarget,9
+334,West Ham,Away,Loss,Corners,1
+334,West Ham,Away,Loss,Fouls,9
+334,West Ham,Away,Loss,Shots,12
+334,West Ham,Away,Loss,ShotsOnTarget,4
+335,Ipswich,Away,Loss,Corners,2
+335,Ipswich,Away,Loss,Fouls,9
+335,Ipswich,Away,Loss,Shots,4
+335,Ipswich,Away,Loss,ShotsOnTarget,0
+335,Newcastle,Home,Win,Corners,11
+335,Newcastle,Home,Win,Fouls,9
+335,Newcastle,Home,Win,Shots,25
+335,Newcastle,Home,Win,ShotsOnTarget,5
+336,Fulham,Away,Win,Corners,13
+336,Fulham,Away,Win,Fouls,12
+336,Fulham,Away,Win,Shots,26
+336,Fulham,Away,Win,ShotsOnTarget,5
+336,Southampton,Home,Loss,Corners,0
+336,Southampton,Home,Loss,Fouls,10
+336,Southampton,Home,Loss,Shots,7
+336,Southampton,Home,Loss,ShotsOnTarget,3
+337,Leicester,Away,Loss,Corners,2
+337,Leicester,Away,Loss,Fouls,17
+337,Leicester,Away,Loss,Shots,8
+337,Leicester,Away,Loss,ShotsOnTarget,2
+337,Wolves,Home,Win,Corners,4
+337,Wolves,Home,Win,Fouls,7
+337,Wolves,Home,Win,Shots,20
+337,Wolves,Home,Win,ShotsOnTarget,6
+338,Bournemouth,Home,Draw,Corners,5
+338,Bournemouth,Home,Draw,Fouls,11
+338,Bournemouth,Home,Draw,Shots,8
+338,Bournemouth,Home,Draw,ShotsOnTarget,1
+338,Man United,Away,Draw,Corners,10
+338,Man United,Away,Draw,Fouls,12
+338,Man United,Away,Draw,Shots,25
+338,Man United,Away,Draw,ShotsOnTarget,6
+339,Liverpool,Home,Win,Corners,8
+339,Liverpool,Home,Win,Fouls,16
+339,Liverpool,Home,Win,Shots,25
+339,Liverpool,Home,Win,ShotsOnTarget,8
+339,Tottenham,Away,Loss,Corners,2
+339,Tottenham,Away,Loss,Fouls,9
+339,Tottenham,Away,Loss,Shots,8
+339,Tottenham,Away,Loss,ShotsOnTarget,3
+340,Brentford,Away,Win,Corners,5
+340,Brentford,Away,Win,Fouls,12
+340,Brentford,Away,Win,Shots,11
+340,Brentford,Away,Win,ShotsOnTarget,3
+340,Nott'm Forest,Home,Loss,Corners,4
+340,Nott'm Forest,Home,Loss,Fouls,10
+340,Nott'm Forest,Home,Loss,Shots,14
+340,Nott'm Forest,Home,Loss,ShotsOnTarget,5
+341,Man City,Home,Win,Corners,4
+341,Man City,Home,Win,Fouls,7
+341,Man City,Home,Win,Shots,9
+341,Man City,Home,Win,ShotsOnTarget,2
+341,Wolves,Away,Loss,Corners,5
+341,Wolves,Away,Loss,Fouls,11
+341,Wolves,Away,Loss,Shots,6
+341,Wolves,Away,Loss,ShotsOnTarget,1
+342,Aston Villa,Home,Win,Corners,5
+342,Aston Villa,Home,Win,Fouls,6
+342,Aston Villa,Home,Win,Shots,10
+342,Aston Villa,Home,Win,ShotsOnTarget,3
+342,Fulham,Away,Loss,Corners,3
+342,Fulham,Away,Loss,Fouls,17
+342,Fulham,Away,Loss,Shots,11
+342,Fulham,Away,Loss,ShotsOnTarget,3
+343,Everton,Home,Draw,Corners,3
+343,Everton,Home,Draw,Fouls,12
+343,Everton,Home,Draw,Shots,8
+343,Everton,Home,Draw,ShotsOnTarget,3
+343,Ipswich,Away,Draw,Corners,3
+343,Ipswich,Away,Draw,Fouls,15
+343,Ipswich,Away,Draw,Shots,12
+343,Ipswich,Away,Draw,ShotsOnTarget,5
+344,Leicester,Home,Win,Corners,7
+344,Leicester,Home,Win,Fouls,12
+344,Leicester,Home,Win,Shots,14
+344,Leicester,Home,Win,ShotsOnTarget,4
+344,Southampton,Away,Loss,Corners,7
+344,Southampton,Away,Loss,Fouls,13
+344,Southampton,Away,Loss,Shots,8
+344,Southampton,Away,Loss,ShotsOnTarget,2
+345,Arsenal,Home,Loss,Corners,2
+345,Arsenal,Home,Loss,Fouls,7
+345,Arsenal,Home,Loss,Shots,13
+345,Arsenal,Home,Loss,ShotsOnTarget,4
+345,Bournemouth,Away,Win,Corners,3
+345,Bournemouth,Away,Win,Fouls,16
+345,Bournemouth,Away,Win,Shots,9
+345,Bournemouth,Away,Win,ShotsOnTarget,2
+346,Brentford,Home,Win,Corners,7
+346,Brentford,Home,Win,Fouls,8
+346,Brentford,Home,Win,Shots,12
+346,Brentford,Home,Win,ShotsOnTarget,6
+346,Man United,Away,Loss,Corners,4
+346,Man United,Away,Loss,Fouls,10
+346,Man United,Away,Loss,Shots,14
+346,Man United,Away,Loss,ShotsOnTarget,5
+347,Brighton,Home,Draw,Corners,1
+347,Brighton,Home,Draw,Fouls,15
+347,Brighton,Home,Draw,Shots,5
+347,Brighton,Home,Draw,ShotsOnTarget,2
+347,Newcastle,Away,Draw,Corners,4
+347,Newcastle,Away,Draw,Fouls,10
+347,Newcastle,Away,Draw,Shots,13
+347,Newcastle,Away,Draw,ShotsOnTarget,5
+348,Tottenham,Away,Draw,Corners,3
+348,Tottenham,Away,Draw,Fouls,15
+348,Tottenham,Away,Draw,Shots,7
+348,Tottenham,Away,Draw,ShotsOnTarget,2
+348,West Ham,Home,Draw,Corners,1
+348,West Ham,Home,Draw,Fouls,18
+348,West Ham,Home,Draw,Shots,11
+348,West Ham,Home,Draw,ShotsOnTarget,2
+349,Chelsea,Home,Win,Corners,3
+349,Chelsea,Home,Win,Fouls,10
+349,Chelsea,Home,Win,Shots,17
+349,Chelsea,Home,Win,ShotsOnTarget,7
+349,Liverpool,Away,Loss,Corners,6
+349,Liverpool,Away,Loss,Fouls,11
+349,Liverpool,Away,Loss,Shots,11
+349,Liverpool,Away,Loss,ShotsOnTarget,2
+350,Crystal Palace,Home,Draw,Corners,7
+350,Crystal Palace,Home,Draw,Fouls,9
+350,Crystal Palace,Home,Draw,Shots,20
+350,Crystal Palace,Home,Draw,ShotsOnTarget,3
+350,Nott'm Forest,Away,Draw,Corners,4
+350,Nott'm Forest,Away,Draw,Fouls,15
+350,Nott'm Forest,Away,Draw,Shots,12
+350,Nott'm Forest,Away,Draw,ShotsOnTarget,4
+351,Everton,Away,Win,Corners,5
+351,Everton,Away,Win,Fouls,9
+351,Everton,Away,Win,Shots,11
+351,Everton,Away,Win,ShotsOnTarget,7
+351,Fulham,Home,Loss,Corners,5
+351,Fulham,Home,Loss,Fouls,15
+351,Fulham,Home,Loss,Shots,18
+351,Fulham,Home,Loss,ShotsOnTarget,6
+352,Brentford,Away,Win,Corners,6
+352,Brentford,Away,Win,Fouls,12
+352,Brentford,Away,Win,Shots,15
+352,Brentford,Away,Win,ShotsOnTarget,5
+352,Ipswich,Home,Loss,Corners,5
+352,Ipswich,Home,Loss,Fouls,6
+352,Ipswich,Home,Loss,Shots,11
+352,Ipswich,Home,Loss,ShotsOnTarget,4
+353,Man City,Away,Draw,Corners,15
+353,Man City,Away,Draw,Fouls,8
+353,Man City,Away,Draw,Shots,26
+353,Man City,Away,Draw,ShotsOnTarget,5
+353,Southampton,Home,Draw,Corners,1
+353,Southampton,Home,Draw,Fouls,9
+353,Southampton,Home,Draw,Shots,2
+353,Southampton,Home,Draw,ShotsOnTarget,0
+354,Brighton,Away,Win,Corners,4
+354,Brighton,Away,Win,Fouls,12
+354,Brighton,Away,Win,Shots,7
+354,Brighton,Away,Win,ShotsOnTarget,2
+354,Wolves,Home,Loss,Corners,7
+354,Wolves,Home,Loss,Fouls,8
+354,Wolves,Home,Loss,Shots,10
+354,Wolves,Home,Loss,ShotsOnTarget,3
+355,Aston Villa,Away,Win,Corners,0
+355,Aston Villa,Away,Win,Fouls,12
+355,Aston Villa,Away,Win,Shots,6
+355,Aston Villa,Away,Win,ShotsOnTarget,3
+355,Bournemouth,Home,Loss,Corners,10
+355,Bournemouth,Home,Loss,Fouls,19
+355,Bournemouth,Home,Loss,Shots,10
+355,Bournemouth,Home,Loss,ShotsOnTarget,4
+356,Chelsea,Away,Loss,Corners,8
+356,Chelsea,Away,Loss,Fouls,13
+356,Chelsea,Away,Loss,Shots,10
+356,Chelsea,Away,Loss,ShotsOnTarget,3
+356,Newcastle,Home,Win,Corners,2
+356,Newcastle,Home,Win,Fouls,9
+356,Newcastle,Home,Win,Shots,15
+356,Newcastle,Home,Win,ShotsOnTarget,6
+357,Man United,Home,Loss,Corners,8
+357,Man United,Home,Loss,Fouls,3
+357,Man United,Home,Loss,Shots,20
+357,Man United,Home,Loss,ShotsOnTarget,5
+357,West Ham,Away,Win,Corners,5
+357,West Ham,Away,Win,Fouls,13
+357,West Ham,Away,Win,Shots,9
+357,West Ham,Away,Win,ShotsOnTarget,4
+358,Leicester,Away,Draw,Corners,4
+358,Leicester,Away,Draw,Fouls,11
+358,Leicester,Away,Draw,Shots,10
+358,Leicester,Away,Draw,ShotsOnTarget,6
+358,Nott'm Forest,Home,Draw,Corners,4
+358,Nott'm Forest,Home,Draw,Fouls,11
+358,Nott'm Forest,Home,Draw,Shots,15
+358,Nott'm Forest,Home,Draw,ShotsOnTarget,4
+359,Crystal Palace,Away,Win,Corners,8
+359,Crystal Palace,Away,Win,Fouls,10
+359,Crystal Palace,Away,Win,Shots,23
+359,Crystal Palace,Away,Win,ShotsOnTarget,10
+359,Tottenham,Home,Loss,Corners,4
+359,Tottenham,Home,Loss,Fouls,12
+359,Tottenham,Home,Loss,Shots,8
+359,Tottenham,Home,Loss,ShotsOnTarget,1
+360,Arsenal,Away,Draw,Corners,1
+360,Arsenal,Away,Draw,Fouls,10
+360,Arsenal,Away,Draw,Shots,15
+360,Arsenal,Away,Draw,ShotsOnTarget,7
+360,Liverpool,Home,Draw,Corners,3
+360,Liverpool,Home,Draw,Fouls,13
+360,Liverpool,Home,Draw,Shots,14
+360,Liverpool,Home,Draw,ShotsOnTarget,5
+361,Aston Villa,Home,Win,Corners,9
+361,Aston Villa,Home,Win,Fouls,5
+361,Aston Villa,Home,Win,Shots,18
+361,Aston Villa,Home,Win,ShotsOnTarget,7
+361,Tottenham,Away,Loss,Corners,1
+361,Tottenham,Away,Loss,Fouls,12
+361,Tottenham,Away,Loss,Shots,3
+361,Tottenham,Away,Loss,ShotsOnTarget,1
+362,Chelsea,Home,Win,Corners,7
+362,Chelsea,Home,Win,Fouls,10
+362,Chelsea,Home,Win,Shots,11
+362,Chelsea,Home,Win,ShotsOnTarget,3
+362,Man United,Away,Loss,Corners,2
+362,Man United,Away,Loss,Fouls,14
+362,Man United,Away,Loss,Shots,4
+362,Man United,Away,Loss,ShotsOnTarget,1
+363,Everton,Home,Win,Corners,4
+363,Everton,Home,Win,Fouls,6
+363,Everton,Home,Win,Shots,13
+363,Everton,Home,Win,ShotsOnTarget,5
+363,Southampton,Away,Loss,Corners,5
+363,Southampton,Away,Loss,Fouls,10
+363,Southampton,Away,Loss,Shots,6
+363,Southampton,Away,Loss,ShotsOnTarget,2
+364,Nott'm Forest,Away,Win,Corners,7
+364,Nott'm Forest,Away,Win,Fouls,7
+364,Nott'm Forest,Away,Win,Shots,10
+364,Nott'm Forest,Away,Win,ShotsOnTarget,5
+364,West Ham,Home,Loss,Corners,8
+364,West Ham,Home,Loss,Fouls,14
+364,West Ham,Home,Loss,Shots,16
+364,West Ham,Home,Loss,ShotsOnTarget,5
+365,Brentford,Home,Loss,Corners,5
+365,Brentford,Home,Loss,Fouls,12
+365,Brentford,Home,Loss,Shots,11
+365,Brentford,Home,Loss,ShotsOnTarget,6
+365,Fulham,Away,Win,Corners,3
+365,Fulham,Away,Win,Fouls,8
+365,Fulham,Away,Win,Shots,16
+365,Fulham,Away,Win,ShotsOnTarget,7
+366,Ipswich,Away,Loss,Corners,2
+366,Ipswich,Away,Loss,Fouls,12
+366,Ipswich,Away,Loss,Shots,20
+366,Ipswich,Away,Loss,ShotsOnTarget,2
+366,Leicester,Home,Win,Corners,2
+366,Leicester,Home,Win,Fouls,15
+366,Leicester,Home,Win,Shots,9
+366,Leicester,Home,Win,ShotsOnTarget,3
+367,Arsenal,Home,Win,Corners,10
+367,Arsenal,Home,Win,Fouls,9
+367,Arsenal,Home,Win,Shots,12
+367,Arsenal,Home,Win,ShotsOnTarget,4
+367,Newcastle,Away,Loss,Corners,7
+367,Newcastle,Away,Loss,Fouls,9
+367,Newcastle,Away,Loss,Shots,14
+367,Newcastle,Away,Loss,ShotsOnTarget,5
+368,Brighton,Home,Win,Corners,3
+368,Brighton,Home,Win,Fouls,9
+368,Brighton,Home,Win,Shots,25
+368,Brighton,Home,Win,ShotsOnTarget,12
+368,Liverpool,Away,Loss,Corners,3
+368,Liverpool,Away,Loss,Fouls,8
+368,Liverpool,Away,Loss,Shots,18
+368,Liverpool,Away,Loss,ShotsOnTarget,5
+369,Crystal Palace,Home,Win,Corners,0
+369,Crystal Palace,Home,Win,Fouls,14
+369,Crystal Palace,Home,Win,Shots,14
+369,Crystal Palace,Home,Win,ShotsOnTarget,10
+369,Wolves,Away,Loss,Corners,10
+369,Wolves,Away,Loss,Fouls,8
+369,Wolves,Away,Loss,Shots,12
+369,Wolves,Away,Loss,ShotsOnTarget,3
+370,Bournemouth,Away,Loss,Corners,1
+370,Bournemouth,Away,Loss,Fouls,13
+370,Bournemouth,Away,Loss,Shots,8
+370,Bournemouth,Away,Loss,ShotsOnTarget,2
+370,Man City,Home,Win,Corners,3
+370,Man City,Home,Win,Fouls,7
+370,Man City,Home,Win,Shots,12
+370,Man City,Home,Win,ShotsOnTarget,5
+371,Bournemouth,Home,Win,Corners,6
+371,Bournemouth,Home,Win,Fouls,19
+371,Bournemouth,Home,Win,Shots,20
+371,Bournemouth,Home,Win,ShotsOnTarget,7
+371,Leicester,Away,Loss,Corners,1
+371,Leicester,Away,Loss,Fouls,16
+371,Leicester,Away,Loss,Shots,3
+371,Leicester,Away,Loss,ShotsOnTarget,0
+372,Fulham,Home,Loss,Corners,1
+372,Fulham,Home,Loss,Fouls,11
+372,Fulham,Home,Loss,Shots,13
+372,Fulham,Home,Loss,ShotsOnTarget,3
+372,Man City,Away,Win,Corners,6
+372,Man City,Away,Win,Fouls,5
+372,Man City,Away,Win,Shots,20
+372,Man City,Away,Win,ShotsOnTarget,5
+373,Ipswich,Home,Loss,Corners,4
+373,Ipswich,Home,Loss,Fouls,10
+373,Ipswich,Home,Loss,Shots,14
+373,Ipswich,Home,Loss,ShotsOnTarget,4
+373,West Ham,Away,Win,Corners,0
+373,West Ham,Away,Win,Fouls,9
+373,West Ham,Away,Win,Shots,10
+373,West Ham,Away,Win,ShotsOnTarget,6
+374,Crystal Palace,Away,Draw,Corners,0
+374,Crystal Palace,Away,Draw,Fouls,10
+374,Crystal Palace,Away,Draw,Shots,8
+374,Crystal Palace,Away,Draw,ShotsOnTarget,5
+374,Liverpool,Home,Draw,Corners,11
+374,Liverpool,Home,Draw,Fouls,7
+374,Liverpool,Home,Draw,Shots,14
+374,Liverpool,Home,Draw,ShotsOnTarget,3
+375,Aston Villa,Away,Loss,Corners,3
+375,Aston Villa,Away,Loss,Fouls,10
+375,Aston Villa,Away,Loss,Shots,6
+375,Aston Villa,Away,Loss,ShotsOnTarget,1
+375,Man United,Home,Win,Corners,4
+375,Man United,Home,Win,Fouls,10
+375,Man United,Home,Win,Shots,25
+375,Man United,Home,Win,ShotsOnTarget,10
+376,Everton,Away,Win,Corners,3
+376,Everton,Away,Win,Fouls,9
+376,Everton,Away,Win,Shots,14
+376,Everton,Away,Win,ShotsOnTarget,6
+376,Newcastle,Home,Loss,Corners,12
+376,Newcastle,Home,Loss,Fouls,12
+376,Newcastle,Home,Loss,Shots,17
+376,Newcastle,Home,Loss,ShotsOnTarget,6
+377,Chelsea,Away,Win,Corners,4
+377,Chelsea,Away,Win,Fouls,11
+377,Chelsea,Away,Win,Shots,6
+377,Chelsea,Away,Win,ShotsOnTarget,2
+377,Nott'm Forest,Home,Loss,Corners,7
+377,Nott'm Forest,Home,Loss,Fouls,10
+377,Nott'm Forest,Home,Loss,Shots,10
+377,Nott'm Forest,Home,Loss,ShotsOnTarget,2
+378,Arsenal,Away,Win,Corners,8
+378,Arsenal,Away,Win,Fouls,8
+378,Arsenal,Away,Win,Shots,23
+378,Arsenal,Away,Win,ShotsOnTarget,8
+378,Southampton,Home,Loss,Corners,5
+378,Southampton,Home,Loss,Fouls,7
+378,Southampton,Home,Loss,Shots,7
+378,Southampton,Home,Loss,ShotsOnTarget,2
+379,Brighton,Away,Win,Corners,11
+379,Brighton,Away,Win,Fouls,8
+379,Brighton,Away,Win,Shots,23
+379,Brighton,Away,Win,ShotsOnTarget,8
+379,Tottenham,Home,Loss,Corners,2
+379,Tottenham,Home,Loss,Fouls,13
+379,Tottenham,Home,Loss,Shots,4
+379,Tottenham,Home,Loss,ShotsOnTarget,2
+380,Brentford,Away,Draw,Corners,3
+380,Brentford,Away,Draw,Fouls,9
+380,Brentford,Away,Draw,Shots,13
+380,Brentford,Away,Draw,ShotsOnTarget,7
+380,Wolves,Home,Draw,Corners,8
+380,Wolves,Home,Draw,Fouls,7
+380,Wolves,Home,Draw,Shots,18
+380,Wolves,Home,Draw,ShotsOnTarget,6
