@@ -1,0 +1,761 @@
+﻿Team,MatchSeq,Outcome,OutcomeCode,StreakValue,LeaguePosition
+Arsenal,1,Win,1,1,2
+Arsenal,2,Win,1,2,2
+Arsenal,3,Draw,0,0,2
+Arsenal,4,Win,1,1,2
+Arsenal,5,Draw,0,0,2
+Arsenal,6,Win,1,1,2
+Arsenal,7,Win,1,2,2
+Arsenal,8,Loss,-1,-1,2
+Arsenal,9,Draw,0,0,2
+Arsenal,10,Loss,-1,-1,2
+Arsenal,11,Draw,0,0,2
+Arsenal,12,Win,1,1,2
+Arsenal,13,Win,1,2,2
+Arsenal,14,Win,1,3,2
+Arsenal,15,Draw,0,0,2
+Arsenal,16,Draw,0,0,2
+Arsenal,17,Win,1,1,2
+Arsenal,18,Win,1,2,2
+Arsenal,19,Win,1,3,2
+Arsenal,20,Draw,0,0,2
+Arsenal,21,Win,1,1,2
+Arsenal,22,Draw,0,0,2
+Arsenal,23,Win,1,1,2
+Arsenal,24,Win,1,2,2
+Arsenal,25,Win,1,3,2
+Arsenal,26,Loss,-1,-1,2
+Arsenal,27,Draw,0,0,2
+Arsenal,28,Draw,0,0,2
+Arsenal,29,Win,1,1,2
+Arsenal,30,Win,1,2,2
+Arsenal,31,Draw,0,0,2
+Arsenal,32,Draw,0,0,2
+Arsenal,33,Win,1,1,2
+Arsenal,34,Draw,0,0,2
+Arsenal,35,Loss,-1,-1,2
+Arsenal,36,Draw,0,0,2
+Arsenal,37,Win,1,1,2
+Arsenal,38,Win,1,2,2
+Aston Villa,1,Win,1,1,6
+Aston Villa,2,Loss,-1,-1,6
+Aston Villa,3,Win,1,1,6
+Aston Villa,4,Win,1,2,6
+Aston Villa,5,Win,1,3,6
+Aston Villa,6,Draw,0,0,6
+Aston Villa,7,Draw,0,0,6
+Aston Villa,8,Win,1,1,6
+Aston Villa,9,Draw,0,0,6
+Aston Villa,10,Loss,-1,-1,6
+Aston Villa,11,Loss,-1,-2,6
+Aston Villa,12,Draw,0,0,6
+Aston Villa,13,Loss,-1,-1,6
+Aston Villa,14,Win,1,1,6
+Aston Villa,15,Win,1,2,6
+Aston Villa,16,Loss,-1,-1,6
+Aston Villa,17,Win,1,1,6
+Aston Villa,18,Loss,-1,-1,6
+Aston Villa,19,Draw,0,0,6
+Aston Villa,20,Win,1,1,6
+Aston Villa,21,Win,1,2,6
+Aston Villa,22,Draw,0,0,6
+Aston Villa,23,Draw,0,0,6
+Aston Villa,24,Loss,-1,-1,6
+Aston Villa,25,Draw,0,0,6
+Aston Villa,26,Draw,0,0,6
+Aston Villa,27,Win,1,1,6
+Aston Villa,28,Loss,-1,-1,6
+Aston Villa,29,Win,1,1,6
+Aston Villa,30,Win,1,2,6
+Aston Villa,31,Win,1,3,6
+Aston Villa,32,Win,1,4,6
+Aston Villa,33,Win,1,5,6
+Aston Villa,34,Loss,-1,-1,6
+Aston Villa,35,Win,1,1,6
+Aston Villa,36,Win,1,2,6
+Aston Villa,37,Win,1,3,6
+Aston Villa,38,Loss,-1,-1,6
+Bournemouth,1,Draw,0,0,9
+Bournemouth,2,Draw,0,0,9
+Bournemouth,3,Win,1,1,9
+Bournemouth,4,Loss,-1,-1,9
+Bournemouth,5,Loss,-1,-2,9
+Bournemouth,6,Win,1,1,9
+Bournemouth,7,Loss,-1,-1,9
+Bournemouth,8,Win,1,1,9
+Bournemouth,9,Draw,0,0,9
+Bournemouth,10,Win,1,1,9
+Bournemouth,11,Loss,-1,-1,9
+Bournemouth,12,Loss,-1,-2,9
+Bournemouth,13,Win,1,1,9
+Bournemouth,14,Win,1,2,9
+Bournemouth,15,Win,1,3,9
+Bournemouth,16,Draw,0,0,9
+Bournemouth,17,Win,1,1,9
+Bournemouth,18,Draw,0,0,9
+Bournemouth,19,Draw,0,0,9
+Bournemouth,20,Win,1,1,9
+Bournemouth,21,Draw,0,0,9
+Bournemouth,22,Win,1,1,9
+Bournemouth,23,Win,1,2,9
+Bournemouth,24,Loss,-1,-1,9
+Bournemouth,25,Win,1,1,9
+Bournemouth,26,Loss,-1,-1,9
+Bournemouth,27,Loss,-1,-2,9
+Bournemouth,28,Draw,0,0,9
+Bournemouth,29,Loss,-1,-1,9
+Bournemouth,30,Loss,-1,-2,9
+Bournemouth,31,Draw,0,0,9
+Bournemouth,32,Win,1,1,9
+Bournemouth,33,Draw,0,0,9
+Bournemouth,34,Draw,0,0,9
+Bournemouth,35,Win,1,1,9
+Bournemouth,36,Loss,-1,-1,9
+Bournemouth,37,Loss,-1,-2,9
+Bournemouth,38,Win,1,1,9
+Brentford,1,Win,1,1,10
+Brentford,2,Loss,-1,-1,10
+Brentford,3,Win,1,1,10
+Brentford,4,Loss,-1,-1,10
+Brentford,5,Loss,-1,-2,10
+Brentford,6,Draw,0,0,10
+Brentford,7,Win,1,1,10
+Brentford,8,Loss,-1,-1,10
+Brentford,9,Win,1,1,10
+Brentford,10,Loss,-1,-1,10
+Brentford,11,Win,1,1,10
+Brentford,12,Draw,0,0,10
+Brentford,13,Win,1,1,10
+Brentford,14,Loss,-1,-1,10
+Brentford,15,Win,1,1,10
+Brentford,16,Loss,-1,-1,10
+Brentford,17,Loss,-1,-2,10
+Brentford,18,Draw,0,0,10
+Brentford,19,Loss,-1,-1,10
+Brentford,20,Win,1,1,10
+Brentford,21,Draw,0,0,10
+Brentford,22,Loss,-1,-1,10
+Brentford,23,Win,1,1,10
+Brentford,24,Loss,-1,-1,10
+Brentford,25,Win,1,1,10
+Brentford,26,Win,1,2,10
+Brentford,27,Draw,0,0,10
+Brentford,28,Loss,-1,-1,10
+Brentford,29,Win,1,1,10
+Brentford,30,Loss,-1,-1,10
+Brentford,31,Draw,0,0,10
+Brentford,32,Draw,0,0,10
+Brentford,33,Win,1,1,10
+Brentford,34,Win,1,2,10
+Brentford,35,Win,1,3,10
+Brentford,36,Win,1,4,10
+Brentford,37,Loss,-1,-1,10
+Brentford,38,Draw,0,0,10
+Brighton,1,Win,1,1,8
+Brighton,2,Win,1,2,8
+Brighton,3,Draw,0,0,8
+Brighton,4,Draw,0,0,8
+Brighton,5,Draw,0,0,8
+Brighton,6,Loss,-1,-1,8
+Brighton,7,Win,1,1,8
+Brighton,8,Win,1,2,8
+Brighton,9,Draw,0,0,8
+Brighton,10,Loss,-1,-1,8
+Brighton,11,Win,1,1,8
+Brighton,12,Win,1,2,8
+Brighton,13,Draw,0,0,8
+Brighton,14,Loss,-1,-1,8
+Brighton,15,Draw,0,0,8
+Brighton,16,Loss,-1,-1,8
+Brighton,17,Draw,0,0,8
+Brighton,18,Draw,0,0,8
+Brighton,19,Draw,0,0,8
+Brighton,20,Draw,0,0,8
+Brighton,21,Win,1,1,8
+Brighton,22,Win,1,2,8
+Brighton,23,Loss,-1,-1,8
+Brighton,24,Loss,-1,-2,8
+Brighton,25,Win,1,1,8
+Brighton,26,Win,1,2,8
+Brighton,27,Win,1,3,8
+Brighton,28,Win,1,4,8
+Brighton,29,Draw,0,0,8
+Brighton,30,Loss,-1,-1,8
+Brighton,31,Loss,-1,-2,8
+Brighton,32,Draw,0,0,8
+Brighton,33,Loss,-1,-1,8
+Brighton,34,Win,1,1,8
+Brighton,35,Draw,0,0,8
+Brighton,36,Win,1,1,8
+Brighton,37,Win,1,2,8
+Brighton,38,Win,1,3,8
+Chelsea,1,Loss,-1,-1,4
+Chelsea,2,Win,1,1,4
+Chelsea,3,Draw,0,0,4
+Chelsea,4,Win,1,1,4
+Chelsea,5,Win,1,2,4
+Chelsea,6,Win,1,3,4
+Chelsea,7,Draw,0,0,4
+Chelsea,8,Loss,-1,-1,4
+Chelsea,9,Win,1,1,4
+Chelsea,10,Draw,0,0,4
+Chelsea,11,Draw,0,0,4
+Chelsea,12,Win,1,1,4
+Chelsea,13,Win,1,2,4
+Chelsea,14,Win,1,3,4
+Chelsea,15,Win,1,4,4
+Chelsea,16,Win,1,5,4
+Chelsea,17,Draw,0,0,4
+Chelsea,18,Loss,-1,-1,4
+Chelsea,19,Loss,-1,-2,4
+Chelsea,20,Draw,0,0,4
+Chelsea,21,Draw,0,0,4
+Chelsea,22,Win,1,1,4
+Chelsea,23,Loss,-1,-1,4
+Chelsea,24,Win,1,1,4
+Chelsea,25,Loss,-1,-1,4
+Chelsea,26,Loss,-1,-2,4
+Chelsea,27,Win,1,1,4
+Chelsea,28,Win,1,2,4
+Chelsea,29,Loss,-1,-1,4
+Chelsea,30,Win,1,1,4
+Chelsea,31,Draw,0,0,4
+Chelsea,32,Draw,0,0,4
+Chelsea,33,Win,1,1,4
+Chelsea,34,Win,1,2,4
+Chelsea,35,Win,1,3,4
+Chelsea,36,Loss,-1,-1,4
+Chelsea,37,Win,1,1,4
+Chelsea,38,Win,1,2,4
+Crystal Palace,1,Loss,-1,-1,12
+Crystal Palace,2,Loss,-1,-2,12
+Crystal Palace,3,Draw,0,0,12
+Crystal Palace,4,Draw,0,0,12
+Crystal Palace,5,Draw,0,0,12
+Crystal Palace,6,Loss,-1,-1,12
+Crystal Palace,7,Loss,-1,-2,12
+Crystal Palace,8,Loss,-1,-3,12
+Crystal Palace,9,Win,1,1,12
+Crystal Palace,10,Draw,0,0,12
+Crystal Palace,11,Loss,-1,-1,12
+Crystal Palace,12,Draw,0,0,12
+Crystal Palace,13,Draw,0,0,12
+Crystal Palace,14,Win,1,1,12
+Crystal Palace,15,Draw,0,0,12
+Crystal Palace,16,Win,1,1,12
+Crystal Palace,17,Loss,-1,-1,12
+Crystal Palace,18,Draw,0,0,12
+Crystal Palace,19,Win,1,1,12
+Crystal Palace,20,Draw,0,0,12
+Crystal Palace,21,Win,1,1,12
+Crystal Palace,22,Win,1,2,12
+Crystal Palace,23,Loss,-1,-1,12
+Crystal Palace,24,Win,1,1,12
+Crystal Palace,25,Loss,-1,-1,12
+Crystal Palace,26,Win,1,1,12
+Crystal Palace,27,Win,1,2,12
+Crystal Palace,28,Win,1,3,12
+Crystal Palace,29,Draw,0,0,12
+Crystal Palace,30,Win,1,1,12
+Crystal Palace,31,Loss,-1,-1,12
+Crystal Palace,32,Loss,-1,-2,12
+Crystal Palace,33,Draw,0,0,12
+Crystal Palace,34,Draw,0,0,12
+Crystal Palace,35,Draw,0,0,12
+Crystal Palace,36,Win,1,1,12
+Crystal Palace,37,Win,1,2,12
+Crystal Palace,38,Draw,0,0,12
+Everton,1,Loss,-1,-1,13
+Everton,2,Loss,-1,-2,13
+Everton,3,Loss,-1,-3,13
+Everton,4,Loss,-1,-4,13
+Everton,5,Draw,0,0,13
+Everton,6,Win,1,1,13
+Everton,7,Draw,0,0,13
+Everton,8,Win,1,1,13
+Everton,9,Draw,0,0,13
+Everton,10,Loss,-1,-1,13
+Everton,11,Draw,0,0,13
+Everton,12,Draw,0,0,13
+Everton,13,Loss,-1,-1,13
+Everton,14,Win,1,1,13
+Everton,15,Draw,0,0,13
+Everton,16,Draw,0,0,13
+Everton,17,Draw,0,0,13
+Everton,18,Loss,-1,-1,13
+Everton,19,Loss,-1,-2,13
+Everton,20,Loss,-1,-3,13
+Everton,21,Win,1,1,13
+Everton,22,Win,1,2,13
+Everton,23,Win,1,3,13
+Everton,24,Draw,0,0,13
+Everton,25,Win,1,1,13
+Everton,26,Draw,0,0,13
+Everton,27,Draw,0,0,13
+Everton,28,Draw,0,0,13
+Everton,29,Draw,0,0,13
+Everton,30,Loss,-1,-1,13
+Everton,31,Draw,0,0,13
+Everton,32,Win,1,1,13
+Everton,33,Loss,-1,-1,13
+Everton,34,Loss,-1,-2,13
+Everton,35,Draw,0,0,13
+Everton,36,Win,1,1,13
+Everton,37,Win,1,2,13
+Everton,38,Win,1,3,13
+Fulham,1,Loss,-1,-1,11
+Fulham,2,Win,1,1,11
+Fulham,3,Draw,0,0,11
+Fulham,4,Draw,0,0,11
+Fulham,5,Win,1,1,11
+Fulham,6,Win,1,2,11
+Fulham,7,Loss,-1,-1,11
+Fulham,8,Loss,-1,-2,11
+Fulham,9,Draw,0,0,11
+Fulham,10,Win,1,1,11
+Fulham,11,Win,1,2,11
+Fulham,12,Loss,-1,-1,11
+Fulham,13,Draw,0,0,11
+Fulham,14,Win,1,1,11
+Fulham,15,Draw,0,0,11
+Fulham,16,Draw,0,0,11
+Fulham,17,Draw,0,0,11
+Fulham,18,Win,1,1,11
+Fulham,19,Draw,0,0,11
+Fulham,20,Draw,0,0,11
+Fulham,21,Loss,-1,-1,11
+Fulham,22,Win,1,1,11
+Fulham,23,Loss,-1,-1,11
+Fulham,24,Win,1,1,11
+Fulham,25,Win,1,2,11
+Fulham,26,Loss,-1,-1,11
+Fulham,27,Win,1,1,11
+Fulham,28,Loss,-1,-1,11
+Fulham,29,Win,1,1,11
+Fulham,30,Loss,-1,-1,11
+Fulham,31,Win,1,1,11
+Fulham,32,Loss,-1,-1,11
+Fulham,33,Loss,-1,-2,11
+Fulham,34,Win,1,1,11
+Fulham,35,Loss,-1,-1,11
+Fulham,36,Loss,-1,-2,11
+Fulham,37,Win,1,1,11
+Fulham,38,Loss,-1,-1,11
+Ipswich,1,Loss,-1,-1,19
+Ipswich,2,Loss,-1,-2,19
+Ipswich,3,Draw,0,0,19
+Ipswich,4,Draw,0,0,19
+Ipswich,5,Draw,0,0,19
+Ipswich,6,Draw,0,0,19
+Ipswich,7,Loss,-1,-1,19
+Ipswich,8,Loss,-1,-2,19
+Ipswich,9,Loss,-1,-3,19
+Ipswich,10,Draw,0,0,19
+Ipswich,11,Win,1,1,19
+Ipswich,12,Draw,0,0,19
+Ipswich,13,Loss,-1,-1,19
+Ipswich,14,Loss,-1,-2,19
+Ipswich,15,Loss,-1,-3,19
+Ipswich,16,Win,1,1,19
+Ipswich,17,Loss,-1,-1,19
+Ipswich,18,Loss,-1,-2,19
+Ipswich,19,Win,1,1,19
+Ipswich,20,Draw,0,0,19
+Ipswich,21,Loss,-1,-1,19
+Ipswich,22,Loss,-1,-2,19
+Ipswich,23,Loss,-1,-3,19
+Ipswich,24,Loss,-1,-4,19
+Ipswich,25,Draw,0,0,19
+Ipswich,26,Loss,-1,-1,19
+Ipswich,27,Loss,-1,-2,19
+Ipswich,28,Loss,-1,-3,19
+Ipswich,29,Loss,-1,-4,19
+Ipswich,30,Win,1,1,19
+Ipswich,31,Loss,-1,-1,19
+Ipswich,32,Draw,0,0,19
+Ipswich,33,Loss,-1,-1,19
+Ipswich,34,Loss,-1,-2,19
+Ipswich,35,Draw,0,0,19
+Ipswich,36,Loss,-1,-1,19
+Ipswich,37,Loss,-1,-2,19
+Ipswich,38,Loss,-1,-3,19
+Leicester,1,Draw,0,0,18
+Leicester,2,Loss,-1,-1,18
+Leicester,3,Loss,-1,-2,18
+Leicester,4,Draw,0,0,18
+Leicester,5,Draw,0,0,18
+Leicester,6,Loss,-1,-1,18
+Leicester,7,Win,1,1,18
+Leicester,8,Win,1,2,18
+Leicester,9,Loss,-1,-1,18
+Leicester,10,Draw,0,0,18
+Leicester,11,Loss,-1,-1,18
+Leicester,12,Loss,-1,-2,18
+Leicester,13,Loss,-1,-3,18
+Leicester,14,Win,1,1,18
+Leicester,15,Draw,0,0,18
+Leicester,16,Loss,-1,-1,18
+Leicester,17,Loss,-1,-2,18
+Leicester,18,Loss,-1,-3,18
+Leicester,19,Loss,-1,-4,18
+Leicester,20,Loss,-1,-5,18
+Leicester,21,Loss,-1,-6,18
+Leicester,22,Loss,-1,-7,18
+Leicester,23,Win,1,1,18
+Leicester,24,Loss,-1,-1,18
+Leicester,25,Loss,-1,-2,18
+Leicester,26,Loss,-1,-3,18
+Leicester,27,Loss,-1,-4,18
+Leicester,28,Loss,-1,-5,18
+Leicester,29,Loss,-1,-6,18
+Leicester,30,Loss,-1,-7,18
+Leicester,31,Loss,-1,-8,18
+Leicester,32,Draw,0,0,18
+Leicester,33,Loss,-1,-1,18
+Leicester,34,Loss,-1,-2,18
+Leicester,35,Win,1,1,18
+Leicester,36,Draw,0,0,18
+Leicester,37,Win,1,1,18
+Leicester,38,Loss,-1,-1,18
+Liverpool,1,Win,1,1,1
+Liverpool,2,Win,1,2,1
+Liverpool,3,Win,1,3,1
+Liverpool,4,Loss,-1,-1,1
+Liverpool,5,Win,1,1,1
+Liverpool,6,Win,1,2,1
+Liverpool,7,Win,1,3,1
+Liverpool,8,Win,1,4,1
+Liverpool,9,Draw,0,0,1
+Liverpool,10,Win,1,1,1
+Liverpool,11,Win,1,2,1
+Liverpool,12,Win,1,3,1
+Liverpool,13,Win,1,4,1
+Liverpool,14,Draw,0,0,1
+Liverpool,15,Draw,0,0,1
+Liverpool,16,Win,1,1,1
+Liverpool,17,Win,1,2,1
+Liverpool,18,Win,1,3,1
+Liverpool,19,Draw,0,0,1
+Liverpool,20,Draw,0,0,1
+Liverpool,21,Win,1,1,1
+Liverpool,22,Win,1,2,1
+Liverpool,23,Win,1,3,1
+Liverpool,24,Draw,0,0,1
+Liverpool,25,Win,1,1,1
+Liverpool,26,Draw,0,0,1
+Liverpool,27,Win,1,1,1
+Liverpool,28,Win,1,2,1
+Liverpool,29,Win,1,3,1
+Liverpool,30,Win,1,4,1
+Liverpool,31,Loss,-1,-1,1
+Liverpool,32,Win,1,1,1
+Liverpool,33,Win,1,2,1
+Liverpool,34,Win,1,3,1
+Liverpool,35,Loss,-1,-1,1
+Liverpool,36,Draw,0,0,1
+Liverpool,37,Loss,-1,-1,1
+Liverpool,38,Draw,0,0,1
+Man City,1,Win,1,1,3
+Man City,2,Win,1,2,3
+Man City,3,Win,1,3,3
+Man City,4,Win,1,4,3
+Man City,5,Draw,0,0,3
+Man City,6,Draw,0,0,3
+Man City,7,Win,1,1,3
+Man City,8,Win,1,2,3
+Man City,9,Win,1,3,3
+Man City,10,Loss,-1,-1,3
+Man City,11,Loss,-1,-2,3
+Man City,12,Loss,-1,-3,3
+Man City,13,Loss,-1,-4,3
+Man City,14,Win,1,1,3
+Man City,15,Draw,0,0,3
+Man City,16,Loss,-1,-1,3
+Man City,17,Loss,-1,-2,3
+Man City,18,Draw,0,0,3
+Man City,19,Win,1,1,3
+Man City,20,Win,1,2,3
+Man City,21,Draw,0,0,3
+Man City,22,Win,1,1,3
+Man City,23,Win,1,2,3
+Man City,24,Loss,-1,-1,3
+Man City,25,Win,1,1,3
+Man City,26,Loss,-1,-1,3
+Man City,27,Win,1,1,3
+Man City,28,Loss,-1,-1,3
+Man City,29,Draw,0,0,3
+Man City,30,Win,1,1,3
+Man City,31,Draw,0,0,3
+Man City,32,Win,1,1,3
+Man City,33,Win,1,2,3
+Man City,34,Win,1,3,3
+Man City,35,Win,1,4,3
+Man City,36,Draw,0,0,3
+Man City,37,Win,1,1,3
+Man City,38,Win,1,2,3
+Man United,1,Win,1,1,15
+Man United,2,Loss,-1,-1,15
+Man United,3,Loss,-1,-2,15
+Man United,4,Win,1,1,15
+Man United,5,Draw,0,0,15
+Man United,6,Loss,-1,-1,15
+Man United,7,Draw,0,0,15
+Man United,8,Win,1,1,15
+Man United,9,Loss,-1,-1,15
+Man United,10,Draw,0,0,15
+Man United,11,Win,1,1,15
+Man United,12,Draw,0,0,15
+Man United,13,Win,1,1,15
+Man United,14,Loss,-1,-1,15
+Man United,15,Loss,-1,-2,15
+Man United,16,Win,1,1,15
+Man United,17,Loss,-1,-1,15
+Man United,18,Loss,-1,-2,15
+Man United,19,Loss,-1,-3,15
+Man United,20,Draw,0,0,15
+Man United,21,Win,1,1,15
+Man United,22,Loss,-1,-1,15
+Man United,23,Win,1,1,15
+Man United,24,Loss,-1,-1,15
+Man United,25,Loss,-1,-2,15
+Man United,26,Draw,0,0,15
+Man United,27,Win,1,1,15
+Man United,28,Draw,0,0,15
+Man United,29,Win,1,1,15
+Man United,30,Loss,-1,-1,15
+Man United,31,Draw,0,0,15
+Man United,32,Loss,-1,-1,15
+Man United,33,Loss,-1,-2,15
+Man United,34,Draw,0,0,15
+Man United,35,Loss,-1,-1,15
+Man United,36,Loss,-1,-2,15
+Man United,37,Loss,-1,-3,15
+Man United,38,Win,1,1,15
+Newcastle,1,Win,1,1,5
+Newcastle,2,Draw,0,0,5
+Newcastle,3,Win,1,1,5
+Newcastle,4,Win,1,2,5
+Newcastle,5,Loss,-1,-1,5
+Newcastle,6,Draw,0,0,5
+Newcastle,7,Draw,0,0,5
+Newcastle,8,Loss,-1,-1,5
+Newcastle,9,Loss,-1,-2,5
+Newcastle,10,Win,1,1,5
+Newcastle,11,Win,1,2,5
+Newcastle,12,Loss,-1,-1,5
+Newcastle,13,Draw,0,0,5
+Newcastle,14,Draw,0,0,5
+Newcastle,15,Loss,-1,-1,5
+Newcastle,16,Win,1,1,5
+Newcastle,17,Win,1,2,5
+Newcastle,18,Win,1,3,5
+Newcastle,19,Win,1,4,5
+Newcastle,20,Win,1,5,5
+Newcastle,21,Win,1,6,5
+Newcastle,22,Loss,-1,-1,5
+Newcastle,23,Win,1,1,5
+Newcastle,24,Loss,-1,-1,5
+Newcastle,25,Loss,-1,-2,5
+Newcastle,26,Win,1,1,5
+Newcastle,27,Loss,-1,-1,5
+Newcastle,28,Win,1,1,5
+Newcastle,29,Win,1,2,5
+Newcastle,30,Win,1,3,5
+Newcastle,31,Win,1,4,5
+Newcastle,32,Win,1,5,5
+Newcastle,33,Loss,-1,-1,5
+Newcastle,34,Win,1,1,5
+Newcastle,35,Draw,0,0,5
+Newcastle,36,Win,1,1,5
+Newcastle,37,Loss,-1,-1,5
+Newcastle,38,Loss,-1,-2,5
+Nott'm Forest,1,Draw,0,0,7
+Nott'm Forest,2,Win,1,1,7
+Nott'm Forest,3,Draw,0,0,7
+Nott'm Forest,4,Win,1,1,7
+Nott'm Forest,5,Draw,0,0,7
+Nott'm Forest,6,Loss,-1,-1,7
+Nott'm Forest,7,Draw,0,0,7
+Nott'm Forest,8,Win,1,1,7
+Nott'm Forest,9,Win,1,2,7
+Nott'm Forest,10,Win,1,3,7
+Nott'm Forest,11,Loss,-1,-1,7
+Nott'm Forest,12,Loss,-1,-2,7
+Nott'm Forest,13,Win,1,1,7
+Nott'm Forest,14,Loss,-1,-1,7
+Nott'm Forest,15,Win,1,1,7
+Nott'm Forest,16,Win,1,2,7
+Nott'm Forest,17,Win,1,3,7
+Nott'm Forest,18,Win,1,4,7
+Nott'm Forest,19,Win,1,5,7
+Nott'm Forest,20,Win,1,6,7
+Nott'm Forest,21,Draw,0,0,7
+Nott'm Forest,22,Win,1,1,7
+Nott'm Forest,23,Loss,-1,-1,7
+Nott'm Forest,24,Win,1,1,7
+Nott'm Forest,25,Loss,-1,-1,7
+Nott'm Forest,26,Loss,-1,-2,7
+Nott'm Forest,27,Draw,0,0,7
+Nott'm Forest,28,Win,1,1,7
+Nott'm Forest,29,Win,1,2,7
+Nott'm Forest,30,Win,1,3,7
+Nott'm Forest,31,Loss,-1,-1,7
+Nott'm Forest,32,Loss,-1,-2,7
+Nott'm Forest,33,Win,1,1,7
+Nott'm Forest,34,Loss,-1,-1,7
+Nott'm Forest,35,Draw,0,0,7
+Nott'm Forest,36,Draw,0,0,7
+Nott'm Forest,37,Win,1,1,7
+Nott'm Forest,38,Loss,-1,-1,7
+Southampton,1,Loss,-1,-1,20
+Southampton,2,Loss,-1,-2,20
+Southampton,3,Loss,-1,-3,20
+Southampton,4,Loss,-1,-4,20
+Southampton,5,Draw,0,0,20
+Southampton,6,Loss,-1,-1,20
+Southampton,7,Loss,-1,-2,20
+Southampton,8,Loss,-1,-3,20
+Southampton,9,Loss,-1,-4,20
+Southampton,10,Win,1,1,20
+Southampton,11,Loss,-1,-1,20
+Southampton,12,Loss,-1,-2,20
+Southampton,13,Draw,0,0,20
+Southampton,14,Loss,-1,-1,20
+Southampton,15,Loss,-1,-2,20
+Southampton,16,Loss,-1,-3,20
+Southampton,17,Draw,0,0,20
+Southampton,18,Loss,-1,-1,20
+Southampton,19,Loss,-1,-2,20
+Southampton,20,Loss,-1,-3,20
+Southampton,21,Loss,-1,-4,20
+Southampton,22,Loss,-1,-5,20
+Southampton,23,Loss,-1,-6,20
+Southampton,24,Win,1,1,20
+Southampton,25,Loss,-1,-1,20
+Southampton,26,Loss,-1,-2,20
+Southampton,27,Loss,-1,-3,20
+Southampton,28,Loss,-1,-4,20
+Southampton,29,Loss,-1,-5,20
+Southampton,30,Draw,0,0,20
+Southampton,31,Loss,-1,-1,20
+Southampton,32,Loss,-1,-2,20
+Southampton,33,Draw,0,0,20
+Southampton,34,Loss,-1,-1,20
+Southampton,35,Loss,-1,-2,20
+Southampton,36,Draw,0,0,20
+Southampton,37,Loss,-1,-1,20
+Southampton,38,Loss,-1,-2,20
+Tottenham,1,Draw,0,0,17
+Tottenham,2,Win,1,1,17
+Tottenham,3,Loss,-1,-1,17
+Tottenham,4,Loss,-1,-2,17
+Tottenham,5,Win,1,1,17
+Tottenham,6,Win,1,2,17
+Tottenham,7,Loss,-1,-1,17
+Tottenham,8,Win,1,1,17
+Tottenham,9,Loss,-1,-1,17
+Tottenham,10,Win,1,1,17
+Tottenham,11,Loss,-1,-1,17
+Tottenham,12,Win,1,1,17
+Tottenham,13,Draw,0,0,17
+Tottenham,14,Loss,-1,-1,17
+Tottenham,15,Loss,-1,-2,17
+Tottenham,16,Win,1,1,17
+Tottenham,17,Loss,-1,-1,17
+Tottenham,18,Loss,-1,-2,17
+Tottenham,19,Draw,0,0,17
+Tottenham,20,Loss,-1,-1,17
+Tottenham,21,Loss,-1,-2,17
+Tottenham,22,Loss,-1,-3,17
+Tottenham,23,Loss,-1,-4,17
+Tottenham,24,Win,1,1,17
+Tottenham,25,Win,1,2,17
+Tottenham,26,Win,1,3,17
+Tottenham,27,Loss,-1,-1,17
+Tottenham,28,Draw,0,0,17
+Tottenham,29,Loss,-1,-1,17
+Tottenham,30,Loss,-1,-2,17
+Tottenham,31,Win,1,1,17
+Tottenham,32,Loss,-1,-1,17
+Tottenham,33,Loss,-1,-2,17
+Tottenham,34,Loss,-1,-3,17
+Tottenham,35,Draw,0,0,17
+Tottenham,36,Loss,-1,-1,17
+Tottenham,37,Loss,-1,-2,17
+Tottenham,38,Loss,-1,-3,17
+West Ham,1,Loss,-1,-1,14
+West Ham,2,Win,1,1,14
+West Ham,3,Loss,-1,-1,14
+West Ham,4,Draw,0,0,14
+West Ham,5,Loss,-1,-1,14
+West Ham,6,Draw,0,0,14
+West Ham,7,Win,1,1,14
+West Ham,8,Loss,-1,-1,14
+West Ham,9,Win,1,1,14
+West Ham,10,Loss,-1,-1,14
+West Ham,11,Draw,0,0,14
+West Ham,12,Win,1,1,14
+West Ham,13,Loss,-1,-1,14
+West Ham,14,Loss,-1,-2,14
+West Ham,15,Win,1,1,14
+West Ham,16,Draw,0,0,14
+West Ham,17,Draw,0,0,14
+West Ham,18,Win,1,1,14
+West Ham,19,Loss,-1,-1,14
+West Ham,20,Loss,-1,-2,14
+West Ham,21,Win,1,1,14
+West Ham,22,Loss,-1,-1,14
+West Ham,23,Draw,0,0,14
+West Ham,24,Loss,-1,-1,14
+West Ham,25,Loss,-1,-2,14
+West Ham,26,Win,1,1,14
+West Ham,27,Win,1,2,14
+West Ham,28,Loss,-1,-1,14
+West Ham,29,Draw,0,0,14
+West Ham,30,Loss,-1,-1,14
+West Ham,31,Draw,0,0,14
+West Ham,32,Loss,-1,-1,14
+West Ham,33,Draw,0,0,14
+West Ham,34,Loss,-1,-1,14
+West Ham,35,Draw,0,0,14
+West Ham,36,Win,1,1,14
+West Ham,37,Loss,-1,-1,14
+West Ham,38,Win,1,1,14
+Wolves,1,Loss,-1,-1,16
+Wolves,2,Loss,-1,-2,16
+Wolves,3,Draw,0,0,16
+Wolves,4,Loss,-1,-1,16
+Wolves,5,Loss,-1,-2,16
+Wolves,6,Loss,-1,-3,16
+Wolves,7,Loss,-1,-4,16
+Wolves,8,Loss,-1,-5,16
+Wolves,9,Draw,0,0,16
+Wolves,10,Draw,0,0,16
+Wolves,11,Win,1,1,16
+Wolves,12,Win,1,2,16
+Wolves,13,Loss,-1,-1,16
+Wolves,14,Loss,-1,-2,16
+Wolves,15,Loss,-1,-3,16
+Wolves,16,Loss,-1,-4,16
+Wolves,17,Win,1,1,16
+Wolves,18,Win,1,2,16
+Wolves,19,Draw,0,0,16
+Wolves,20,Loss,-1,-1,16
+Wolves,21,Loss,-1,-2,16
+Wolves,22,Loss,-1,-3,16
+Wolves,23,Loss,-1,-4,16
+Wolves,24,Win,1,1,16
+Wolves,25,Loss,-1,-1,16
+Wolves,26,Win,1,1,16
+Wolves,27,Loss,-1,-1,16
+Wolves,28,Draw,0,0,16
+Wolves,29,Win,1,1,16
+Wolves,30,Win,1,2,16
+Wolves,31,Win,1,3,16
+Wolves,32,Win,1,4,16
+Wolves,33,Win,1,5,16
+Wolves,34,Win,1,6,16
+Wolves,35,Loss,-1,-1,16
+Wolves,36,Loss,-1,-2,16
+Wolves,37,Loss,-1,-3,16
+Wolves,38,Draw,0,0,16
