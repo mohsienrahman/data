@@ -1,0 +1,121 @@
+﻿Team,Venue,Outcome,Frequency
+Arsenal,Home,Win,11
+Arsenal,Home,Loss,2
+Arsenal,Home,Draw,6
+Arsenal,Away,Win,9
+Arsenal,Away,Loss,2
+Arsenal,Away,Draw,8
+Aston Villa,Home,Win,11
+Aston Villa,Home,Loss,1
+Aston Villa,Home,Draw,7
+Aston Villa,Away,Win,8
+Aston Villa,Away,Loss,9
+Aston Villa,Away,Draw,2
+Bournemouth,Home,Win,8
+Bournemouth,Home,Loss,7
+Bournemouth,Home,Draw,4
+Bournemouth,Away,Win,7
+Bournemouth,Away,Loss,5
+Bournemouth,Away,Draw,7
+Brentford,Home,Win,9
+Brentford,Home,Loss,6
+Brentford,Home,Draw,4
+Brentford,Away,Win,7
+Brentford,Away,Loss,8
+Brentford,Away,Draw,4
+Brighton,Home,Win,8
+Brighton,Home,Loss,3
+Brighton,Home,Draw,8
+Brighton,Away,Win,8
+Brighton,Away,Loss,6
+Brighton,Away,Draw,5
+Chelsea,Home,Win,12
+Chelsea,Home,Loss,2
+Chelsea,Home,Draw,5
+Chelsea,Away,Win,8
+Chelsea,Away,Loss,7
+Chelsea,Away,Draw,4
+Crystal Palace,Home,Win,6
+Crystal Palace,Home,Loss,6
+Crystal Palace,Home,Draw,7
+Crystal Palace,Away,Win,7
+Crystal Palace,Away,Loss,5
+Crystal Palace,Away,Draw,7
+Everton,Home,Win,5
+Everton,Home,Loss,5
+Everton,Home,Draw,9
+Everton,Away,Win,6
+Everton,Away,Loss,7
+Everton,Away,Draw,6
+Fulham,Home,Win,7
+Fulham,Home,Loss,7
+Fulham,Home,Draw,5
+Fulham,Away,Win,8
+Fulham,Away,Loss,7
+Fulham,Away,Draw,4
+Ipswich,Home,Win,1
+Ipswich,Home,Loss,14
+Ipswich,Home,Draw,4
+Ipswich,Away,Win,3
+Ipswich,Away,Loss,10
+Ipswich,Away,Draw,6
+Leicester,Home,Win,4
+Leicester,Home,Loss,12
+Leicester,Home,Draw,3
+Leicester,Away,Win,2
+Leicester,Away,Loss,13
+Leicester,Away,Draw,4
+Liverpool,Home,Win,14
+Liverpool,Home,Loss,1
+Liverpool,Home,Draw,4
+Liverpool,Away,Win,11
+Liverpool,Away,Loss,3
+Liverpool,Away,Draw,5
+Man City,Home,Win,13
+Man City,Home,Loss,3
+Man City,Home,Draw,3
+Man City,Away,Win,8
+Man City,Away,Loss,6
+Man City,Away,Draw,5
+Man United,Home,Win,7
+Man United,Home,Loss,9
+Man United,Home,Draw,3
+Man United,Away,Win,4
+Man United,Away,Loss,9
+Man United,Away,Draw,6
+Newcastle,Home,Win,12
+Newcastle,Home,Loss,5
+Newcastle,Home,Draw,2
+Newcastle,Away,Win,8
+Newcastle,Away,Loss,7
+Newcastle,Away,Draw,4
+Nott'm Forest,Home,Win,9
+Nott'm Forest,Home,Loss,5
+Nott'm Forest,Home,Draw,5
+Nott'm Forest,Away,Win,10
+Nott'm Forest,Away,Loss,6
+Nott'm Forest,Away,Draw,3
+Southampton,Home,Win,1
+Southampton,Home,Loss,15
+Southampton,Home,Draw,3
+Southampton,Away,Win,1
+Southampton,Away,Loss,15
+Southampton,Away,Draw,3
+Tottenham,Home,Win,6
+Tottenham,Home,Loss,10
+Tottenham,Home,Draw,3
+Tottenham,Away,Win,5
+Tottenham,Away,Loss,12
+Tottenham,Away,Draw,2
+West Ham,Home,Win,5
+West Ham,Home,Loss,9
+West Ham,Home,Draw,5
+West Ham,Away,Win,6
+West Ham,Away,Loss,8
+West Ham,Away,Draw,5
+Wolves,Home,Win,6
+Wolves,Home,Loss,10
+Wolves,Home,Draw,3
+Wolves,Away,Win,6
+Wolves,Away,Loss,10
+Wolves,Away,Draw,3
